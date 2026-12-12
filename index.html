@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sants Jogos do Dia — futebol e canais de transmissão</title>
+<title>Sants Jogos do Dia — futebol de hoje e canais de transmissão</title>
 <style>
   :root { color-scheme: dark; --bg:#0b1020; --card:#151c33; --txt:#eef1f8;
           --muted:#9aa6c2; --accent:#2f7bff; --live:#16d9c0; }
@@ -49,7 +49,6 @@
 <div class="filtros">
   <input id="busca" type="search" placeholder="Buscar time, competição…" aria-label="Buscar">
   <select id="canal" aria-label="Canal"><option value="">Todos os canais</option></select>
-  <select id="dia" aria-label="Dia"><option value="">Todos os dias</option></select>
 </div>
 <main id="lista"></main>
 <footer>
@@ -63,7 +62,6 @@
 const lista = document.getElementById('lista');
 const busca = document.getElementById('busca');
 const selCanal = document.getElementById('canal');
-const selDia = document.getElementById('dia');
 let jogos = [];
 
 const norm = s => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -82,7 +80,6 @@ function preencherSelect(sel, valores) {
 function render() {
   const q = norm(busca.value);
   const filtrados = jogos.filter(j =>
-    (!selDia.value || j.data === selDia.value) &&
     (!selCanal.value || j.canais.some(c => c.nome === selCanal.value)) &&
     (!q || norm(j.titulo + ' ' + j.categoria).includes(q)));
   if (!filtrados.length) {
@@ -119,11 +116,9 @@ fetch('data/jogos.json')
     const quando = new Date(dados.gerado_em).toLocaleString('pt-BR',
       { timeZone: 'America/Sao_Paulo' });
     document.getElementById('atualizado').textContent =
-      `${jogos.length} jogos de futebol · atualizado em ${quando} (Brasília)`;
+      `${jogos.length} jogos de futebol de hoje · atualizado em ${quando} (Brasília)`;
     preencherSelect(selCanal,
       [...new Set(jogos.flatMap(j => j.canais.map(c => c.nome)))].sort());
-    preencherSelect(selDia, [...new Set(jogos.map(j => j.data))].sort());
-    if (dados.hoje) selDia.value = dados.hoje;
     render();
   })
   .catch(() => {
@@ -131,7 +126,7 @@ fetch('data/jogos.json')
       'Não foi possível carregar data/jogos.json.';
   });
 
-for (const el of [busca, selCanal, selDia])
+for (const el of [busca, selCanal])
   el.addEventListener('input', render);
 </script>
 </body>

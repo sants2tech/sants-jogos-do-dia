@@ -1,34 +1,38 @@
 #!/usr/bin/env python3
 """Sants Jogos do Dia — coleta agenda de futebol pública brasileira.
 
-Busca, em fontes públicas e sem login, os jogos de futebol de hoje e dos
-próximos dias com data, horário (America/Sao_Paulo) e canais de
+Busca, em fontes públicas e sem login, os jogos de futebol de apenas
+1 dia — o dia atual em America/Sao_Paulo — com data, horário e canais de
 transmissão, deduplica entre fontes e gera:
 
-  data/jogos.json       — todos os dias coletados
-  data/jogos-hoje.json  — só o dia de hoje
+  data/jogos.json       — só o dia atual (mesmo conteúdo de jogos)
+  data/jogos-hoje.json  — só o dia atual
   README.md             — tabela do dia entre marcadores JOGOS:INICIO/FIM
 
 Fontes (todas públicas, baixa frequência, com atribuição no JSON):
   1. OndeAssistir (ondeassistir.net.br) — agenda de todos os esportes,
-     URL determinística por dia: /?oa_dia=AAAA-MM-DD (hoje + 6 dias).
+     URL determinística por dia: /?oa_dia=AAAA-MM-DD.
   2. Antenados na TV e Streaming — agenda diária de todos os esportes,
-     URL determinística por data (hoje e amanhã).
+     URL determinística por data.
   3. Auvaro Maia — agenda esportiva diária (descoberta via WP REST).
-  4. OddsFutebol — futebol de hoje/amanhã (confirmação independente).
+  4. OddsFutebol — futebol do dia (confirmação independente).
 
 Só dados factuais (jogo, data, hora, competição, canal). Nenhum texto de
 artigo é copiado. Canal sem confirmação em nenhuma fonte fica como
 "a confirmar" — nunca é inventado.
 
-Por padrão só futebol é publicado (inclui feminino e base; exclui futsal,
-futebol americano e os demais esportes). Com --todos-esportes, volta a
-publicar todos os esportes que as fontes cobrem.
+O produto é somente futebol (inclui feminino e base; exclui futsal,
+futebol americano e os demais esportes) e apenas 1 dia: o dia atual.
+--dias N sozinho NÃO amplia a janela (é ignorado com aviso, para o
+workflow antigo com --dias 7 não publicar vários dias); voltar a vários
+dias exige a opção consciente --varios-dias --dias N. Com
+--todos-esportes, volta a publicar todos os esportes que as fontes cobrem.
 
 Uso:
-  python3 scripts/atualizar.py                 # coleta real, só futebol
-  python3 scripts/atualizar.py --todos-esportes  # todos os esportes
-  python3 scripts/atualizar.py --dias 3        # hoje + 2 dias
+  python3 scripts/atualizar.py                 # coleta real, futebol de hoje
+  python3 scripts/atualizar.py --todos-esportes  # todos os esportes, hoje
+  python3 scripts/atualizar.py --varios-dias --dias 7
+                                               # volta a hoje + 6 dias
   python3 scripts/atualizar.py --fixture tests/fixtures --data 2026-12-12
                                                # offline, a partir de fixtures
 Somente biblioteca padrão do Python 3.10+.
@@ -56,6 +60,20 @@ from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("America/Sao_Paulo")
 ROOT = Path(__file__).resolve().parent.parent
+# Escopo do produto: apenas 1 dia (o dia atual em America/Sao_Paulo).
+DIAS_PRODUTO = 1
+
+
+def resolver_dias(dias_pedido: int | None, varios_dias: bool) -> int:
+    """Dias da janela de coleta.
+
+    Por padrão, 1 dia — mesmo se --dias 7 for passado (ex.: workflow
+    antigo ainda não corrigido). Ampliar a janela exige a opção
+    consciente --varios-dias junto de --dias N.
+    """
+    if varios_dias:
+        return max(1, dias_pedido or 7)
+    return DIAS_PRODUTO
 USER_AGENT = (
     "SantsJogosDoDia/1.0 (+https://github.com/sants2tech/sants-jogos-do-dia; "
     "agenda esportiva publica, 1 coleta/hora)"
@@ -813,7 +831,7 @@ def coletar(coletor: Coletor, hoje: date, dias: int) -> tuple[list[Evento], list
                               "erro": f"{type(exc).__name__}: {exc}"})
             log.warning("%s falhou (%s): %s", nome, url, exc)
 
-    # 1) OndeAssistir — hoje + próximos dias
+    # 1) OndeAssistir — um pedido por dia da janela (produto: só hoje)
     for i in range(dias):
         dia = hoje + timedelta(days=i)
         url = f"https://ondeassistir.net.br/?oa_dia={dia.isoformat()}"
@@ -915,13 +933,15 @@ def coletar_fixtures(pasta: Path, dia: date) -> tuple[list[Evento], list[dict]]:
 
 def montar_payload(eventos: list[Evento], agora: datetime,
                    relatorio: list[dict], hoje: date,
-                   somente_futebol: bool = True) -> dict:
+                   somente_futebol: bool = True,
+                   dias: int = DIAS_PRODUTO) -> dict:
     return {
         "versao": 1,
         "gerado_em": agora.isoformat(),
         "fuso_horario": "America/Sao_Paulo",
         "hoje": hoje.isoformat(),
         "escopo": "futebol" if somente_futebol else "todos_os_esportes",
+        "dias": dias,
         "total": len(eventos),
         "fontes_coletadas": relatorio,
         "aviso": ("Horários de Brasília. Status (agendado/ao vivo/encerrado) é "
@@ -989,8 +1009,13 @@ def atualizar_readme(caminho: Path, tabela: str) -> None:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         description="Coleta jogos de futebol do dia e canais de transmissão")
-    ap.add_argument("--dias", type=int, default=7,
-                    help="quantos dias coletar a partir de hoje (padrão: 7)")
+    ap.add_argument("--dias", type=int, default=None,
+                    help="dias da janela; só vale junto de --varios-dias "
+                         "(o produto é de 1 dia: sem --varios-dias, "
+                         "--dias N é ignorado com aviso)")
+    ap.add_argument("--varios-dias", action="store_true",
+                    help="opção consciente para voltar a coletar vários "
+                         "dias (use com --dias N; padrão: só hoje)")
     ap.add_argument("--fixture", type=Path, default=None,
                     help="pasta com fixtures HTML para rodar offline")
     ap.add_argument("--data", default=None,
@@ -1008,11 +1033,17 @@ def main(argv: list[str] | None = None) -> int:
     if args.data:
         agora = datetime.combine(hoje, agora.timetz())
 
+    dias = resolver_dias(args.dias, args.varios_dias)
+    if args.dias and args.dias != DIAS_PRODUTO and not args.varios_dias:
+        log.warning("--dias %d ignorado: o produto é de apenas 1 dia "
+                    "(hoje). Para voltar a vários dias, use "
+                    "--varios-dias --dias %d.", args.dias, args.dias)
+
     if args.fixture:
         eventos_brutos, relatorio = coletar_fixtures(args.fixture, hoje)
     else:
         coletor = Coletor(None if args.sem_cache else ROOT / ".cache")
-        eventos_brutos, relatorio = coletar(coletor, hoje, max(1, args.dias))
+        eventos_brutos, relatorio = coletar(coletor, hoje, dias)
 
     if not eventos_brutos:
         log.error("Nenhuma fonte retornou eventos; mantendo arquivos anteriores.")
@@ -1023,16 +1054,17 @@ def main(argv: list[str] | None = None) -> int:
 
     eventos = deduplicar(eventos_brutos)
     # mantém só a janela pedida (fontes podem trazer dia extra)
-    limite = hoje + timedelta(days=max(1, args.dias))
+    limite = hoje + timedelta(days=dias)
     eventos = [e for e in eventos if hoje <= e.inicio.date() < limite]
     somente_futebol = not args.todos_esportes
     if somente_futebol:
         eventos = filtrar_futebol(eventos)
     eventos_hoje = [e for e in eventos if e.inicio.date() == hoje]
 
-    payload = montar_payload(eventos, agora, relatorio, hoje, somente_futebol)
+    payload = montar_payload(eventos, agora, relatorio, hoje, somente_futebol,
+                             dias)
     payload_hoje = montar_payload(eventos_hoje, agora, relatorio, hoje,
-                                  somente_futebol)
+                                  somente_futebol, dias)
     escrever_json(args.saida / "data" / "jogos.json", payload)
     escrever_json(args.saida / "data" / "jogos-hoje.json", payload_hoje)
     atualizar_readme(args.saida / "README.md",

@@ -7,6 +7,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from datetime import date, datetime
 from pathlib import Path
 
@@ -189,6 +190,81 @@ class TestSomenteFutebol(unittest.TestCase):
         dados, _, _ = self.rodar_main(["--todos-esportes"])
         self.assertEqual(dados["escopo"], "todos_os_esportes")
         self.assertTrue(any(j["esporte"] != "Futebol" for j in dados["jogos"]))
+
+
+
+class TestUmDia(unittest.TestCase):
+    def test_resolver_dias(self):
+        # produto de 1 dia: --dias 7 sozinho não amplia a janela
+        self.assertEqual(A.resolver_dias(None, False), 1)
+        self.assertEqual(A.resolver_dias(7, False), 1)
+        self.assertEqual(A.resolver_dias(1, False), 1)
+        # voltar a vários dias exige a opção consciente
+        self.assertEqual(A.resolver_dias(7, True), 7)
+        self.assertEqual(A.resolver_dias(None, True), 7)
+        self.assertEqual(A.resolver_dias(3, True), 3)
+
+    def rodar_main(self, extra, eventos=None):
+        with tempfile.TemporaryDirectory() as tmp:
+            if eventos is None:
+                codigo = A.main(["--fixture", str(FIXTURES),
+                                 "--data", "2026-12-12", "--saida", tmp] + extra)
+            else:
+                with mock.patch.object(
+                        A, "coletar_fixtures",
+                        return_value=(eventos, [{"nome": "Teste", "url": "u",
+                                                 "eventos": len(eventos),
+                                                 "erro": None}])):
+                    codigo = A.main(["--fixture", str(FIXTURES),
+                                     "--data", "2026-12-12",
+                                     "--saida", tmp] + extra)
+            self.assertEqual(codigo, 0)
+            dados = json.loads(
+                (Path(tmp) / "data" / "jogos.json").read_text(encoding="utf-8"))
+            hoje = json.loads(
+                (Path(tmp) / "data" / "jogos-hoje.json").read_text(encoding="utf-8"))
+            return dados, hoje
+
+    def test_dias7_sem_varios_dias_so_hoje(self):
+        dados, hoje = self.rodar_main(["--dias", "7"])
+        for payload in (dados, hoje):
+            self.assertEqual(payload["dias"], 1)
+            self.assertEqual(payload["escopo"], "futebol")
+            self.assertTrue(payload["jogos"])
+            self.assertTrue(all(j["data"] == "2026-12-12"
+                                for j in payload["jogos"]))
+            self.assertTrue(all(j["esporte"] == "Futebol"
+                                for j in payload["jogos"]))
+        self.assertEqual(dados["jogos"], hoje["jogos"])
+
+    def test_amanha_e_outro_esporte_excluidos(self):
+        def ev(esporte, titulo, dia):
+            return A.Evento(esporte=esporte, categoria="Teste", titulo=titulo,
+                            inicio=datetime(2026, 12, dia, 14, 0, tzinfo=A.TZ),
+                            fontes=[{"nome": "Teste", "url": "u"}])
+        eventos = [ev("Futebol", "Hoje FC x Rival", 12),
+                   ev("Futebol", "Amanhã FC x Rival", 13),
+                   ev("Futebol", "Depois FC x Rival", 18),
+                   ev("Basquete", "Basquete x Hoje", 12)]
+        dados, hoje = self.rodar_main(["--dias", "7"], eventos)
+        for payload in (dados, hoje):
+            self.assertEqual([j["titulo"] for j in payload["jogos"]],
+                             ["Hoje FC x Rival"])
+            self.assertTrue(all(j["data"] == "2026-12-12"
+                                for j in payload["jogos"]))
+
+    def test_varios_dias_volta(self):
+        def ev(titulo, dia):
+            return A.Evento(esporte="Futebol", categoria="Teste", titulo=titulo,
+                            inicio=datetime(2026, 12, dia, 14, 0, tzinfo=A.TZ),
+                            fontes=[{"nome": "Teste", "url": "u"}])
+        eventos = [ev("Hoje FC x Rival", 12), ev("Amanhã FC x Rival", 13)]
+        dados, hoje = self.rodar_main(["--varios-dias", "--dias", "7"], eventos)
+        self.assertEqual(dados["dias"], 7)
+        self.assertEqual({j["data"] for j in dados["jogos"]},
+                         {"2026-12-12", "2026-12-13"})
+        self.assertEqual([j["titulo"] for j in hoje["jogos"]],
+                         ["Hoje FC x Rival"])
 
 
 if __name__ == "__main__":

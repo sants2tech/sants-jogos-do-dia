@@ -1,10 +1,11 @@
 # Sants Jogos do Dia
 
-Agenda pública brasileira **somente de futebol**, atualizada
-automaticamente: jogos de **hoje e dos próximos 7 dias** — incluindo futebol
-feminino e de base —, com **data, horário de Brasília e canais de
-transmissão** (TV aberta, TV fechada, streaming e YouTube). Futsal, futebol
-americano e os demais esportes ficam de fora.
+Agenda pública brasileira **somente de futebol** e **apenas do dia
+atual** (America/Sao_Paulo), atualizada automaticamente: os jogos de
+**hoje** — incluindo futebol feminino e de base —, com **data, horário de
+Brasília e canais de transmissão** (TV aberta, TV fechada, streaming e
+YouTube). Futsal, futebol americano e os demais esportes ficam de fora, e
+jogos de amanhã em diante também não entram.
 
 Sem API paga e sem chave: a coleta é feita por pesquisa em fontes públicas da
 internet, de hora em hora, pelo GitHub Actions.
@@ -12,7 +13,7 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 12/12/2026 às 19:27 (horário de Brasília)** · 95 jogos de futebol hoje
+**Atualizado em 12/12/2026 às 19:32 (horário de Brasília)** · 95 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
@@ -117,10 +118,12 @@ Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, Onde
 
 ## Como usar os dados
 
-- [`data/jogos.json`](data/jogos.json) — todos os dias coletados.
-- [`data/jogos-hoje.json`](data/jogos-hoje.json) — só hoje.
-- Página de consulta (GitHub Pages): `index.html`, com busca e filtros por
-  canal e dia.
+- [`data/jogos.json`](data/jogos.json) — só os jogos de futebol de hoje
+  (campo `"dias": 1`).
+- [`data/jogos-hoje.json`](data/jogos-hoje.json) — o mesmo conteúdo de
+  jogos, mantido para quem já consome esse arquivo.
+- Página de consulta (GitHub Pages): `index.html`, com busca e filtro por
+  canal, só com os jogos de hoje.
 
 Cada jogo traz, entre outros campos:
 
@@ -161,13 +164,15 @@ públicas, sem login, respeitando o `robots.txt` de cada site, com pausa entre
 requisições, cache local e identificação no User-Agent:
 
 1. **OndeAssistir** (ondeassistir.net.br) — agenda de todos os esportes com
-   URL por dia (`/?oa_dia=AAAA-MM-DD`); é a fonte principal e a que permite
-   enxergar os próximos 7 dias.
-2. **Antenados na TV e Streaming** — agenda diária de todos os esportes
-   (hoje e amanhã), URL determinística por data.
+   URL por dia (`/?oa_dia=AAAA-MM-DD`); é a fonte principal.
+2. **Antenados na TV e Streaming** — agenda diária de todos os esportes,
+   URL determinística por data.
 3. **Auvaro Maia** — agenda esportiva diária, descoberta via API pública do
-   WordPress do próprio site (hoje e amanhã).
-4. **OddsFutebol** — futebol de hoje/amanhã, como confirmação independente.
+   WordPress do próprio site.
+4. **OddsFutebol** — futebol do dia, como confirmação independente.
+
+Mesmo que uma fonte traga jogos de amanhã, eles são descartados: a janela
+publicada é sempre só o dia atual.
 
 O mesmo jogo vindo de várias fontes é deduplicado (times normalizados +
 horário), os canais são unidos e a `confianca` sobe para `alta` quando 2 ou
@@ -193,9 +198,11 @@ nenhum texto de artigo é copiado — e cada jogo guarda a atribuição das font
 ## Rodar localmente
 
 ```bash
-python3 scripts/atualizar.py                 # coleta real, só futebol (hoje + 6 dias)
-python3 scripts/atualizar.py --todos-esportes  # volta a todos os esportes
-python3 scripts/atualizar.py --dias 3        # janela menor
+python3 scripts/atualizar.py                 # coleta real, só futebol de hoje
+python3 scripts/atualizar.py --todos-esportes  # volta a todos os esportes (hoje)
+python3 scripts/atualizar.py --varios-dias --dias 7
+                                             # volta a hoje + 6 dias (opção consciente;
+                                             # --dias 7 sozinho é ignorado com aviso)
 python3 scripts/atualizar.py --fixture tests/fixtures --data 2026-12-12
                                              # offline, com fixtures de teste
 python3 -m unittest discover -s tests -v     # testes
