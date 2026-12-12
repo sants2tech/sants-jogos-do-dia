@@ -13,7 +13,7 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 12/12/2026 às 19:01 (horário de Brasília)** · 169 eventos hoje
+**Atualizado em 12/12/2026 às 19:09 (horário de Brasília)** · 169 eventos hoje
 
 | Hora | Esporte | Competição | Jogo / evento | Canais |
 |---|---|---|---|---|
