@@ -32,7 +32,7 @@ jobs:
       - name: Coletar jogos e canais
         env:
           TZ: America/Sao_Paulo
-        run: python3 scripts/atualizar.py --dias 7
+        run: python3 scripts/atualizar.py --dias 1
 
       - name: Commitar somente se algo mudou
         run: |
