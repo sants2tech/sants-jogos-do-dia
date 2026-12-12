@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sants Jogos do Dia — agenda esportiva e canais</title>
+<style>
+  :root { color-scheme: dark; --bg:#0b1020; --card:#151c33; --txt:#eef1f8;
+          --muted:#9aa6c2; --accent:#2f7bff; --live:#16d9c0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background:var(--bg); color:var(--txt); }
+  header { padding:20px 16px 8px; max-width:960px; margin:0 auto; }
+  h1 { margin:0; font-size:1.5rem; } h1 span { color:var(--accent); }
+  #atualizado { color:var(--muted); font-size:.9rem; margin-top:4px; }
+  .filtros { display:flex; gap:8px; flex-wrap:wrap; padding:12px 16px;
+             max-width:960px; margin:0 auto; position:sticky; top:0;
+             background:var(--bg); z-index:2; }
+  .filtros input, .filtros select { background:var(--card); color:var(--txt);
+    border:1px solid #26325a; border-radius:10px; padding:10px 12px; font-size:1rem; }
+  .filtros input { flex:1 1 200px; }
+  main { max-width:960px; margin:0 auto; padding:4px 16px 40px; }
+  h2.dia { font-size:1.05rem; color:var(--muted); margin:22px 0 8px;
+           text-transform:capitalize; }
+  .jogo { background:var(--card); border-radius:12px; padding:12px 14px;
+          margin-bottom:8px; display:flex; gap:14px; align-items:flex-start; }
+  .hora { font-weight:700; font-size:1.05rem; min-width:52px; }
+  .hora small { display:block; font-weight:400; color:var(--muted); font-size:.75rem; }
+  .info { flex:1; min-width:0; }
+  .titulo { font-weight:600; }
+  .meta { color:var(--muted); font-size:.85rem; margin-top:2px; }
+  .canais { margin-top:6px; display:flex; gap:6px; flex-wrap:wrap; }
+  .canal { background:#1e2a4d; border:1px solid #2c3d6e; border-radius:999px;
+           padding:2px 10px; font-size:.82rem; }
+  .canal.aberta { border-color:var(--live); }
+  .a-confirmar { color:var(--muted); font-style:italic; font-size:.85rem; }
+  .status-ao_vivo { color:var(--live); font-weight:700; }
+  .status-encerrado { color:var(--muted); }
+  footer { max-width:960px; margin:0 auto; padding:0 16px 32px;
+           color:var(--muted); font-size:.85rem; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sants <span>Jogos do Dia</span></h1>
+  <div id="atualizado">Carregando agenda…</div>
+</header>
+<div class="filtros">
+  <input id="busca" type="search" placeholder="Buscar time, competição…" aria-label="Buscar">
+  <select id="esporte" aria-label="Esporte"><option value="">Todos os esportes</option></select>
+  <select id="canal" aria-label="Canal"><option value="">Todos os canais</option></select>
+  <select id="dia" aria-label="Dia"><option value="">Todos os dias</option></select>
+</div>
+<main id="lista"></main>
+<footer>
+  <p>Horários de Brasília. Status “ao vivo/encerrado” é estimativa por janela de
+  tempo. Canal sem confirmação nas fontes aparece como “a confirmar”.
+  Programação sujeita a alterações pelas emissoras.</p>
+  <p>Dados: <a href="data/jogos.json">data/jogos.json</a> ·
+     <a href="data/jogos-hoje.json">data/jogos-hoje.json</a></p>
+</footer>
+<script>
+const lista = document.getElementById('lista');
+const busca = document.getElementById('busca');
+const selEsporte = document.getElementById('esporte');
+const selCanal = document.getElementById('canal');
+const selDia = document.getElementById('dia');
+let jogos = [];
+
+const norm = s => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rotuloStatus = { agendado: '', ao_vivo: '● ao vivo (estimativa)',
+                       encerrado: 'encerrado (estimativa)' };
+
+function preencherSelect(sel, valores) {
+  for (const v of valores) {
+    const o = document.createElement('option');
+    o.value = v; o.textContent = v; sel.appendChild(o);
+  }
+}
+
+function render() {
+  const q = norm(busca.value);
+  const filtrados = jogos.filter(j =>
+    (!selEsporte.value || j.esporte === selEsporte.value) &&
+    (!selDia.value || j.data === selDia.value) &&
+    (!selCanal.value || j.canais.some(c => c.nome === selCanal.value)) &&
+    (!q || norm(j.titulo + ' ' + j.categoria + ' ' + j.esporte).includes(q)));
+  if (!filtrados.length) {
+    lista.innerHTML = '<p>Nenhum jogo encontrado com esses filtros.</p>';
+    return;
+  }
+  let html = '', diaAtual = '';
+  for (const j of filtrados) {
+    if (j.data !== diaAtual) {
+      diaAtual = j.data;
+      const d = new Date(j.data + 'T12:00:00-03:00');
+      html += `<h2 class="dia">${esc(d.toLocaleDateString('pt-BR',
+        { weekday:'long', day:'numeric', month:'long' }))}</h2>`;
+    }
+    const canais = j.canais.length
+      ? j.canais.map(c =>
+          `<span class="canal${c.tipo === 'tv_aberta' ? ' aberta' : ''}">${esc(c.nome)}</span>`).join('')
+      : '<span class="a-confirmar">transmissão a confirmar</span>';
+    html += `<article class="jogo">
+      <div class="hora">${esc(j.hora)}<small class="status-${esc(j.status)}">${esc(rotuloStatus[j.status] || '')}</small></div>
+      <div class="info">
+        <div class="titulo">${esc(j.titulo)}</div>
+        <div class="meta">${esc(j.esporte)} · ${esc(j.categoria)}</div>
+        <div class="canais">${canais}</div>
+      </div></article>`;
+  }
+  lista.innerHTML = html;
+}
+
+fetch('data/jogos.json')
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(dados => {
+    jogos = dados.jogos || [];
+    const quando = new Date(dados.gerado_em).toLocaleString('pt-BR',
+      { timeZone: 'America/Sao_Paulo' });
+    document.getElementById('atualizado').textContent =
+      `${jogos.length} eventos · atualizado em ${quando} (Brasília)`;
+    preencherSelect(selEsporte, [...new Set(jogos.map(j => j.esporte))].sort());
+    preencherSelect(selCanal,
+      [...new Set(jogos.flatMap(j => j.canais.map(c => c.nome)))].sort());
+    preencherSelect(selDia, [...new Set(jogos.map(j => j.data))].sort());
+    if (dados.hoje) selDia.value = dados.hoje;
+    render();
+  })
+  .catch(() => {
+    document.getElementById('atualizado').textContent =
+      'Não foi possível carregar data/jogos.json.';
+  });
+
+for (const el of [busca, selEsporte, selCanal, selDia])
+  el.addEventListener('input', render);
+</script>
+</body>
+</html>
