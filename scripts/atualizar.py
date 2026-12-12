@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Sants Jogos do Dia — coleta agenda esportiva pública brasileira.
+"""Sants Jogos do Dia — coleta agenda de futebol pública brasileira.
 
-Busca, em fontes públicas e sem login, os jogos/eventos esportivos de hoje e
-dos próximos dias com data, horário (America/Sao_Paulo) e canais de
+Busca, em fontes públicas e sem login, os jogos de futebol de hoje e dos
+próximos dias com data, horário (America/Sao_Paulo) e canais de
 transmissão, deduplica entre fontes e gera:
 
   data/jogos.json       — todos os dias coletados
@@ -21,8 +21,13 @@ Só dados factuais (jogo, data, hora, competição, canal). Nenhum texto de
 artigo é copiado. Canal sem confirmação em nenhuma fonte fica como
 "a confirmar" — nunca é inventado.
 
+Por padrão só futebol é publicado (inclui feminino e base; exclui futsal,
+futebol americano e os demais esportes). Com --todos-esportes, volta a
+publicar todos os esportes que as fontes cobrem.
+
 Uso:
-  python3 scripts/atualizar.py                 # coleta real
+  python3 scripts/atualizar.py                 # coleta real, só futebol
+  python3 scripts/atualizar.py --todos-esportes  # todos os esportes
   python3 scripts/atualizar.py --dias 3        # hoje + 2 dias
   python3 scripts/atualizar.py --fixture tests/fixtures --data 2026-12-12
                                                # offline, a partir de fixtures
@@ -711,6 +716,18 @@ def deduplicar(eventos: list[Evento]) -> list[Evento]:
     return resultado
 
 
+def eh_futebol(evento: Evento) -> bool:
+    """Futebol de campo (incl. feminino/base). Fora: futsal, futevôlei e
+    futebol americano, que as fontes trazem como esportes separados."""
+    n = norm(evento.esporte)
+    return n == "futebol" or (n.startswith("futebol ")
+                              and "americano" not in n)
+
+
+def filtrar_futebol(eventos: list[Evento]) -> list[Evento]:
+    return [e for e in eventos if eh_futebol(e)]
+
+
 # --------------------------------------------------------------------------
 # Coleta HTTP educada: robots.txt, cache local, pausa entre requisições
 # --------------------------------------------------------------------------
@@ -897,12 +914,14 @@ def coletar_fixtures(pasta: Path, dia: date) -> tuple[list[Evento], list[dict]]:
 # --------------------------------------------------------------------------
 
 def montar_payload(eventos: list[Evento], agora: datetime,
-                   relatorio: list[dict], hoje: date) -> dict:
+                   relatorio: list[dict], hoje: date,
+                   somente_futebol: bool = True) -> dict:
     return {
         "versao": 1,
         "gerado_em": agora.isoformat(),
         "fuso_horario": "America/Sao_Paulo",
         "hoje": hoje.isoformat(),
+        "escopo": "futebol" if somente_futebol else "todos_os_esportes",
         "total": len(eventos),
         "fontes_coletadas": relatorio,
         "aviso": ("Horários de Brasília. Status (agendado/ao vivo/encerrado) é "
@@ -920,20 +939,30 @@ def escrever_json(caminho: Path, payload: dict) -> None:
 
 
 def tabela_readme(eventos_hoje: list[Evento], agora: datetime,
-                  relatorio: list[dict]) -> str:
+                  relatorio: list[dict],
+                  somente_futebol: bool = True) -> str:
+    rotulo = "jogos de futebol" if somente_futebol else "eventos"
     linhas = [
         "<!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->",
         f"**Atualizado em {agora:%d/%m/%Y às %H:%M} (horário de Brasília)** · "
-        f"{len(eventos_hoje)} eventos hoje",
+        f"{len(eventos_hoje)} {rotulo} hoje",
         "",
-        "| Hora | Esporte | Competição | Jogo / evento | Canais |",
-        "|---|---|---|---|---|",
     ]
+    if somente_futebol:
+        linhas += ["| Hora | Competição | Jogo | Canais |",
+                   "|---|---|---|---|"]
+    else:
+        linhas += ["| Hora | Esporte | Competição | Jogo / evento | Canais |",
+                   "|---|---|---|---|---|"]
     for ev in eventos_hoje:
         canais = ", ".join(c.nome for c in ev.canais) or "a confirmar"
         titulo = ev.titulo.replace("|", "\\|")
-        linhas.append(f"| {ev.inicio:%H:%M} | {ev.esporte} | {ev.categoria} "
-                      f"| {titulo} | {canais} |")
+        if somente_futebol:
+            linhas.append(f"| {ev.inicio:%H:%M} | {ev.categoria} "
+                          f"| {titulo} | {canais} |")
+        else:
+            linhas.append(f"| {ev.inicio:%H:%M} | {ev.esporte} | {ev.categoria} "
+                          f"| {titulo} | {canais} |")
     fontes_ok = sorted({r["nome"] for r in relatorio if not r["erro"] and r["eventos"]})
     linhas += ["", f"Fontes desta coleta: {', '.join(fontes_ok) or '—'}. "
                    "Programação sujeita a alterações pelas emissoras.",
@@ -958,7 +987,8 @@ def atualizar_readme(caminho: Path, tabela: str) -> None:
 # --------------------------------------------------------------------------
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Coleta jogos do dia e canais de transmissão")
+    ap = argparse.ArgumentParser(
+        description="Coleta jogos de futebol do dia e canais de transmissão")
     ap.add_argument("--dias", type=int, default=7,
                     help="quantos dias coletar a partir de hoje (padrão: 7)")
     ap.add_argument("--fixture", type=Path, default=None,
@@ -968,6 +998,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--saida", type=Path, default=ROOT,
                     help="pasta raiz de saída (padrão: raiz do repositório)")
     ap.add_argument("--sem-cache", action="store_true", help="ignora o cache local")
+    ap.add_argument("--todos-esportes", action="store_true",
+                    help="publica todos os esportes (padrão: somente futebol)")
     args = ap.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
@@ -993,18 +1025,25 @@ def main(argv: list[str] | None = None) -> int:
     # mantém só a janela pedida (fontes podem trazer dia extra)
     limite = hoje + timedelta(days=max(1, args.dias))
     eventos = [e for e in eventos if hoje <= e.inicio.date() < limite]
+    somente_futebol = not args.todos_esportes
+    if somente_futebol:
+        eventos = filtrar_futebol(eventos)
     eventos_hoje = [e for e in eventos if e.inicio.date() == hoje]
 
-    payload = montar_payload(eventos, agora, relatorio, hoje)
-    payload_hoje = montar_payload(eventos_hoje, agora, relatorio, hoje)
+    payload = montar_payload(eventos, agora, relatorio, hoje, somente_futebol)
+    payload_hoje = montar_payload(eventos_hoje, agora, relatorio, hoje,
+                                  somente_futebol)
     escrever_json(args.saida / "data" / "jogos.json", payload)
     escrever_json(args.saida / "data" / "jogos-hoje.json", payload_hoje)
     atualizar_readme(args.saida / "README.md",
-                     tabela_readme(eventos_hoje, agora, relatorio))
+                     tabela_readme(eventos_hoje, agora, relatorio,
+                                   somente_futebol))
 
     com_canal = sum(1 for e in eventos if e.canais)
-    log.info("Total: %d eventos (%d hoje), %d com canal confirmado, %d a confirmar",
-             len(eventos), len(eventos_hoje), com_canal, len(eventos) - com_canal)
+    log.info("Total: %d %s (%d hoje), %d com canal confirmado, %d a confirmar",
+             len(eventos),
+             "jogos de futebol" if somente_futebol else "eventos",
+             len(eventos_hoje), com_canal, len(eventos) - com_canal)
     for r in relatorio:
         log.info("  fonte %-28s %3d eventos %s", r["nome"], r["eventos"],
                  f"ERRO: {r['erro']}" if r["erro"] else "")

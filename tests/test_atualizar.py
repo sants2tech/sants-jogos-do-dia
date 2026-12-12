@@ -3,7 +3,9 @@
 
 Rodar: python3 -m unittest discover -s tests -v
 """
+import json
 import sys
+import tempfile
 import unittest
 from datetime import date, datetime
 from pathlib import Path
@@ -130,6 +132,63 @@ class TestDedupeStatus(unittest.TestCase):
         self.assertEqual(d["mandante"], "Palmeiras")
         self.assertEqual(d["santstv"]["canal_principal_chave"], "globo")
         self.assertEqual(d["confianca"], "alta")
+
+
+class TestSomenteFutebol(unittest.TestCase):
+    def evento(self, esporte, titulo="A x B"):
+        return A.Evento(esporte=esporte, categoria="Teste", titulo=titulo,
+                        inicio=datetime(2026, 12, 12, 14, 0, tzinfo=A.TZ))
+
+    def test_eh_futebol(self):
+        for esporte in ("Futebol", "Futebol Feminino", "Futebol de Base"):
+            with self.subTest(esporte=esporte):
+                self.assertTrue(A.eh_futebol(self.evento(esporte)))
+        for esporte in ("Futsal", "Futebol Americano", "Futevôlei",
+                        "Basquete", "Vôlei", "Hóquei", "Lutas", "Motor"):
+            with self.subTest(esporte=esporte):
+                self.assertFalse(A.eh_futebol(self.evento(esporte)))
+
+    def test_filtro_nas_fixtures(self):
+        eventos, _ = A.coletar_fixtures(FIXTURES, DIA)
+        todos = A.deduplicar(eventos)
+        self.assertTrue(any(e.esporte != "Futebol" for e in todos))
+        so_futebol = A.filtrar_futebol(todos)
+        self.assertTrue(so_futebol)
+        self.assertTrue(all(e.esporte == "Futebol" for e in so_futebol))
+        # feminino permanece (vem como esporte Futebol nas fontes)
+        feminino = self.evento("Futebol", "Ferroviária x RB Bragantino")
+        feminino.categoria = "Paulistão Feminino"
+        self.assertIn(feminino, A.filtrar_futebol(todos + [feminino]))
+        self.assertTrue(any("Palmeiras" in e.titulo for e in so_futebol))
+        self.assertFalse(any(e.esporte in ("Basquete", "Vôlei", "Futsal")
+                             for e in so_futebol))
+
+    def rodar_main(self, extra):
+        with tempfile.TemporaryDirectory() as tmp:
+            codigo = A.main(["--fixture", str(FIXTURES), "--data", "2026-12-12",
+                             "--saida", tmp] + extra)
+            self.assertEqual(codigo, 0)
+            dados = json.loads(
+                (Path(tmp) / "data" / "jogos.json").read_text(encoding="utf-8"))
+            hoje = json.loads(
+                (Path(tmp) / "data" / "jogos-hoje.json").read_text(encoding="utf-8"))
+            readme = (Path(tmp) / "README.md").read_text(encoding="utf-8")
+            return dados, hoje, readme
+
+    def test_padrao_somente_futebol(self):
+        dados, hoje, readme = self.rodar_main([])
+        self.assertEqual(dados["escopo"], "futebol")
+        for payload in (dados, hoje):
+            self.assertTrue(payload["jogos"])
+            self.assertTrue(all(j["esporte"] == "Futebol"
+                                for j in payload["jogos"]))
+        self.assertIn("jogos de futebol hoje", readme)
+        self.assertNotIn("Basquete", readme)
+
+    def test_todos_esportes_volta(self):
+        dados, _, _ = self.rodar_main(["--todos-esportes"])
+        self.assertEqual(dados["escopo"], "todos_os_esportes")
+        self.assertTrue(any(j["esporte"] != "Futebol" for j in dados["jogos"]))
 
 
 if __name__ == "__main__":

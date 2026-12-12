@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sants Jogos do Dia — agenda esportiva e canais</title>
+<title>Sants Jogos do Dia — futebol e canais de transmissão</title>
 <style>
   :root { color-scheme: dark; --bg:#0b1020; --card:#151c33; --txt:#eef1f8;
           --muted:#9aa6c2; --accent:#2f7bff; --live:#16d9c0; }
@@ -44,11 +44,10 @@
 <body>
 <header>
   <h1>Sants <span>Jogos do Dia</span></h1>
-  <div id="atualizado">Carregando agenda…</div>
+  <div id="atualizado">Carregando jogos de futebol…</div>
 </header>
 <div class="filtros">
   <input id="busca" type="search" placeholder="Buscar time, competição…" aria-label="Buscar">
-  <select id="esporte" aria-label="Esporte"><option value="">Todos os esportes</option></select>
   <select id="canal" aria-label="Canal"><option value="">Todos os canais</option></select>
   <select id="dia" aria-label="Dia"><option value="">Todos os dias</option></select>
 </div>
@@ -63,7 +62,6 @@
 <script>
 const lista = document.getElementById('lista');
 const busca = document.getElementById('busca');
-const selEsporte = document.getElementById('esporte');
 const selCanal = document.getElementById('canal');
 const selDia = document.getElementById('dia');
 let jogos = [];
@@ -84,10 +82,9 @@ function preencherSelect(sel, valores) {
 function render() {
   const q = norm(busca.value);
   const filtrados = jogos.filter(j =>
-    (!selEsporte.value || j.esporte === selEsporte.value) &&
     (!selDia.value || j.data === selDia.value) &&
     (!selCanal.value || j.canais.some(c => c.nome === selCanal.value)) &&
-    (!q || norm(j.titulo + ' ' + j.categoria + ' ' + j.esporte).includes(q)));
+    (!q || norm(j.titulo + ' ' + j.categoria).includes(q)));
   if (!filtrados.length) {
     lista.innerHTML = '<p>Nenhum jogo encontrado com esses filtros.</p>';
     return;
@@ -108,7 +105,7 @@ function render() {
       <div class="hora">${esc(j.hora)}<small class="status-${esc(j.status)}">${esc(rotuloStatus[j.status] || '')}</small></div>
       <div class="info">
         <div class="titulo">${esc(j.titulo)}</div>
-        <div class="meta">${esc(j.esporte)} · ${esc(j.categoria)}</div>
+        <div class="meta">${esc(j.categoria)}</div>
         <div class="canais">${canais}</div>
       </div></article>`;
   }
@@ -122,8 +119,7 @@ fetch('data/jogos.json')
     const quando = new Date(dados.gerado_em).toLocaleString('pt-BR',
       { timeZone: 'America/Sao_Paulo' });
     document.getElementById('atualizado').textContent =
-      `${jogos.length} eventos · atualizado em ${quando} (Brasília)`;
-    preencherSelect(selEsporte, [...new Set(jogos.map(j => j.esporte))].sort());
+      `${jogos.length} jogos de futebol · atualizado em ${quando} (Brasília)`;
     preencherSelect(selCanal,
       [...new Set(jogos.flatMap(j => j.canais.map(c => c.nome)))].sort());
     preencherSelect(selDia, [...new Set(jogos.map(j => j.data))].sort());
@@ -135,7 +131,7 @@ fetch('data/jogos.json')
       'Não foi possível carregar data/jogos.json.';
   });
 
-for (const el of [busca, selEsporte, selCanal, selDia])
+for (const el of [busca, selCanal, selDia])
   el.addEventListener('input', render);
 </script>
 </body>
