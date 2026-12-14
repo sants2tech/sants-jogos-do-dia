@@ -13,81 +13,39 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 13/12/2026 às 23:00 (horário de Brasília)** · 69 jogos de futebol hoje
+**Atualizado em 14/12/2026 às 14:40 (horário de Brasília)** · 27 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 02:00 | Japonês | Hiroshima x Kashima | Canal Zico 10 |
-| 03:00 | Australiano | Central Coast Mariners x Brisbane Roar | YouTube A-Leagues |
-| 03:00 | Australiano | Wanderers x Wellington Phoenix | YouTube A-Leagues |
-| 08:00 | Ucraniano | Kolos Kovalivka x Zorya | OneFootball |
-| 08:00 | Indiano | Mumbai City x East Bengal | YouTube Indian Super League |
-| 08:00 | Ucraniano | Polissya Zhytomyr x Chornomorets Odesa | OneFootball |
-| 08:00 | Ucraniano | Veres-Rivne x FC Kharkiv | OneFootball |
-| 08:15 | Futebol holandês – Eredivisie | PSV x Telstar | Disney+ |
-| 08:20 | Potiguar | Potyguar Seridoense x União (final) | FNF TV |
-| 08:30 | Futebol italiano – Série A | Lazio x Roma | ESPN |
-| 09:00 | Inglês | Crystal Palace x Manchester City | XSports, Canal GOAT |
-| 09:00 | Inglês | Manchester United x Brighton | YouTube Barclays Women's Super League |
-| 09:30 | Belga | Anderlecht x Charleroi | DAZN |
-| 09:30 | 2. Bundesliga | Bochum x Heidenheim | OneFootball |
-| 09:30 | 2. Bundesliga | Fürth x Wolfsburg | YouTube Jovem Pan Esportes |
-| 09:30 | 3. Liga | Großaspach x Aachen | OneFootball |
-| 09:30 | 2. Bundesliga | Osnabrück x St. Pauli | OneFootball |
-| 10:00 | Futebol espanhol – LaLiga | Atlético de Madrid x Valencia | SportyNet, YouTube SportyNet |
-| 10:00 | Gaúcho | Grêmio x Internacional (final, volta) | Globo |
-| 10:30 | Indiano | Churchill Brothers x FC Goa | YouTube Indian Super League |
-| 10:30 | Austríaco | Grazer x Sturm Graz | OneFootball |
-| 10:30 | Futebol holandês – Eredivisie | Groningen x Feyenoord | ESPN 2 |
-| 10:30 | Austríaco | RB Salzburg x Wolfsberger | OneFootball |
-| 11:00 | Futebol inglês – Premier League | Arsenal x Bournemouth | CazéTV |
-| 11:00 | Inglês | Birmingham x Liverpool | YouTube Barclays Women's Super League |
-| 11:00 | Futebol inglês – Premier League | Brighton x Everton | ESPN |
-| 11:00 | Futebol italiano – Série A | Inter de Milão x Torino | SportyNet, YouTube SportyNet, Disney+ |
-| 11:00 | Futebol francês – Ligue 1 | Lorient x Lille | XSports, CazéTV |
-| 11:00 | Futebol inglês – Premier League | Sunderland x Nottingham Forest | ESPN 4 |
-| 11:00 | Inglês | West Ham x Aston Villa | YouTube Barclays Women's Super League |
-| 11:30 | Bundesliga | Mainz x Freiburg | Canal GOAT |
-| 12:00 | Grego | Atromitos x Olympiacos | YouTube SportyNet |
-| 12:00 | Belga | Club Brugge x Westerlo | DAZN |
-| 12:00 | Alemão | Freiburg x Wolfsburg | DAZN |
-| 12:00 | Marroquino | Municipale x Raja Ait Iazza | DAZN |
-| 12:00 | Copa da Liga Escocesa | Rangers x Hibernian (final) | Canal GOL Brasil |
-| 12:00 | Marroquino | Sporting Casablanca x Wydad Casablanca | DAZN |
-| 12:00 | Albanês | Vllaznia x KF Egnatia | DAZN |
-| 12:15 | Futebol espanhol – LaLiga | Deportivo La Coruña x Athletic Bilbao | CazéTV |
-| 12:30 | 3. Liga | Ingolstadt x Fortuna Köln | OneFootball |
-| 12:45 | Futebol holandês – Eredivisie | AZ Alkmaar x Nijmegen | Disney+ |
-| 13:00 | Norueguês | Bodø/Glimt x Sarpsborg | Canal GOL Brasil |
-| 13:00 | Copa do Mundo Sub-17 | Espanha x Itália (final) | sportv2, CazéTV |
-| 13:00 | Turco | Fenerbahçe x Trabzonspor | ESPN 4 |
-| 13:00 | Austríaco | LASK x Austria Viena | OneFootball |
-| 13:15 | Futebol francês – Ligue 1 | Rennes x Monaco | CazéTV |
-| 13:30 | Futebol inglês – Premier League | Coventry x Aston Villa | ESPN |
-| 13:30 | Bundesliga | Hoffenheim x Bayern de Munique | SportyNet, XSports, CazéTV |
-| 14:00 | Futebol italiano – Série A | Parma x Fiorentina | YouTube ESPN Brasil, Disney+ |
-| 14:00 | Taça de Gales | Penybont x Holyhead | YouTube Sgorio |
-| 14:00 | Checo | Slavia Praga x Slovan Liberec | Canal GOL Brasil |
-| 14:30 | Grego | PAOK x Panathinaikos | YouTube SportyNet |
-| 14:30 | Albanês | Partizani x Vora | DAZN |
-| 14:30 | Futebol espanhol – LaLiga | Real Sociedad x Getafe | CazéTV |
-| 15:00 | Sergipano Série C | Propriá x Maratá (final) | YouTube 93 Sports |
-| 15:00 | Futebol português | Vitória de Guimarães x Alverca | Disney+ |
-| 15:15 | Belga | Gent x Truiden | DAZN |
-| 15:30 | 3. Liga | Rostock x Verl | OneFootball |
-| 15:30 | Bundesliga | Werder Bremen x Bayer Leverkusen | CazéTV |
-| 16:00 | Futebol holandês – Eredivisie | Ajax x Cambuur | Disney+ |
-| 16:00 | Futebol inglês – Premier League | Crystal Palace x Manchester United | Disney+ |
-| 16:00 | Futebol – Amistosos | Flamengo Legends x Seleção do Mundo | Band, YouTube Esporte na Band |
-| 16:00 | Paulistão Feminino | Palmeiras x São Paulo (semifinal, volta) | Record News, sportv, CazéTV, YouTube Record News, HBO Max |
-| 16:45 | Futebol francês – Ligue 1 | Lyon x Marseille | XSports, CazéTV |
-| 16:45 | Futebol italiano – Série A | Napoli x Milan | ESPN |
-| 17:00 | Futebol espanhol – LaLiga | Real Madrid x Osasuna | CazéTV |
-| 17:30 | Futebol – Amistosos | Estados Unidos x Jamaica | ESPN 3 |
-| 17:30 | Futebol português | Porto x Estrela da Amadora | YouTube ESPN Brasil, Disney+ |
-| 19:00 | Campeonato Peruano | Alianza Lima x Universitario (final, volta) | Canal GOL Brasil |
+| 08:00 | Futebol – Jogos de hoje | Obolon x Epitsentr | OneFootball, Onde assistir: OneFootball |
+| 10:00 | WOMEN BASKETBALL LEAGUE ÁFRICA | AGO x MFM | YouTube FIBA |
+| 10:30 | Futebol – Jogos de hoje | Kerala Blasters x Punjab FC | YouTube Indian Super League |
+| 12:30 | WOMEN BASKETBALL LEAGUE ÁFRICA | APR Women BBC x F.A.P Women | YouTube FIBA |
+| 13:00 | Futebol – Jogos de hoje | Karpaty Lviv x Kryvbas | OneFootball, Onde assistir: OneFootball |
+| 14:00 | Futebol – Jogos de hoje | Gaziantep x Besiktas | Disney+, Onde assistir: Disney+ Premium |
+| 14:00 | Futebol Feminino | Leverkusen x Colônia | DAZN, Onde assistir: DAZN |
+| 14:30 | Futebol – Jogos de hoje | Atalanta x Genoa | Onde assistir: YouTube da SportyNet, YouTube SportyNet |
+| 15:45 | Futebol Feminino | Sport x CRB | Globo, Canal GOAT, Canal GOL Brasil, YouTube FPF, Onde assistir: Globo |
+| 16:45 | Futebol – Jogos de hoje | Juventus x Monza | CazéTV, Disney+, Onde assistir: CazéTV |
+| 17:00 | Futebol – Jogos de hoje | Espanyol x Celta de Vigo | CazéTV, Onde assistir: CazéTV |
+| 17:00 | Futebol – Jogos de hoje | Hull x Tottenham | ESPN, Onde assistir: ESPN |
+| 17:15 | Futebol – Jogos de hoje | Benfica x Braga | ESPN 4, Onde assistir: ESPN 4 |
+| 19:30 | NBB | Caxias x União Corinthians | NBB |
+| 21:00 | NBA | Charlotte Hornets x Toronto Raptors | NBA League Pass |
+| 21:00 | NBA | Detroit Pistons x Brooklyn Nets | NBA League Pass |
+| 21:00 | NBA | Orlando Magic x Philadelphia 76ers | ESPN 4 |
+| 21:10 | BASKETBALL CHAMPIONS LEAGUE AMERICAS | Biguá x Gimnasia | YouTube competição |
+| 21:30 | NBA | Boston Celtics x Washington Wizards | NBA League Pass |
+| 22:00 | Futebol Feminino | América x Pumas | YouTube Liga BBVA MX Femenil |
+| 22:00 | NBA | Chicago Bulls x Miami Heat | NBA League Pass |
+| 22:00 | NBA | Dallas Mavericks x Milwaukee Bucks | NBA League Pass |
+| 22:00 | NBA | Memphis Grizzlies x Golden State Warriors | NBA League Pass |
+| 22:30 | NBA | Houston Rockets x New York Knicks | NBA League Pass |
+| 23:00 | NBA G LEAGUE | Memphis Hustle x Capitanes de Ciudad de México | Disney+ |
+| 23:00 | NBA | Phoenix Suns x Atlanta Hawks | NBA League Pass |
+| 23:00 | NBA | Utah Jazz x Minnesota Timberwolves | NBA League Pass |
 
-Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
