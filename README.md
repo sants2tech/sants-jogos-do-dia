@@ -13,101 +13,81 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 13/12/2026 às 06:42 (horário de Brasília)** · 89 jogos de futebol hoje
+**Atualizado em 13/12/2026 às 23:00 (horário de Brasília)** · 69 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
 | 02:00 | Japonês | Hiroshima x Kashima | Canal Zico 10 |
-| 03:00 | Australiano | Central Coast Mariners x Brisbane Roar | YouTube A-Leagues, YouTube Aleagues |
-| 03:00 | Australiano | Wanderers x Wellington Phoenix | YouTube A-Leagues, YouTube Aleagues |
-| 05:00 | Futebol De Base | Eliminatórias da Copa das Nações Africanas Sub-17: África do Sul x Moçambique | DAZN |
-| 07:30 | Campeonato Turco | Kocaelispor x Gençlerbirliği S.K. | a confirmar |
+| 03:00 | Australiano | Central Coast Mariners x Brisbane Roar | YouTube A-Leagues |
+| 03:00 | Australiano | Wanderers x Wellington Phoenix | YouTube A-Leagues |
 | 08:00 | Ucraniano | Kolos Kovalivka x Zorya | OneFootball |
-| 08:00 | Indiano | Mumbai City FC x East Bengal FC | YouTube Indian Super League, Indian Super League |
+| 08:00 | Indiano | Mumbai City x East Bengal | YouTube Indian Super League |
 | 08:00 | Ucraniano | Polissya Zhytomyr x Chornomorets Odesa | OneFootball |
 | 08:00 | Ucraniano | Veres-Rivne x FC Kharkiv | OneFootball |
-| 08:15 | Eredivisie | PSV x Telstar | Disney+ |
+| 08:15 | Futebol holandês – Eredivisie | PSV x Telstar | Disney+ |
 | 08:20 | Potiguar | Potyguar Seridoense x União (final) | FNF TV |
-| 08:30 | Série A | Lazio x Roma | ESPN, Disney+ |
+| 08:30 | Futebol italiano – Série A | Lazio x Roma | ESPN |
 | 09:00 | Inglês | Crystal Palace x Manchester City | XSports, Canal GOAT |
-| 09:00 | Inglês | Manchester United x Brighton | YouTube Barclays Women's Super League, Barclays Women's Super League |
-| 09:00 | Campeonato Escocês | ST Johnstone x Rangers | a confirmar |
+| 09:00 | Inglês | Manchester United x Brighton | YouTube Barclays Women's Super League |
 | 09:30 | Belga | Anderlecht x Charleroi | DAZN |
-| 09:30 | 2.Bundesliga | Bochum x Heidenheim | OneFootball |
-| 09:30 | 2.Bundesliga | Furth x Wolfsburg | Jovem Pan Esportes, YouTube Jovem Pan Esportes |
+| 09:30 | 2. Bundesliga | Bochum x Heidenheim | OneFootball |
+| 09:30 | 2. Bundesliga | Fürth x Wolfsburg | YouTube Jovem Pan Esportes |
 | 09:30 | 3. Liga | Großaspach x Aachen | OneFootball |
-| 09:30 | 3.Liga | Grossaspach x Aachen | OneFootball |
-| 09:30 | 2.Bundesliga | Osnabruck x St. Pauli | OneFootball |
-| 10:00 | LaLiga | Atlético Madrid x Valência | SportyNet, YouTube SportyNet |
-| 10:00 | Campeonato Turco | Göztepe x Konyaspor | a confirmar |
-| 10:00 | Gaúcho | Grêmio x Internacional (final, volta) | Globo, Gaúcha Esportes |
-| 10:00 | Campeonato Turco | Rizespor x Başakşehir | a confirmar |
-| 10:00 | 2.Bundesliga | Viktoria Berlin x Hoffenheim II | Leagues.Football |
-| 10:30 | Indiano | Churchill Brothers SC x FC Goa | YouTube Indian Super League, Indian Super League |
+| 09:30 | 2. Bundesliga | Osnabrück x St. Pauli | OneFootball |
+| 10:00 | Futebol espanhol – LaLiga | Atlético de Madrid x Valencia | SportyNet, YouTube SportyNet |
+| 10:00 | Gaúcho | Grêmio x Internacional (final, volta) | Globo |
+| 10:30 | Indiano | Churchill Brothers x FC Goa | YouTube Indian Super League |
 | 10:30 | Austríaco | Grazer x Sturm Graz | OneFootball |
-| 10:30 | Eredivisie | Groningen x Feyenoord | ESPN 2 |
+| 10:30 | Futebol holandês – Eredivisie | Groningen x Feyenoord | ESPN 2 |
 | 10:30 | Austríaco | RB Salzburg x Wolfsberger | OneFootball |
-| 10:30 | Austríaco | RB Salzburg x Wolfsberrger | OneFootball |
-| 10:30 | Campeonato Holandês | Willem II x ADO Den Haag | a confirmar |
-| 11:00 | Premier League | Arsenal x Bournemouth | CazéTV, Disney+ |
-| 11:00 | Inglês | Birmingham x Liverpool | YouTube Barclays Women's Super League, Barclays Women's Super League |
-| 11:00 | Premier League | Brighton x Everton | ESPN, Disney+ |
-| 11:00 | Futebol De Base | Eliminatórias da Copa das Nações Africanas Sub-17: Zâmbia x Angola | DAZN |
-| 11:00 | Série A | Inter x Torino | SportyNet, YouTube SportyNet, Disney+ |
-| 11:00 | Ligue 1 | Lorient x Lille | XSports, CazéTV |
-| 11:00 | Premier League | Sunderland x Nottingham Forest | ESPN 4, Disney+ |
-| 11:00 | Inglês | West Ham x Aston Villa | YouTube Barclays Women's Super League, Barclays Women's Super League |
+| 11:00 | Futebol inglês – Premier League | Arsenal x Bournemouth | CazéTV |
+| 11:00 | Inglês | Birmingham x Liverpool | YouTube Barclays Women's Super League |
+| 11:00 | Futebol inglês – Premier League | Brighton x Everton | ESPN |
+| 11:00 | Futebol italiano – Série A | Inter de Milão x Torino | SportyNet, YouTube SportyNet, Disney+ |
+| 11:00 | Futebol francês – Ligue 1 | Lorient x Lille | XSports, CazéTV |
+| 11:00 | Futebol inglês – Premier League | Sunderland x Nottingham Forest | ESPN 4 |
+| 11:00 | Inglês | West Ham x Aston Villa | YouTube Barclays Women's Super League |
 | 11:30 | Bundesliga | Mainz x Freiburg | Canal GOAT |
 | 12:00 | Grego | Atromitos x Olympiacos | YouTube SportyNet |
-| 12:00 | Campeonato Escocês | Celtic x Hibernian | a confirmar |
-| 12:00 | Belga | Club Brugge KV x KVC Westerlo | DAZN |
+| 12:00 | Belga | Club Brugge x Westerlo | DAZN |
 | 12:00 | Alemão | Freiburg x Wolfsburg | DAZN |
-| 12:00 | Campeonato Escocês | Heart Of Midlothian x Motherwell | a confirmar |
 | 12:00 | Marroquino | Municipale x Raja Ait Iazza | DAZN |
 | 12:00 | Copa da Liga Escocesa | Rangers x Hibernian (final) | Canal GOL Brasil |
-| 12:00 | Marroquino | Sporting Casablanca x Wydad de Casablanca | DAZN |
+| 12:00 | Marroquino | Sporting Casablanca x Wydad Casablanca | DAZN |
 | 12:00 | Albanês | Vllaznia x KF Egnatia | DAZN |
-| 12:15 | LaLiga | A Coruna x Athetic Bilbao | CazéTV |
 | 12:15 | Futebol espanhol – LaLiga | Deportivo La Coruña x Athletic Bilbao | CazéTV |
-| 12:30 | Liga Portugal | Casa Pia x Nacional | a confirmar |
-| 12:30 | 3.Liga | Ingolstadt x Fortuna Koln | OneFootball |
-| 12:30 | Liga Portugal | Moreirense x Famalicao | a confirmar |
-| 12:45 | Eredivisie | Alkmaar x Nijmegen | Disney+ |
-| 13:00 | Norueguês | Bodo/Glimt x Sarpsborg | Canal GOL Brasil |
+| 12:30 | 3. Liga | Ingolstadt x Fortuna Köln | OneFootball |
+| 12:45 | Futebol holandês – Eredivisie | AZ Alkmaar x Nijmegen | Disney+ |
+| 13:00 | Norueguês | Bodø/Glimt x Sarpsborg | Canal GOL Brasil |
 | 13:00 | Copa do Mundo Sub-17 | Espanha x Itália (final) | sportv2, CazéTV |
-| 13:00 | Turco | Fenerbahce x Trabzonspor | ESPN 4 |
-| 13:00 | Austríaco | LASK x Áustria Vienna | OneFootball |
-| 13:00 | Campeonato Holandês | Twente x Sparta Rotterdam | a confirmar |
-| 13:15 | Ligue 1 | Rennes x Monaco | CazéTV |
-| 13:30 | Bundesliga | 1899 Hoffenheim x Bayern München | SportyNet |
-| 13:30 | Premier League | Coventry x Aston Villa | ESPN, Disney+ |
+| 13:00 | Turco | Fenerbahçe x Trabzonspor | ESPN 4 |
+| 13:00 | Austríaco | LASK x Austria Viena | OneFootball |
+| 13:15 | Futebol francês – Ligue 1 | Rennes x Monaco | CazéTV |
+| 13:30 | Futebol inglês – Premier League | Coventry x Aston Villa | ESPN |
 | 13:30 | Bundesliga | Hoffenheim x Bayern de Munique | SportyNet, XSports, CazéTV |
-| 14:00 | Série A | Parma x Fiorentina | YouTube Espn Brasil, Disney+ |
-| 14:00 | Taça de Gales | Penybont x Holyhead | YouTube Sgorio, Sgorio |
+| 14:00 | Futebol italiano – Série A | Parma x Fiorentina | YouTube ESPN Brasil, Disney+ |
+| 14:00 | Taça de Gales | Penybont x Holyhead | YouTube Sgorio |
 | 14:00 | Checo | Slavia Praga x Slovan Liberec | Canal GOL Brasil |
-| 14:30 | Campeonato Belga | KV Mechelen x Union St. Gilloise | a confirmar |
 | 14:30 | Grego | PAOK x Panathinaikos | YouTube SportyNet |
 | 14:30 | Albanês | Partizani x Vora | DAZN |
-| 14:30 | LaLiga | Real Sociedad x Getafe | CazéTV |
-| 15:00 | Sergipano C | Propriá x Maratá (final) | YouTube 93 Sports, 93 Sports |
-| 15:00 | Liga Portugal | Vitória Guimarães x Alverca | Disney+ |
+| 14:30 | Futebol espanhol – LaLiga | Real Sociedad x Getafe | CazéTV |
+| 15:00 | Sergipano Série C | Propriá x Maratá (final) | YouTube 93 Sports |
+| 15:00 | Futebol português | Vitória de Guimarães x Alverca | Disney+ |
 | 15:15 | Belga | Gent x Truiden | DAZN |
-| 15:30 | Bundesliga | Bremen x Leverkusen | CazéTV |
-| 15:30 | 3.Liga | Rostock x Verl | OneFootball |
-| 16:00 | Eredivisie | Ajax x Cambuur | Disney+ |
-| 16:00 | Premier League | Crystal Palace x Manchester United | Disney+ |
-| 16:00 | Amistosos | Flamengo Legends x Seleção do Mundo | Band, Esporte na Band, YouTube Esporte na Band |
-| 16:00 | Paulistão | Palmeiras x São Paulo (semifinal, volta) | Record News, sportv, CazéTV, YouTube Record News, HBO Max |
-| 16:45 | Ligue 1 | Lyon x Marseille | XSports, CazéTV |
-| 16:45 | Série A | Napoli x Milan | ESPN, Disney+ |
-| 17:00 | LaLiga | Real Madrid x Osasuna | CazéTV |
-| 17:30 | Amistosos | Estados Unidos x Jamaica | ESPN 3 |
-| 17:30 | Liga Portugal | Porto x Estrela da Amadora | YouTube Espn Brasil, Disney+ |
-| 19:00 | Peruano | Alianza Lima x Universitário (final, volta) | Canal GOL Brasil |
-| 20:30 | Campeonato Colombiano | Santa Fe x Bucaramanga | a confirmar |
-| 23:07 | Liga MX | Guadalajara Chivas x Cruz Azul | a confirmar |
+| 15:30 | 3. Liga | Rostock x Verl | OneFootball |
+| 15:30 | Bundesliga | Werder Bremen x Bayer Leverkusen | CazéTV |
+| 16:00 | Futebol holandês – Eredivisie | Ajax x Cambuur | Disney+ |
+| 16:00 | Futebol inglês – Premier League | Crystal Palace x Manchester United | Disney+ |
+| 16:00 | Futebol – Amistosos | Flamengo Legends x Seleção do Mundo | Band, YouTube Esporte na Band |
+| 16:00 | Paulistão Feminino | Palmeiras x São Paulo (semifinal, volta) | Record News, sportv, CazéTV, YouTube Record News, HBO Max |
+| 16:45 | Futebol francês – Ligue 1 | Lyon x Marseille | XSports, CazéTV |
+| 16:45 | Futebol italiano – Série A | Napoli x Milan | ESPN |
+| 17:00 | Futebol espanhol – LaLiga | Real Madrid x Osasuna | CazéTV |
+| 17:30 | Futebol – Amistosos | Estados Unidos x Jamaica | ESPN 3 |
+| 17:30 | Futebol português | Porto x Estrela da Amadora | YouTube ESPN Brasil, Disney+ |
+| 19:00 | Campeonato Peruano | Alianza Lima x Universitario (final, volta) | Canal GOL Brasil |
 
-Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
