@@ -13,39 +13,27 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 14/12/2026 às 14:40 (horário de Brasília)** · 27 jogos de futebol hoje
+**Atualizado em 15/12/2026 às 11:08 (horário de Brasília)** · 15 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 08:00 | Futebol – Jogos de hoje | Obolon x Epitsentr | OneFootball, Onde assistir: OneFootball |
-| 10:00 | WOMEN BASKETBALL LEAGUE ÁFRICA | AGO x MFM | YouTube FIBA |
-| 10:30 | Futebol – Jogos de hoje | Kerala Blasters x Punjab FC | YouTube Indian Super League |
-| 12:30 | WOMEN BASKETBALL LEAGUE ÁFRICA | APR Women BBC x F.A.P Women | YouTube FIBA |
-| 13:00 | Futebol – Jogos de hoje | Karpaty Lviv x Kryvbas | OneFootball, Onde assistir: OneFootball |
-| 14:00 | Futebol – Jogos de hoje | Gaziantep x Besiktas | Disney+, Onde assistir: Disney+ Premium |
-| 14:00 | Futebol Feminino | Leverkusen x Colônia | DAZN, Onde assistir: DAZN |
-| 14:30 | Futebol – Jogos de hoje | Atalanta x Genoa | Onde assistir: YouTube da SportyNet, YouTube SportyNet |
-| 15:45 | Futebol Feminino | Sport x CRB | Globo, Canal GOAT, Canal GOL Brasil, YouTube FPF, Onde assistir: Globo |
-| 16:45 | Futebol – Jogos de hoje | Juventus x Monza | CazéTV, Disney+, Onde assistir: CazéTV |
-| 17:00 | Futebol – Jogos de hoje | Espanyol x Celta de Vigo | CazéTV, Onde assistir: CazéTV |
-| 17:00 | Futebol – Jogos de hoje | Hull x Tottenham | ESPN, Onde assistir: ESPN |
-| 17:15 | Futebol – Jogos de hoje | Benfica x Braga | ESPN 4, Onde assistir: ESPN 4 |
-| 19:30 | NBB | Caxias x União Corinthians | NBB |
-| 21:00 | NBA | Charlotte Hornets x Toronto Raptors | NBA League Pass |
-| 21:00 | NBA | Detroit Pistons x Brooklyn Nets | NBA League Pass |
-| 21:00 | NBA | Orlando Magic x Philadelphia 76ers | ESPN 4 |
-| 21:10 | BASKETBALL CHAMPIONS LEAGUE AMERICAS | Biguá x Gimnasia | YouTube competição |
-| 21:30 | NBA | Boston Celtics x Washington Wizards | NBA League Pass |
-| 22:00 | Futebol Feminino | América x Pumas | YouTube Liga BBVA MX Femenil |
-| 22:00 | NBA | Chicago Bulls x Miami Heat | NBA League Pass |
-| 22:00 | NBA | Dallas Mavericks x Milwaukee Bucks | NBA League Pass |
-| 22:00 | NBA | Memphis Grizzlies x Golden State Warriors | NBA League Pass |
-| 22:30 | NBA | Houston Rockets x New York Knicks | NBA League Pass |
-| 23:00 | NBA G LEAGUE | Memphis Hustle x Capitanes de Ciudad de México | Disney+ |
-| 23:00 | NBA | Phoenix Suns x Atlanta Hawks | NBA League Pass |
-| 23:00 | NBA | Utah Jazz x Minnesota Timberwolves | NBA League Pass |
+| 05:30 | Futebol | Adelaide United x Brisbane Roar | YouTube A-Leagues |
+| 11:50 | Futebol | Al Hazem x Al Qadsiah | Canal GOAT |
+| 12:00 | Futebol | Al Ahly x Asyut Petroleum | YouTube Link Alviverde |
+| 14:30 | Futebol | Al Ahli x Al Ettifaq | sportv, Canal GOAT |
+| 15:00 | Futebol | ABC x Juventude-SE | Canal GOAT, Canal GOL Brasil, TV FPF |
+| 15:00 | Futebol | CE Europa x Málaga | Disney+ |
+| 15:00 | Futebol | Wadi Degla x Ceramica Cleopatra | YouTube Link Alviverde |
+| 15:00 | Futebol | Zamora x Betis | ESPN 2 |
+| 17:00 | Futebol | Antequera x Villarreal | Disney+ |
+| 17:00 | Futebol | Bologna x Palermo | SportyNet, YouTube SportyNet |
+| 17:00 | Futebol | Cartagena x Sevilla | Disney+ |
+| 17:00 | Futebol | Manchester City x Bradford City | ESPN 4 |
+| 17:00 | Futebol | Zaragoza x Barcelona | ESPN |
+| 20:00 | Futebol | Corinthians x Athletico-PR | sportv |
+| 20:00 | Futebol | Sampaio Corrêa x Piripiri | Canal GOAT, Canal GOL Brasil, TV FPF |
 
-Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
