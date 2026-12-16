@@ -13,27 +13,47 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 15/12/2026 às 11:08 (horário de Brasília)** · 15 jogos de futebol hoje
+**Atualizado em 16/12/2026 às 04:01 (horário de Brasília)** · 35 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 05:30 | Futebol | Adelaide United x Brisbane Roar | YouTube A-Leagues |
-| 11:50 | Futebol | Al Hazem x Al Qadsiah | Canal GOAT |
-| 12:00 | Futebol | Al Ahly x Asyut Petroleum | YouTube Link Alviverde |
-| 14:30 | Futebol | Al Ahli x Al Ettifaq | sportv, Canal GOAT |
-| 15:00 | Futebol | ABC x Juventude-SE | Canal GOAT, Canal GOL Brasil, TV FPF |
-| 15:00 | Futebol | CE Europa x Málaga | Disney+ |
-| 15:00 | Futebol | Wadi Degla x Ceramica Cleopatra | YouTube Link Alviverde |
-| 15:00 | Futebol | Zamora x Betis | ESPN 2 |
-| 17:00 | Futebol | Antequera x Villarreal | Disney+ |
-| 17:00 | Futebol | Bologna x Palermo | SportyNet, YouTube SportyNet |
-| 17:00 | Futebol | Cartagena x Sevilla | Disney+ |
-| 17:00 | Futebol | Manchester City x Bradford City | ESPN 4 |
-| 17:00 | Futebol | Zaragoza x Barcelona | ESPN |
-| 20:00 | Futebol | Corinthians x Athletico-PR | sportv |
-| 20:00 | Futebol | Sampaio Corrêa x Piripiri | Canal GOAT, Canal GOL Brasil, TV FPF |
+| 07:00 | Japonês | Kashima x Machida | Canal Zico 10 |
+| 08:00 | Indiano | Chennaiyin FC x Inter Kashi FC | YouTube 📺 YouTube da Indian Super League, Indian Super League |
+| 11:00 | Indiano | Odisha FC x Sporting Club Delhi | YouTube 📺 YouTube da Indian Super League, Indian Super League |
+| 11:30 | Campeonato Saudita | Al-Fateh x Al Kholood | a confirmar |
+| 11:45 | Saudita | Al Shabab x Neom | Canal GOAT |
+| 12:00 | Egipcio | Arab Contractors x Modern Sport | Link Alviverde |
+| 13:00 | Copa Intercontinental | PSG x Mamelodi Sundowns | Globo, sportv, CazéTV, ge tv, Globoplay |
+| 14:00 | Grego | Atromitos x AEK | SportyNet, YouTube SportyNet |
+| 14:30 | Saudita | Al Fayha x Al Nassr | sportv2, XSports, Canal GOAT |
+| 15:00 | Egipcio | Al Masry x Ghazl El Mahalla | Link Alviverde |
+| 15:00 | Copa del Rey | Castellén x Albacete | Disney+ |
+| 15:00 | Futebol | Castellón x Albacete | Disney+ |
+| 15:00 | Copa Maria Bonita | CRB x Mixto/PB | Canal GOAT, Canal GOL Brasil, FPF TV |
+| 15:00 | Copa del Rey | Girona x Alavés | Disney+ |
+| 15:00 | Copa del Rey | Reus FCR x Real Sociedad | Disney+ |
+| 16:00 | Players Cup | Sunderland x Everton | YouTube 📺 YouTube da Barclays Women's Super League, Barclays Women's Super League |
+| 16:30 | EFL Cup | Crystal Palace x Sunderland | Disney+ |
+| 17:00 | Copa del Rey | Arosa x Atlético de Madrid | ESPN 4 |
+| 17:00 | Champions League | Bayern de Munique x Barcelona | ESPN 2 |
+| 17:00 | Champions League | Inter de Milão x Arsenal | Disney+ |
+| 17:00 | Champions League | Koge x Benfica | Disney+ |
+| 17:00 | Champions League | Leuven x Chelsea | YouTube Espn Brasil, Disney+ |
+| 17:00 | EFL Cup | Liverpool x Bournemouth | ESPN |
+| 17:00 | Champions League | Lyon x Hacken | Disney+ |
+| 17:00 | Champions League | Manchester City x Austria Vienna | Disney+ |
+| 17:00 | Copa del Rey | Mirandes x Coruña | Disney+ |
+| 17:00 | Coppa Itália | Napoli x Fiorentina | SportyNet, YouTube SportyNet |
+| 17:00 | Champions League | PSG x Juventus | Disney+ |
+| 17:00 | Copa del Rey | Rayo Majadahonda x Osasuna | Disney+ |
+| 17:00 | Champions League | Roma x Real Madrid | ESPN 3 |
+| 17:00 | Copa del Rey | Sant Andreu x Valencia | Disney+ |
+| 17:00 | Champions League | Servette x Paris FC | Disney+ |
+| 17:45 | Taça de Portugal | Sporting x Atlético (Portugal) | YouTube UOL Esporte, UOL Play, UOL Esporte |
+| 20:30 | Paulistão | Palmeiras x Ferroviária (final, ida) | Record News, sportv, CazéTV, YouTube Record News, HBO Max |
+| 21:30 | Campeonato Colombiano | Bucaramanga x Santa Fe | a confirmar |
 
-Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
