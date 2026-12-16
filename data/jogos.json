@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-16T04:01:59.996906-03:00",
+  "gerado_em": "2026-12-16T15:05:26.343065-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-16",
   "escopo": "futebol",
   "dias": 1,
-  "total": 35,
+  "total": 32,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16",
-      "eventos": 86,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://ondeassistir.net.br/?oa_dia=2026-12-16"
     },
     {
       "nome": "Antenados na TV e Streaming",
@@ -28,8 +28,8 @@
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
-      "eventos": 4,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://oddsfutebol.com/jogos-hoje/"
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
@@ -37,14 +37,14 @@
     {
       "id": "2026-12-16-0700-kashima-x-machida",
       "esporte": "Futebol",
-      "categoria": "Japonês",
+      "categoria": "Futebol",
       "titulo": "Kashima x Machida",
       "mandante": "Kashima",
       "visitante": "Machida",
       "data": "2026-12-16",
       "hora": "07:00",
       "inicio_iso": "2026-12-16T07:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -56,10 +56,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -79,14 +75,14 @@
     {
       "id": "2026-12-16-0800-chennaiyin-fc-x-inter-kashi-fc",
       "esporte": "Futebol",
-      "categoria": "Indiano",
+      "categoria": "Futebol",
       "titulo": "Chennaiyin FC x Inter Kashi FC",
       "mandante": "Chennaiyin FC",
       "visitante": "Inter Kashi FC",
       "data": "2026-12-16",
       "hora": "08:00",
       "inicio_iso": "2026-12-16T08:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -94,19 +90,10 @@
           "nome": "YouTube 📺 YouTube da Indian Super League",
           "chave": "youtube-indian-super-league",
           "tipo": "youtube"
-        },
-        {
-          "nome": "Indian Super League",
-          "chave": "indian-super-league",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -118,8 +105,7 @@
       ],
       "santstv": {
         "canais_chave": [
-          "youtube-indian-super-league",
-          "indian-super-league"
+          "youtube-indian-super-league"
         ],
         "canal_principal_chave": "youtube-indian-super-league"
       }
@@ -127,14 +113,14 @@
     {
       "id": "2026-12-16-1100-odisha-fc-x-sporting-club-delhi",
       "esporte": "Futebol",
-      "categoria": "Indiano",
+      "categoria": "Futebol",
       "titulo": "Odisha FC x Sporting Club Delhi",
       "mandante": "Odisha FC",
       "visitante": "Sporting Club Delhi",
       "data": "2026-12-16",
       "hora": "11:00",
       "inicio_iso": "2026-12-16T11:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -142,19 +128,10 @@
           "nome": "YouTube 📺 YouTube da Indian Super League",
           "chave": "youtube-indian-super-league",
           "tipo": "youtube"
-        },
-        {
-          "nome": "Indian Super League",
-          "chave": "indian-super-league",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -166,49 +143,22 @@
       ],
       "santstv": {
         "canais_chave": [
-          "youtube-indian-super-league",
-          "indian-super-league"
+          "youtube-indian-super-league"
         ],
         "canal_principal_chave": "youtube-indian-super-league"
       }
     },
     {
-      "id": "2026-12-16-1130-al-fateh-x-al-kholood",
-      "esporte": "Futebol",
-      "categoria": "Campeonato Saudita",
-      "titulo": "Al-Fateh x Al Kholood",
-      "mandante": "Al-Fateh",
-      "visitante": "Al Kholood",
-      "data": "2026-12-16",
-      "hora": "11:30",
-      "inicio_iso": "2026-12-16T11:30:00-03:00",
-      "status": "agendado",
-      "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
-      "fontes": [
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
-      }
-    },
-    {
       "id": "2026-12-16-1145-al-shabab-x-neom",
       "esporte": "Futebol",
-      "categoria": "Saudita",
+      "categoria": "Futebol",
       "titulo": "Al Shabab x Neom",
       "mandante": "Al Shabab",
       "visitante": "Neom",
       "data": "2026-12-16",
       "hora": "11:45",
       "inicio_iso": "2026-12-16T11:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -221,20 +171,12 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
@@ -247,14 +189,14 @@
     {
       "id": "2026-12-16-1200-arab-contractors-x-modern-sport",
       "esporte": "Futebol",
-      "categoria": "Egipcio",
+      "categoria": "Futebol",
       "titulo": "Arab Contractors x Modern Sport",
       "mandante": "Arab Contractors",
       "visitante": "Modern Sport",
       "data": "2026-12-16",
       "hora": "12:00",
       "inicio_iso": "2026-12-16T12:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -266,10 +208,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -287,16 +225,60 @@
       }
     },
     {
-      "id": "2026-12-16-1300-psg-x-mamelodi-sundowns",
+      "id": "2026-12-16-1400-atromitos-x-aek",
       "esporte": "Futebol",
-      "categoria": "Copa Intercontinental",
+      "categoria": "Futebol",
+      "titulo": "Atromitos x AEK",
+      "mandante": "Atromitos",
+      "visitante": "AEK",
+      "data": "2026-12-16",
+      "hora": "14:00",
+      "inicio_iso": "2026-12-16T14:00:00-03:00",
+      "status": "ao_vivo",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "SportyNet",
+          "chave": "sportynet",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "YouTube 📺 YouTube da SportyNet",
+          "chave": "youtube-sportynet",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "sportynet",
+          "youtube-sportynet"
+        ],
+        "canal_principal_chave": "sportynet"
+      }
+    },
+    {
+      "id": "2026-12-16-1400-psg-x-mamelodi-sundowns",
+      "esporte": "Futebol",
+      "categoria": "Futebol",
       "titulo": "PSG x Mamelodi Sundowns",
       "mandante": "PSG",
       "visitante": "Mamelodi Sundowns",
       "data": "2026-12-16",
-      "hora": "13:00",
-      "inicio_iso": "2026-12-16T13:00:00-03:00",
-      "status": "agendado",
+      "hora": "14:00",
+      "inicio_iso": "2026-12-16T14:00:00-03:00",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -329,10 +311,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -353,64 +331,16 @@
       }
     },
     {
-      "id": "2026-12-16-1400-atromitos-x-aek",
-      "esporte": "Futebol",
-      "categoria": "Grego",
-      "titulo": "Atromitos x AEK",
-      "mandante": "Atromitos",
-      "visitante": "AEK",
-      "data": "2026-12-16",
-      "hora": "14:00",
-      "inicio_iso": "2026-12-16T14:00:00-03:00",
-      "status": "agendado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "SportyNet",
-          "chave": "sportynet",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "YouTube SportyNet",
-          "chave": "youtube-sportynet",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "sportynet",
-          "youtube-sportynet"
-        ],
-        "canal_principal_chave": "sportynet"
-      }
-    },
-    {
       "id": "2026-12-16-1430-al-fayha-x-al-nassr",
       "esporte": "Futebol",
-      "categoria": "Saudita",
+      "categoria": "Futebol",
       "titulo": "Al Fayha x Al Nassr",
       "mandante": "Al Fayha",
       "visitante": "Al Nassr",
       "data": "2026-12-16",
       "hora": "14:30",
       "inicio_iso": "2026-12-16T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -433,20 +363,12 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
@@ -461,14 +383,14 @@
     {
       "id": "2026-12-16-1500-al-masry-x-ghazl-el-mahalla",
       "esporte": "Futebol",
-      "categoria": "Egipcio",
+      "categoria": "Futebol",
       "titulo": "Al Masry x Ghazl El Mahalla",
       "mandante": "Al Masry",
       "visitante": "Ghazl El Mahalla",
       "data": "2026-12-16",
       "hora": "15:00",
       "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -480,10 +402,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -501,40 +419,6 @@
       }
     },
     {
-      "id": "2026-12-16-1500-castellen-x-albacete",
-      "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Castellén x Albacete",
-      "mandante": "Castellén",
-      "visitante": "Albacete",
-      "data": "2026-12-16",
-      "hora": "15:00",
-      "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "agendado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
       "id": "2026-12-16-1500-castellon-x-albacete",
       "esporte": "Futebol",
       "categoria": "Futebol",
@@ -544,7 +428,7 @@
       "data": "2026-12-16",
       "hora": "15:00",
       "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -575,14 +459,14 @@
     {
       "id": "2026-12-16-1500-crb-x-mixto-pb",
       "esporte": "Futebol",
-      "categoria": "Copa Maria Bonita",
+      "categoria": "Futebol Feminino",
       "titulo": "CRB x Mixto/PB",
       "mandante": "CRB",
       "visitante": "Mixto/PB",
       "data": "2026-12-16",
       "hora": "15:00",
       "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -597,17 +481,13 @@
           "tipo": "youtube"
         },
         {
-          "nome": "FPF TV",
+          "nome": "📺 FPF TV",
           "chave": "fpf-tv",
           "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -629,14 +509,14 @@
     {
       "id": "2026-12-16-1500-girona-x-alaves",
       "esporte": "Futebol",
-      "categoria": "Copa del Rey",
+      "categoria": "Futebol",
       "titulo": "Girona x Alavés",
       "mandante": "Girona",
       "visitante": "Alavés",
       "data": "2026-12-16",
       "hora": "15:00",
       "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -648,10 +528,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -671,14 +547,14 @@
     {
       "id": "2026-12-16-1500-reus-fcr-x-real-sociedad",
       "esporte": "Futebol",
-      "categoria": "Copa del Rey",
+      "categoria": "Futebol",
       "titulo": "Reus FCR x Real Sociedad",
       "mandante": "Reus FCR",
       "visitante": "Real Sociedad",
       "data": "2026-12-16",
       "hora": "15:00",
       "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -690,10 +566,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -713,7 +585,7 @@
     {
       "id": "2026-12-16-1600-sunderland-x-everton",
       "esporte": "Futebol",
-      "categoria": "Players Cup",
+      "categoria": "Futebol Feminino",
       "titulo": "Sunderland x Everton",
       "mandante": "Sunderland",
       "visitante": "Everton",
@@ -728,19 +600,10 @@
           "nome": "YouTube 📺 YouTube da Barclays Women's Super League",
           "chave": "youtube-barclays-women-s-super-league",
           "tipo": "youtube"
-        },
-        {
-          "nome": "Barclays Women's Super League",
-          "chave": "barclays-women-s-super-league",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -752,8 +615,7 @@
       ],
       "santstv": {
         "canais_chave": [
-          "youtube-barclays-women-s-super-league",
-          "barclays-women-s-super-league"
+          "youtube-barclays-women-s-super-league"
         ],
         "canal_principal_chave": "youtube-barclays-women-s-super-league"
       }
@@ -761,7 +623,7 @@
     {
       "id": "2026-12-16-1630-crystal-palace-x-sunderland",
       "esporte": "Futebol",
-      "categoria": "EFL Cup",
+      "categoria": "Futebol",
       "titulo": "Crystal Palace x Sunderland",
       "mandante": "Crystal Palace",
       "visitante": "Sunderland",
@@ -781,10 +643,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -803,7 +661,7 @@
     {
       "id": "2026-12-16-1700-arosa-x-atletico-de-madrid",
       "esporte": "Futebol",
-      "categoria": "Copa del Rey",
+      "categoria": "Futebol",
       "titulo": "Arosa x Atlético de Madrid",
       "mandante": "Arosa",
       "visitante": "Atlético de Madrid",
@@ -823,10 +681,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -845,7 +699,7 @@
     {
       "id": "2026-12-16-1700-bayern-de-munique-x-barcelona",
       "esporte": "Futebol",
-      "categoria": "Champions League",
+      "categoria": "Futebol Feminino",
       "titulo": "Bayern de Munique x Barcelona",
       "mandante": "Bayern de Munique",
       "visitante": "Barcelona",
@@ -865,10 +719,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -887,7 +737,7 @@
     {
       "id": "2026-12-16-1700-inter-de-milao-x-arsenal",
       "esporte": "Futebol",
-      "categoria": "Champions League",
+      "categoria": "Futebol Feminino",
       "titulo": "Inter de Milão x Arsenal",
       "mandante": "Inter de Milão",
       "visitante": "Arsenal",
@@ -907,10 +757,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -927,11 +773,11 @@
       }
     },
     {
-      "id": "2026-12-16-1700-koge-x-benfica",
+      "id": "2026-12-16-1700-k-ge-x-benfica",
       "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Koge x Benfica",
-      "mandante": "Koge",
+      "categoria": "Futebol Feminino",
+      "titulo": "Køge x Benfica",
+      "mandante": "Køge",
       "visitante": "Benfica",
       "data": "2026-12-16",
       "hora": "17:00",
@@ -948,10 +794,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -971,7 +813,7 @@
     {
       "id": "2026-12-16-1700-leuven-x-chelsea",
       "esporte": "Futebol",
-      "categoria": "Champions League",
+      "categoria": "Futebol Feminino",
       "titulo": "Leuven x Chelsea",
       "mandante": "Leuven",
       "visitante": "Chelsea",
@@ -983,7 +825,7 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube Espn Brasil",
+          "nome": "YouTube ESPN Brasil",
           "chave": "youtube-espn",
           "tipo": "youtube"
         },
@@ -995,10 +837,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -1019,7 +857,7 @@
     {
       "id": "2026-12-16-1700-liverpool-x-bournemouth",
       "esporte": "Futebol",
-      "categoria": "EFL Cup",
+      "categoria": "Futebol",
       "titulo": "Liverpool x Bournemouth",
       "mandante": "Liverpool",
       "visitante": "Bournemouth",
@@ -1039,10 +877,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1061,10 +895,10 @@
     {
       "id": "2026-12-16-1700-lyon-x-hacken",
       "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Lyon x Hacken",
+      "categoria": "Futebol Feminino",
+      "titulo": "Lyon x Häcken",
       "mandante": "Lyon",
-      "visitante": "Hacken",
+      "visitante": "Häcken",
       "data": "2026-12-16",
       "hora": "17:00",
       "inicio_iso": "2026-12-16T17:00:00-03:00",
@@ -1080,10 +914,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -1103,7 +933,7 @@
     {
       "id": "2026-12-16-1700-manchester-city-x-austria-vienna",
       "esporte": "Futebol",
-      "categoria": "Champions League",
+      "categoria": "Futebol Feminino",
       "titulo": "Manchester City x Austria Vienna",
       "mandante": "Manchester City",
       "visitante": "Austria Vienna",
@@ -1123,10 +953,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1143,12 +969,12 @@
       }
     },
     {
-      "id": "2026-12-16-1700-mirandes-x-coruna",
+      "id": "2026-12-16-1700-mirandes-x-deportivo-la-coruna",
       "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Mirandes x Coruña",
-      "mandante": "Mirandes",
-      "visitante": "Coruña",
+      "categoria": "Futebol",
+      "titulo": "Mirandés x Deportivo La Coruña",
+      "mandante": "Mirandés",
+      "visitante": "Deportivo La Coruña",
       "data": "2026-12-16",
       "hora": "17:00",
       "inicio_iso": "2026-12-16T17:00:00-03:00",
@@ -1164,10 +990,6 @@
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -1187,7 +1009,7 @@
     {
       "id": "2026-12-16-1700-napoli-x-fiorentina",
       "esporte": "Futebol",
-      "categoria": "Coppa Itália",
+      "categoria": "Futebol",
       "titulo": "Napoli x Fiorentina",
       "mandante": "Napoli",
       "visitante": "Fiorentina",
@@ -1212,10 +1034,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1235,7 +1053,7 @@
     {
       "id": "2026-12-16-1700-psg-x-juventus",
       "esporte": "Futebol",
-      "categoria": "Champions League",
+      "categoria": "Futebol Feminino",
       "titulo": "PSG x Juventus",
       "mandante": "PSG",
       "visitante": "Juventus",
@@ -1255,10 +1073,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1277,7 +1091,7 @@
     {
       "id": "2026-12-16-1700-rayo-majadahonda-x-osasuna",
       "esporte": "Futebol",
-      "categoria": "Copa del Rey",
+      "categoria": "Futebol",
       "titulo": "Rayo Majadahonda x Osasuna",
       "mandante": "Rayo Majadahonda",
       "visitante": "Osasuna",
@@ -1297,10 +1111,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1319,7 +1129,7 @@
     {
       "id": "2026-12-16-1700-roma-x-real-madrid",
       "esporte": "Futebol",
-      "categoria": "Champions League",
+      "categoria": "Futebol Feminino",
       "titulo": "Roma x Real Madrid",
       "mandante": "Roma",
       "visitante": "Real Madrid",
@@ -1339,10 +1149,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1361,7 +1167,7 @@
     {
       "id": "2026-12-16-1700-sant-andreu-x-valencia",
       "esporte": "Futebol",
-      "categoria": "Copa del Rey",
+      "categoria": "Futebol",
       "titulo": "Sant Andreu x Valencia",
       "mandante": "Sant Andreu",
       "visitante": "Valencia",
@@ -1381,10 +1187,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1403,7 +1205,7 @@
     {
       "id": "2026-12-16-1700-servette-x-paris-fc",
       "esporte": "Futebol",
-      "categoria": "Champions League",
+      "categoria": "Futebol Feminino",
       "titulo": "Servette x Paris FC",
       "mandante": "Servette",
       "visitante": "Paris FC",
@@ -1423,10 +1225,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1445,7 +1243,7 @@
     {
       "id": "2026-12-16-1745-sporting-x-atletico-portugal",
       "esporte": "Futebol",
-      "categoria": "Taça de Portugal",
+      "categoria": "Futebol",
       "titulo": "Sporting x Atlético (Portugal)",
       "mandante": "Sporting",
       "visitante": "Atlético (Portugal)",
@@ -1465,19 +1263,10 @@
           "nome": "UOL Play",
           "chave": "uol-play",
           "tipo": "streaming"
-        },
-        {
-          "nome": "UOL Esporte",
-          "chave": "uol-esporte",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
         {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
@@ -1490,19 +1279,18 @@
       "santstv": {
         "canais_chave": [
           "youtube-uol-esporte",
-          "uol-play",
-          "uol-esporte"
+          "uol-play"
         ],
         "canal_principal_chave": "youtube-uol-esporte"
       }
     },
     {
-      "id": "2026-12-16-2030-palmeiras-x-ferroviaria-final-ida",
+      "id": "2026-12-16-2030-palmeiras-x-ferroviaria",
       "esporte": "Futebol",
-      "categoria": "Paulistão",
-      "titulo": "Palmeiras x Ferroviária (final, ida)",
+      "categoria": "Futebol Feminino",
+      "titulo": "Palmeiras x Ferroviária",
       "mandante": "Palmeiras",
-      "visitante": "Ferroviária (final, ida)",
+      "visitante": "Ferroviária",
       "data": "2026-12-16",
       "hora": "20:30",
       "inicio_iso": "2026-12-16T20:30:00-03:00",
@@ -1539,10 +1327,6 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
           "nome": "Antenados na TV e Streaming",
           "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
         },
@@ -1560,32 +1344,6 @@
           "hbo-max"
         ],
         "canal_principal_chave": "record-news"
-      }
-    },
-    {
-      "id": "2026-12-16-2130-bucaramanga-x-santa-fe",
-      "esporte": "Futebol",
-      "categoria": "Campeonato Colombiano",
-      "titulo": "Bucaramanga x Santa Fe",
-      "mandante": "Bucaramanga",
-      "visitante": "Santa Fe",
-      "data": "2026-12-16",
-      "hora": "21:30",
-      "inicio_iso": "2026-12-16T21:30:00-03:00",
-      "status": "agendado",
-      "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
-      "fontes": [
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
       }
     }
   ]
