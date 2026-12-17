@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-17T12:11:03.102682-03:00",
+  "gerado_em": "2026-12-17T16:47:29.799901-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-17",
   "escopo": "futebol",
@@ -92,7 +92,7 @@
       "data": "2026-12-17",
       "hora": "11:00",
       "inicio_iso": "2026-12-17T11:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -140,7 +140,7 @@
       "data": "2026-12-17",
       "hora": "11:45",
       "inicio_iso": "2026-12-17T11:45:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -186,7 +186,7 @@
       "data": "2026-12-17",
       "hora": "12:00",
       "inicio_iso": "2026-12-17T12:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -246,7 +246,7 @@
       "data": "2026-12-17",
       "hora": "13:00",
       "inicio_iso": "2026-12-17T13:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -272,7 +272,7 @@
       "data": "2026-12-17",
       "hora": "13:00",
       "inicio_iso": "2026-12-17T13:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -326,7 +326,7 @@
       "data": "2026-12-17",
       "hora": "14:30",
       "inicio_iso": "2026-12-17T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -380,7 +380,7 @@
       "data": "2026-12-17",
       "hora": "15:00",
       "inicio_iso": "2026-12-17T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -422,7 +422,7 @@
       "data": "2026-12-17",
       "hora": "15:00",
       "inicio_iso": "2026-12-17T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -464,7 +464,7 @@
       "data": "2026-12-17",
       "hora": "15:00",
       "inicio_iso": "2026-12-17T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -518,7 +518,7 @@
       "data": "2026-12-17",
       "hora": "16:00",
       "inicio_iso": "2026-12-17T16:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
