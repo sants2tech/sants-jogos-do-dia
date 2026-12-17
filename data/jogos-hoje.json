@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-17T16:47:29.799901-03:00",
+  "gerado_em": "2026-12-17T20:41:21.345225-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-17",
   "escopo": "futebol",
@@ -16,8 +16,8 @@
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 44,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
     },
     {
       "nome": "Auvaro Maia",
@@ -49,7 +49,7 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube 📺 YouTube da Indian Super League",
+          "nome": "YouTube Indian Super League",
           "chave": "youtube-indian-super-league",
           "tipo": "youtube"
         },
@@ -64,10 +64,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -97,7 +93,7 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube 📺 YouTube da Indian Super League",
+          "nome": "YouTube Indian Super League",
           "chave": "youtube-indian-super-league",
           "tipo": "youtube"
         },
@@ -112,10 +108,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -155,10 +147,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -218,10 +206,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
@@ -277,7 +261,7 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube 📺 YouTube do UOL Esporte",
+          "nome": "YouTube UOL Esporte",
           "chave": "youtube-uol-esporte",
           "tipo": "youtube"
         },
@@ -297,10 +281,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -326,7 +306,7 @@
       "data": "2026-12-17",
       "hora": "14:30",
       "inicio_iso": "2026-12-17T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -353,10 +333,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
@@ -380,7 +356,7 @@
       "data": "2026-12-17",
       "hora": "15:00",
       "inicio_iso": "2026-12-17T15:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -395,10 +371,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -422,7 +394,7 @@
       "data": "2026-12-17",
       "hora": "15:00",
       "inicio_iso": "2026-12-17T15:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -437,10 +409,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -464,7 +432,7 @@
       "data": "2026-12-17",
       "hora": "15:00",
       "inicio_iso": "2026-12-17T15:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -491,10 +459,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
@@ -518,7 +482,7 @@
       "data": "2026-12-17",
       "hora": "16:00",
       "inicio_iso": "2026-12-17T16:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -533,10 +497,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -560,7 +520,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -575,10 +535,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -606,7 +562,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -644,7 +600,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -682,7 +638,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -720,7 +676,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -758,7 +714,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -792,7 +748,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -818,7 +774,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -833,10 +789,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -860,7 +812,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -898,7 +850,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -913,10 +865,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -940,7 +888,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -966,7 +914,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1000,7 +948,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1038,7 +986,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1076,7 +1024,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1114,7 +1062,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1152,7 +1100,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1167,10 +1115,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1198,7 +1142,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1236,7 +1180,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -1262,7 +1206,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1296,7 +1240,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1311,10 +1255,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1342,7 +1282,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1357,10 +1297,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1384,7 +1320,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1422,7 +1358,7 @@
       "data": "2026-12-17",
       "hora": "17:00",
       "inicio_iso": "2026-12-17T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1460,7 +1396,7 @@
       "data": "2026-12-17",
       "hora": "17:45",
       "inicio_iso": "2026-12-17T17:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1475,10 +1411,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1502,7 +1434,7 @@
       "data": "2026-12-17",
       "hora": "20:00",
       "inicio_iso": "2026-12-17T20:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -1527,10 +1459,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
