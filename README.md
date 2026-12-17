@@ -13,45 +13,47 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 16/12/2026 às 21:18 (horário de Brasília)** · 35 jogos de futebol hoje
+**Atualizado em 17/12/2026 às 04:22 (horário de Brasília)** · 37 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 07:00 | Japonês | Kashima x Machida | Canal Zico 10 |
-| 08:00 | Indiano | Chennaiyin FC x Inter Kashi FC | YouTube 📺 YouTube da Indian Super League, Indian Super League |
-| 11:00 | Indiano | Odisha FC x Sporting Club Delhi | YouTube 📺 YouTube da Indian Super League, Indian Super League |
-| 11:30 | Campeonato Saudita | Al-Fateh x Al Kholood | a confirmar |
-| 11:45 | Saudita | Al Shabab x Neom | Canal GOAT |
-| 12:00 | Egipcio | Arab Contractors x Modern Sport | Link Alviverde |
-| 13:00 | Copa Intercontinental | PSG x Mamelodi Sundowns | Globo, sportv, CazéTV, ge tv, Globoplay |
-| 14:00 | Grego | Atromitos x AEK | SportyNet, YouTube SportyNet |
-| 14:30 | Saudita | Al Fayha x Al Nassr | sportv2, XSports, Canal GOAT |
-| 15:00 | Egipcio | Al Masry x Ghazl El Mahalla | Link Alviverde |
-| 15:00 | Copa del Rey | Castellén x Albacete | Disney+ |
-| 15:00 | Futebol | Castellón x Albacete | Disney+ |
-| 15:00 | Copa Maria Bonita | CRB x Mixto/PB | Canal GOAT, Canal GOL Brasil, FPF TV |
-| 15:00 | Copa del Rey | Girona x Alavés | Disney+ |
-| 15:00 | Copa del Rey | Reus FCR x Real Sociedad | Disney+ |
-| 16:00 | Players Cup | Sunderland x Everton | YouTube 📺 YouTube da Barclays Women's Super League, Barclays Women's Super League |
-| 16:30 | EFL Cup | Crystal Palace x Sunderland | Disney+ |
-| 17:00 | Copa del Rey | Arosa x Atlético de Madrid | ESPN 4 |
-| 17:00 | Champions League | Bayern de Munique x Barcelona | ESPN 2 |
-| 17:00 | Champions League | Inter de Milão x Arsenal | Disney+ |
-| 17:00 | Champions League | Koge x Benfica | Disney+ |
-| 17:00 | Champions League | Leuven x Chelsea | YouTube Espn Brasil, Disney+ |
-| 17:00 | EFL Cup | Liverpool x Bournemouth | ESPN |
-| 17:00 | Champions League | Lyon x Hacken | Disney+ |
-| 17:00 | Champions League | Manchester City x Austria Vienna | Disney+ |
-| 17:00 | Copa del Rey | Mirandes x Coruña | Disney+ |
-| 17:00 | Coppa Itália | Napoli x Fiorentina | SportyNet, YouTube SportyNet |
-| 17:00 | Champions League | PSG x Juventus | Disney+ |
-| 17:00 | Copa del Rey | Rayo Majadahonda x Osasuna | Disney+ |
-| 17:00 | Champions League | Roma x Real Madrid | ESPN 3 |
-| 17:00 | Copa del Rey | Sant Andreu x Valencia | Disney+ |
-| 17:00 | Champions League | Servette x Paris FC | Disney+ |
-| 17:45 | Taça de Portugal | Sporting x Atlético (Portugal) | YouTube UOL Esporte, UOL Play, Canal UOL, UOL Esporte |
-| 20:30 | Paulistão | Palmeiras x Ferroviária (final, ida) | Record News, sportv, CazéTV, YouTube Record News, HBO Max |
-| 21:30 | Campeonato Colombiano | Bucaramanga x Santa Fe | a confirmar |
+| 08:30 | Indiano | Mumbai City FC x Mohun Bagan Super Giant | YouTube 📺 YouTube da Indian Super League, Indian Super League |
+| 11:00 | Indiano | Bengaluru FC x East Bengal FC | YouTube 📺 YouTube da Indian Super League, Indian Super League |
+| 11:45 | Saudita | Al Riyadh x Al Ittihad | Canal GOAT |
+| 12:00 | Libertadores | sorteio das fases preliminares | ESPN, ge tv, YouTube CONMEBOL Libertadores |
+| 13:00 | Campeonato Saudita | Al-Hilal Saudi x Abha | a confirmar |
+| 13:00 | Super Cup UAE/Qatar | Al Shamal x Shabab Al Ahli | YouTube 📺 YouTube do UOL Esporte, UOL Play, UOL Esporte |
+| 14:30 | Saudita | Al Hilal x Abha | BandSports, XSports, Canal GOAT |
+| 15:00 | Copa del Rey | Andorra x Tenerife | Disney+ |
+| 15:00 | Copa del Rey | Cadiz x Sporting Gijén | Disney+ |
+| 15:00 | Copa Maria Bonita | Piripiri x Vitória | Canal GOAT, Canal GOL Brasil, FPF TV |
+| 16:00 | Taça de Portugal | Leiria x Porto | UOL Play |
+| 17:00 | Conference League | Ajax x Getafe | CazéTV |
+| 17:00 | Conference League | Atalanta x Mjallby AIF | CazéTV |
+| 17:00 | Conference League | Borac x Riga FC | CazéTV |
+| 17:00 | Conference League | Braga x Egnatia | CazéTV |
+| 17:00 | Conference League | CSKA Sofia x FC Thun | CazéTV |
+| 17:00 | Conference League | Estrela Vermelha x Trabzonspor | CazéTV |
+| 17:00 | Conference League | FK Crvena Zvezda x Trabzonspor | a confirmar |
+| 17:00 | EFL Cup | Fleetwood x Everton | ESPN 4 |
+| 17:00 | Conference League | Gent x Brann | CazéTV |
+| 17:00 | Copa del Rey | Granada x Athletic Bilbao | Disney+ |
+| 17:00 | Conference League | Inter Club d'Escaldes x Aarhus | a confirmar |
+| 17:00 | Conference League | Inter Escaldes x AGF Fodbold | CazéTV |
+| 17:00 | Conference League | Jablonec x Iberia | CazéTV |
+| 17:00 | Conference League | Kauno Žalgiris x SC Freiburg | CazéTV |
+| 17:00 | Conference League | Lugano x Sint-Truiden | CazéTV |
+| 17:00 | Conference League | Midtjylland x Hajduk Split | CazéTV |
+| 17:00 | Conference League | Monaco x Lincoln Red Imps | CazéTV |
+| 17:00 | Conference League | Nordsjaelland x KuPS | CazéTV |
+| 17:00 | Conference League | Pafos x Heart Of Midlothian | a confirmar |
+| 17:00 | Conference League | Pafos x Hearts | CazéTV |
+| 17:00 | Conference League | Panathinaikos x Brighton | CazéTV |
+| 17:00 | Copa del Rey | Real Avila x Real Madrid | Disney+ |
+| 17:00 | Conference League | Twente x Kairat Almaty | CazéTV |
+| 17:00 | Conference League | U Craiova x Copenhagen | CazéTV |
+| 17:45 | Taça de Portugal | Benfica x Tondela | UOL Play |
+| 20:00 | Copa Maria Bonita | Ceará x ABC/União | Canal GOAT, Canal GOL Brasil, FPF TV |
 
 Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->

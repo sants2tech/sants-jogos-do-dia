@@ -1,92 +1,50 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-16T21:18:33.338305-03:00",
+  "gerado_em": "2026-12-17T04:22:46.190288-03:00",
   "fuso_horario": "America/Sao_Paulo",
-  "hoje": "2026-12-16",
+  "hoje": "2026-12-17",
   "escopo": "futebol",
   "dias": 1,
-  "total": 35,
+  "total": 37,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
-      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16",
-      "eventos": 91,
+      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17",
+      "eventos": 60,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 86,
+      "eventos": 44,
       "erro": null
     },
     {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 86,
+      "eventos": 44,
       "erro": null
     },
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
-      "eventos": 4,
+      "eventos": 23,
       "erro": null
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
   "jogos": [
     {
-      "id": "2026-12-16-0700-kashima-x-machida",
-      "esporte": "Futebol",
-      "categoria": "Japonês",
-      "titulo": "Kashima x Machida",
-      "mandante": "Kashima",
-      "visitante": "Machida",
-      "data": "2026-12-16",
-      "hora": "07:00",
-      "inicio_iso": "2026-12-16T07:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Canal Zico 10",
-          "chave": "canal-zico-10",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "canal-zico-10"
-        ],
-        "canal_principal_chave": "canal-zico-10"
-      }
-    },
-    {
-      "id": "2026-12-16-0800-chennaiyin-fc-x-inter-kashi-fc",
+      "id": "2026-12-17-0830-mumbai-city-fc-x-mohun-bagan-super-giant",
       "esporte": "Futebol",
       "categoria": "Indiano",
-      "titulo": "Chennaiyin FC x Inter Kashi FC",
-      "mandante": "Chennaiyin FC",
-      "visitante": "Inter Kashi FC",
-      "data": "2026-12-16",
-      "hora": "08:00",
-      "inicio_iso": "2026-12-16T08:00:00-03:00",
-      "status": "encerrado",
+      "titulo": "Mumbai City FC x Mohun Bagan Super Giant",
+      "mandante": "Mumbai City FC",
+      "visitante": "Mohun Bagan Super Giant",
+      "data": "2026-12-17",
+      "hora": "08:30",
+      "inicio_iso": "2026-12-17T08:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -105,15 +63,15 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
@@ -125,16 +83,16 @@
       }
     },
     {
-      "id": "2026-12-16-1100-odisha-fc-x-sporting-club-delhi",
+      "id": "2026-12-17-1100-bengaluru-fc-x-east-bengal-fc",
       "esporte": "Futebol",
       "categoria": "Indiano",
-      "titulo": "Odisha FC x Sporting Club Delhi",
-      "mandante": "Odisha FC",
-      "visitante": "Sporting Club Delhi",
-      "data": "2026-12-16",
+      "titulo": "Bengaluru FC x East Bengal FC",
+      "mandante": "Bengaluru FC",
+      "visitante": "East Bengal FC",
+      "data": "2026-12-17",
       "hora": "11:00",
-      "inicio_iso": "2026-12-16T11:00:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-17T11:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -153,15 +111,15 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
@@ -173,16 +131,116 @@
       }
     },
     {
-      "id": "2026-12-16-1130-al-fateh-x-al-kholood",
+      "id": "2026-12-17-1145-al-riyadh-x-al-ittihad",
+      "esporte": "Futebol",
+      "categoria": "Saudita",
+      "titulo": "Al Riyadh x Al Ittihad",
+      "mandante": "Al Riyadh",
+      "visitante": "Al Ittihad",
+      "data": "2026-12-17",
+      "hora": "11:45",
+      "inicio_iso": "2026-12-17T11:45:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOAT",
+          "chave": "canal-goat",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-goat"
+        ],
+        "canal_principal_chave": "canal-goat"
+      }
+    },
+    {
+      "id": "2026-12-17-1200-sorteio-das-fases-preliminares",
+      "esporte": "Futebol",
+      "categoria": "Libertadores",
+      "titulo": "sorteio das fases preliminares",
+      "mandante": null,
+      "visitante": null,
+      "data": "2026-12-17",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-17T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "ge tv",
+          "chave": "ge-tv",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube CONMEBOL Libertadores",
+          "chave": "youtube-conmebol-libertadores",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn",
+          "ge-tv",
+          "youtube-conmebol-libertadores"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2026-12-17-1300-al-hilal-saudi-x-abha",
       "esporte": "Futebol",
       "categoria": "Campeonato Saudita",
-      "titulo": "Al-Fateh x Al Kholood",
-      "mandante": "Al-Fateh",
-      "visitante": "Al Kholood",
-      "data": "2026-12-16",
-      "hora": "11:30",
-      "inicio_iso": "2026-12-16T11:30:00-03:00",
-      "status": "encerrado",
+      "titulo": "Al-Hilal Saudi x Abha",
+      "mandante": "Al-Hilal Saudi",
+      "visitante": "Abha",
+      "data": "2026-12-17",
+      "hora": "13:00",
+      "inicio_iso": "2026-12-17T13:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -199,68 +257,32 @@
       }
     },
     {
-      "id": "2026-12-16-1145-al-shabab-x-neom",
+      "id": "2026-12-17-1300-al-shamal-x-shabab-al-ahli",
       "esporte": "Futebol",
-      "categoria": "Saudita",
-      "titulo": "Al Shabab x Neom",
-      "mandante": "Al Shabab",
-      "visitante": "Neom",
-      "data": "2026-12-16",
-      "hora": "11:45",
-      "inicio_iso": "2026-12-16T11:45:00-03:00",
-      "status": "encerrado",
+      "categoria": "Super Cup UAE/Qatar",
+      "titulo": "Al Shamal x Shabab Al Ahli",
+      "mandante": "Al Shamal",
+      "visitante": "Shabab Al Ahli",
+      "data": "2026-12-17",
+      "hora": "13:00",
+      "inicio_iso": "2026-12-17T13:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "Canal GOAT",
-          "chave": "canal-goat",
+          "nome": "YouTube 📺 YouTube do UOL Esporte",
+          "chave": "youtube-uol-esporte",
           "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "nome": "UOL Play",
+          "chave": "uol-play",
+          "tipo": "streaming"
         },
         {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "canal-goat"
-        ],
-        "canal_principal_chave": "canal-goat"
-      }
-    },
-    {
-      "id": "2026-12-16-1200-arab-contractors-x-modern-sport",
-      "esporte": "Futebol",
-      "categoria": "Egipcio",
-      "titulo": "Arab Contractors x Modern Sport",
-      "mandante": "Arab Contractors",
-      "visitante": "Modern Sport",
-      "data": "2026-12-16",
-      "hora": "12:00",
-      "inicio_iso": "2026-12-16T12:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Link Alviverde",
-          "chave": "link-alviverde",
+          "nome": "UOL Esporte",
+          "chave": "uol-esporte",
           "tipo": "outro"
         }
       ],
@@ -268,155 +290,43 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "link-alviverde"
+          "youtube-uol-esporte",
+          "uol-play",
+          "uol-esporte"
         ],
-        "canal_principal_chave": "link-alviverde"
+        "canal_principal_chave": "youtube-uol-esporte"
       }
     },
     {
-      "id": "2026-12-16-1300-psg-x-mamelodi-sundowns",
-      "esporte": "Futebol",
-      "categoria": "Copa Intercontinental",
-      "titulo": "PSG x Mamelodi Sundowns",
-      "mandante": "PSG",
-      "visitante": "Mamelodi Sundowns",
-      "data": "2026-12-16",
-      "hora": "13:00",
-      "inicio_iso": "2026-12-16T13:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Globo",
-          "chave": "globo",
-          "tipo": "tv_aberta"
-        },
-        {
-          "nome": "sportv",
-          "chave": "sportv",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "CazéTV",
-          "chave": "cazetv",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "ge tv",
-          "chave": "ge-tv",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Globoplay",
-          "chave": "globoplay",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "globo",
-          "sportv",
-          "cazetv",
-          "ge-tv",
-          "globoplay"
-        ],
-        "canal_principal_chave": "globo"
-      }
-    },
-    {
-      "id": "2026-12-16-1400-atromitos-x-aek",
-      "esporte": "Futebol",
-      "categoria": "Grego",
-      "titulo": "Atromitos x AEK",
-      "mandante": "Atromitos",
-      "visitante": "AEK",
-      "data": "2026-12-16",
-      "hora": "14:00",
-      "inicio_iso": "2026-12-16T14:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "SportyNet",
-          "chave": "sportynet",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "YouTube SportyNet",
-          "chave": "youtube-sportynet",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "sportynet",
-          "youtube-sportynet"
-        ],
-        "canal_principal_chave": "sportynet"
-      }
-    },
-    {
-      "id": "2026-12-16-1430-al-fayha-x-al-nassr",
+      "id": "2026-12-17-1430-al-hilal-x-abha",
       "esporte": "Futebol",
       "categoria": "Saudita",
-      "titulo": "Al Fayha x Al Nassr",
-      "mandante": "Al Fayha",
-      "visitante": "Al Nassr",
-      "data": "2026-12-16",
+      "titulo": "Al Hilal x Abha",
+      "mandante": "Al Hilal",
+      "visitante": "Abha",
+      "data": "2026-12-17",
       "hora": "14:30",
-      "inicio_iso": "2026-12-16T14:30:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-17T14:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "sportv2",
-          "chave": "sportv2",
+          "nome": "BandSports",
+          "chave": "bandsports",
           "tipo": "tv_fechada"
         },
         {
@@ -434,117 +344,37 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "sportv2",
+          "bandsports",
           "xsports",
           "canal-goat"
         ],
-        "canal_principal_chave": "sportv2"
+        "canal_principal_chave": "bandsports"
       }
     },
     {
-      "id": "2026-12-16-1500-al-masry-x-ghazl-el-mahalla",
-      "esporte": "Futebol",
-      "categoria": "Egipcio",
-      "titulo": "Al Masry x Ghazl El Mahalla",
-      "mandante": "Al Masry",
-      "visitante": "Ghazl El Mahalla",
-      "data": "2026-12-16",
-      "hora": "15:00",
-      "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Link Alviverde",
-          "chave": "link-alviverde",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "link-alviverde"
-        ],
-        "canal_principal_chave": "link-alviverde"
-      }
-    },
-    {
-      "id": "2026-12-16-1500-castellen-x-albacete",
+      "id": "2026-12-17-1500-andorra-x-tenerife",
       "esporte": "Futebol",
       "categoria": "Copa del Rey",
-      "titulo": "Castellén x Albacete",
-      "mandante": "Castellén",
-      "visitante": "Albacete",
-      "data": "2026-12-16",
+      "titulo": "Andorra x Tenerife",
+      "mandante": "Andorra",
+      "visitante": "Tenerife",
+      "data": "2026-12-17",
       "hora": "15:00",
-      "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1500-castellon-x-albacete",
-      "esporte": "Futebol",
-      "categoria": "Futebol",
-      "titulo": "Castellón x Albacete",
-      "mandante": "Castellón",
-      "visitante": "Albacete",
-      "data": "2026-12-16",
-      "hora": "15:00",
-      "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-17T15:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -557,12 +387,16 @@
       "confianca": "alta",
       "fontes": [
         {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
@@ -573,16 +407,58 @@
       }
     },
     {
-      "id": "2026-12-16-1500-crb-x-mixto-pb",
+      "id": "2026-12-17-1500-cadiz-x-sporting-gijen",
+      "esporte": "Futebol",
+      "categoria": "Copa del Rey",
+      "titulo": "Cadiz x Sporting Gijén",
+      "mandante": "Cadiz",
+      "visitante": "Sporting Gijén",
+      "data": "2026-12-17",
+      "hora": "15:00",
+      "inicio_iso": "2026-12-17T15:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "disney-plus"
+        ],
+        "canal_principal_chave": "disney-plus"
+      }
+    },
+    {
+      "id": "2026-12-17-1500-piripiri-x-vitoria",
       "esporte": "Futebol",
       "categoria": "Copa Maria Bonita",
-      "titulo": "CRB x Mixto/PB",
-      "mandante": "CRB",
-      "visitante": "Mixto/PB",
-      "data": "2026-12-16",
+      "titulo": "Piripiri x Vitória",
+      "mandante": "Piripiri",
+      "visitante": "Vitória",
+      "data": "2026-12-17",
       "hora": "15:00",
-      "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-17T15:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -606,15 +482,15 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
@@ -627,957 +503,289 @@
       }
     },
     {
-      "id": "2026-12-16-1500-girona-x-alaves",
-      "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Girona x Alavés",
-      "mandante": "Girona",
-      "visitante": "Alavés",
-      "data": "2026-12-16",
-      "hora": "15:00",
-      "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1500-reus-fcr-x-real-sociedad",
-      "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Reus FCR x Real Sociedad",
-      "mandante": "Reus FCR",
-      "visitante": "Real Sociedad",
-      "data": "2026-12-16",
-      "hora": "15:00",
-      "inicio_iso": "2026-12-16T15:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1600-sunderland-x-everton",
-      "esporte": "Futebol",
-      "categoria": "Players Cup",
-      "titulo": "Sunderland x Everton",
-      "mandante": "Sunderland",
-      "visitante": "Everton",
-      "data": "2026-12-16",
-      "hora": "16:00",
-      "inicio_iso": "2026-12-16T16:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "YouTube 📺 YouTube da Barclays Women's Super League",
-          "chave": "youtube-barclays-women-s-super-league",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Barclays Women's Super League",
-          "chave": "barclays-women-s-super-league",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "youtube-barclays-women-s-super-league",
-          "barclays-women-s-super-league"
-        ],
-        "canal_principal_chave": "youtube-barclays-women-s-super-league"
-      }
-    },
-    {
-      "id": "2026-12-16-1630-crystal-palace-x-sunderland",
-      "esporte": "Futebol",
-      "categoria": "EFL Cup",
-      "titulo": "Crystal Palace x Sunderland",
-      "mandante": "Crystal Palace",
-      "visitante": "Sunderland",
-      "data": "2026-12-16",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-16T16:30:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-arosa-x-atletico-de-madrid",
-      "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Arosa x Atlético de Madrid",
-      "mandante": "Arosa",
-      "visitante": "Atlético de Madrid",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 4",
-          "chave": "espn4",
-          "tipo": "tv_fechada"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn4"
-        ],
-        "canal_principal_chave": "espn4"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-bayern-de-munique-x-barcelona",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Bayern de Munique x Barcelona",
-      "mandante": "Bayern de Munique",
-      "visitante": "Barcelona",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 2",
-          "chave": "espn2",
-          "tipo": "tv_fechada"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn2"
-        ],
-        "canal_principal_chave": "espn2"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-inter-de-milao-x-arsenal",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Inter de Milão x Arsenal",
-      "mandante": "Inter de Milão",
-      "visitante": "Arsenal",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-koge-x-benfica",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Koge x Benfica",
-      "mandante": "Koge",
-      "visitante": "Benfica",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-leuven-x-chelsea",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Leuven x Chelsea",
-      "mandante": "Leuven",
-      "visitante": "Chelsea",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "YouTube Espn Brasil",
-          "chave": "youtube-espn",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "youtube-espn",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "youtube-espn"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-liverpool-x-bournemouth",
-      "esporte": "Futebol",
-      "categoria": "EFL Cup",
-      "titulo": "Liverpool x Bournemouth",
-      "mandante": "Liverpool",
-      "visitante": "Bournemouth",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN",
-          "chave": "espn",
-          "tipo": "tv_fechada"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn"
-        ],
-        "canal_principal_chave": "espn"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-lyon-x-hacken",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Lyon x Hacken",
-      "mandante": "Lyon",
-      "visitante": "Hacken",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-manchester-city-x-austria-vienna",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Manchester City x Austria Vienna",
-      "mandante": "Manchester City",
-      "visitante": "Austria Vienna",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-mirandes-x-coruna",
-      "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Mirandes x Coruña",
-      "mandante": "Mirandes",
-      "visitante": "Coruña",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-napoli-x-fiorentina",
-      "esporte": "Futebol",
-      "categoria": "Coppa Itália",
-      "titulo": "Napoli x Fiorentina",
-      "mandante": "Napoli",
-      "visitante": "Fiorentina",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "SportyNet",
-          "chave": "sportynet",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "YouTube SportyNet",
-          "chave": "youtube-sportynet",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "sportynet",
-          "youtube-sportynet"
-        ],
-        "canal_principal_chave": "sportynet"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-psg-x-juventus",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "PSG x Juventus",
-      "mandante": "PSG",
-      "visitante": "Juventus",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-rayo-majadahonda-x-osasuna",
-      "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Rayo Majadahonda x Osasuna",
-      "mandante": "Rayo Majadahonda",
-      "visitante": "Osasuna",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-roma-x-real-madrid",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Roma x Real Madrid",
-      "mandante": "Roma",
-      "visitante": "Real Madrid",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 3",
-          "chave": "espn3",
-          "tipo": "tv_fechada"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn3"
-        ],
-        "canal_principal_chave": "espn3"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-sant-andreu-x-valencia",
-      "esporte": "Futebol",
-      "categoria": "Copa del Rey",
-      "titulo": "Sant Andreu x Valencia",
-      "mandante": "Sant Andreu",
-      "visitante": "Valencia",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1700-servette-x-paris-fc",
-      "esporte": "Futebol",
-      "categoria": "Champions League",
-      "titulo": "Servette x Paris FC",
-      "mandante": "Servette",
-      "visitante": "Paris FC",
-      "data": "2026-12-16",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-16T17:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-16-1745-sporting-x-atletico-portugal",
+      "id": "2026-12-17-1600-leiria-x-porto",
       "esporte": "Futebol",
       "categoria": "Taça de Portugal",
-      "titulo": "Sporting x Atlético (Portugal)",
-      "mandante": "Sporting",
-      "visitante": "Atlético (Portugal)",
-      "data": "2026-12-16",
-      "hora": "17:45",
-      "inicio_iso": "2026-12-16T17:45:00-03:00",
-      "status": "encerrado",
+      "titulo": "Leiria x Porto",
+      "mandante": "Leiria",
+      "visitante": "Porto",
+      "data": "2026-12-17",
+      "hora": "16:00",
+      "inicio_iso": "2026-12-17T16:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
-        {
-          "nome": "YouTube UOL Esporte",
-          "chave": "youtube-uol-esporte",
-          "tipo": "youtube"
-        },
         {
           "nome": "UOL Play",
           "chave": "uol-play",
           "tipo": "streaming"
-        },
-        {
-          "nome": "Canal UOL",
-          "chave": "canal-uol",
-          "tipo": "outro"
-        },
-        {
-          "nome": "UOL Esporte",
-          "chave": "uol-esporte",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "youtube-uol-esporte",
-          "uol-play",
-          "canal-uol",
-          "uol-esporte"
+          "uol-play"
         ],
-        "canal_principal_chave": "youtube-uol-esporte"
+        "canal_principal_chave": "uol-play"
       }
     },
     {
-      "id": "2026-12-16-2030-palmeiras-x-ferroviaria-final-ida",
+      "id": "2026-12-17-1700-ajax-x-getafe",
       "esporte": "Futebol",
-      "categoria": "Paulistão",
-      "titulo": "Palmeiras x Ferroviária (final, ida)",
-      "mandante": "Palmeiras",
-      "visitante": "Ferroviária (final, ida)",
-      "data": "2026-12-16",
-      "hora": "20:30",
-      "inicio_iso": "2026-12-16T20:30:00-03:00",
-      "status": "ao_vivo",
+      "categoria": "Conference League",
+      "titulo": "Ajax x Getafe",
+      "mandante": "Ajax",
+      "visitante": "Getafe",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "Record News",
-          "chave": "record-news",
-          "tipo": "tv_aberta"
-        },
-        {
-          "nome": "sportv",
-          "chave": "sportv",
-          "tipo": "tv_fechada"
-        },
-        {
           "nome": "CazéTV",
           "chave": "cazetv",
           "tipo": "youtube"
-        },
-        {
-          "nome": "YouTube Record News",
-          "chave": "youtube-record-news",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "HBO Max",
-          "chave": "hbo-max",
-          "tipo": "streaming"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-16"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
         },
         {
           "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-16-12-2026.html"
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/16/agenda-esportiva-desta-quarta-feira-16-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "record-news",
-          "sportv",
-          "cazetv",
-          "youtube-record-news",
-          "hbo-max"
+          "cazetv"
         ],
-        "canal_principal_chave": "record-news"
+        "canal_principal_chave": "cazetv"
       }
     },
     {
-      "id": "2026-12-16-2130-bucaramanga-x-santa-fe",
+      "id": "2026-12-17-1700-atalanta-x-mjallby-aif",
       "esporte": "Futebol",
-      "categoria": "Campeonato Colombiano",
-      "titulo": "Bucaramanga x Santa Fe",
-      "mandante": "Bucaramanga",
-      "visitante": "Santa Fe",
-      "data": "2026-12-16",
-      "hora": "21:30",
-      "inicio_iso": "2026-12-16T21:30:00-03:00",
+      "categoria": "Conference League",
+      "titulo": "Atalanta x Mjallby AIF",
+      "mandante": "Atalanta",
+      "visitante": "Mjallby AIF",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-borac-x-riga-fc",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Borac x Riga FC",
+      "mandante": "Borac",
+      "visitante": "Riga FC",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-braga-x-egnatia",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Braga x Egnatia",
+      "mandante": "Braga",
+      "visitante": "Egnatia",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-cska-sofia-x-fc-thun",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "CSKA Sofia x FC Thun",
+      "mandante": "CSKA Sofia",
+      "visitante": "FC Thun",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-estrela-vermelha-x-trabzonspor",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Estrela Vermelha x Trabzonspor",
+      "mandante": "Estrela Vermelha",
+      "visitante": "Trabzonspor",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-fk-crvena-zvezda-x-trabzonspor",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "FK Crvena Zvezda x Trabzonspor",
+      "mandante": "FK Crvena Zvezda",
+      "visitante": "Trabzonspor",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
       "status": "agendado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
@@ -1592,6 +800,744 @@
       "santstv": {
         "canais_chave": [],
         "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-17-1700-fleetwood-x-everton",
+      "esporte": "Futebol",
+      "categoria": "EFL Cup",
+      "titulo": "Fleetwood x Everton",
+      "mandante": "Fleetwood",
+      "visitante": "Everton",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN 4",
+          "chave": "espn4",
+          "tipo": "tv_fechada"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn4"
+        ],
+        "canal_principal_chave": "espn4"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-gent-x-brann",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Gent x Brann",
+      "mandante": "Gent",
+      "visitante": "Brann",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-granada-x-athletic-bilbao",
+      "esporte": "Futebol",
+      "categoria": "Copa del Rey",
+      "titulo": "Granada x Athletic Bilbao",
+      "mandante": "Granada",
+      "visitante": "Athletic Bilbao",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "disney-plus"
+        ],
+        "canal_principal_chave": "disney-plus"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-inter-club-d-escaldes-x-aarhus",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Inter Club d'Escaldes x Aarhus",
+      "mandante": "Inter Club d'Escaldes",
+      "visitante": "Aarhus",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-17-1700-inter-escaldes-x-agf-fodbold",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Inter Escaldes x AGF Fodbold",
+      "mandante": "Inter Escaldes",
+      "visitante": "AGF Fodbold",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-jablonec-x-iberia",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Jablonec x Iberia",
+      "mandante": "Jablonec",
+      "visitante": "Iberia",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-kauno-zalgiris-x-sc-freiburg",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Kauno Žalgiris x SC Freiburg",
+      "mandante": "Kauno Žalgiris",
+      "visitante": "SC Freiburg",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-lugano-x-sint-truiden",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Lugano x Sint-Truiden",
+      "mandante": "Lugano",
+      "visitante": "Sint-Truiden",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-midtjylland-x-hajduk-split",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Midtjylland x Hajduk Split",
+      "mandante": "Midtjylland",
+      "visitante": "Hajduk Split",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-monaco-x-lincoln-red-imps",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Monaco x Lincoln Red Imps",
+      "mandante": "Monaco",
+      "visitante": "Lincoln Red Imps",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-nordsjaelland-x-kups",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Nordsjaelland x KuPS",
+      "mandante": "Nordsjaelland",
+      "visitante": "KuPS",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-pafos-x-heart-of-midlothian",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Pafos x Heart Of Midlothian",
+      "mandante": "Pafos",
+      "visitante": "Heart Of Midlothian",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-17-1700-pafos-x-hearts",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Pafos x Hearts",
+      "mandante": "Pafos",
+      "visitante": "Hearts",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-panathinaikos-x-brighton",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Panathinaikos x Brighton",
+      "mandante": "Panathinaikos",
+      "visitante": "Brighton",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-real-avila-x-real-madrid",
+      "esporte": "Futebol",
+      "categoria": "Copa del Rey",
+      "titulo": "Real Avila x Real Madrid",
+      "mandante": "Real Avila",
+      "visitante": "Real Madrid",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "disney-plus"
+        ],
+        "canal_principal_chave": "disney-plus"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-twente-x-kairat-almaty",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "Twente x Kairat Almaty",
+      "mandante": "Twente",
+      "visitante": "Kairat Almaty",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1700-u-craiova-x-copenhagen",
+      "esporte": "Futebol",
+      "categoria": "Conference League",
+      "titulo": "U Craiova x Copenhagen",
+      "mandante": "U Craiova",
+      "visitante": "Copenhagen",
+      "data": "2026-12-17",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-17T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-17-1745-benfica-x-tondela",
+      "esporte": "Futebol",
+      "categoria": "Taça de Portugal",
+      "titulo": "Benfica x Tondela",
+      "mandante": "Benfica",
+      "visitante": "Tondela",
+      "data": "2026-12-17",
+      "hora": "17:45",
+      "inicio_iso": "2026-12-17T17:45:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "UOL Play",
+          "chave": "uol-play",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "uol-play"
+        ],
+        "canal_principal_chave": "uol-play"
+      }
+    },
+    {
+      "id": "2026-12-17-2000-ceara-x-abc-uniao",
+      "esporte": "Futebol",
+      "categoria": "Copa Maria Bonita",
+      "titulo": "Ceará x ABC/União",
+      "mandante": "Ceará",
+      "visitante": "ABC/União",
+      "data": "2026-12-17",
+      "hora": "20:00",
+      "inicio_iso": "2026-12-17T20:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOAT",
+          "chave": "canal-goat",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Canal GOL Brasil",
+          "chave": "canal-gol-brasil",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "FPF TV",
+          "chave": "fpf-tv",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-17"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-17-12-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/17/agenda-esportiva-desta-quinta-feira-17-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-goat",
+          "canal-gol-brasil",
+          "fpf-tv"
+        ],
+        "canal_principal_chave": "canal-goat"
       }
     }
   ]
