@@ -13,14 +13,14 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 17/12/2026 às 04:22 (horário de Brasília)** · 37 jogos de futebol hoje
+**Atualizado em 17/12/2026 às 12:11 (horário de Brasília)** · 37 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
 | 08:30 | Indiano | Mumbai City FC x Mohun Bagan Super Giant | YouTube 📺 YouTube da Indian Super League, Indian Super League |
 | 11:00 | Indiano | Bengaluru FC x East Bengal FC | YouTube 📺 YouTube da Indian Super League, Indian Super League |
 | 11:45 | Saudita | Al Riyadh x Al Ittihad | Canal GOAT |
-| 12:00 | Libertadores | sorteio das fases preliminares | ESPN, ge tv, YouTube CONMEBOL Libertadores |
+| 12:00 | Libertadores | sorteio das fases preliminares | ESPN, ge tv, YouTube CONMEBOL Libertadores, YouTube Espn Brasil |
 | 13:00 | Campeonato Saudita | Al-Hilal Saudi x Abha | a confirmar |
 | 13:00 | Super Cup UAE/Qatar | Al Shamal x Shabab Al Ahli | YouTube 📺 YouTube do UOL Esporte, UOL Play, UOL Esporte |
 | 14:30 | Saudita | Al Hilal x Abha | BandSports, XSports, Canal GOAT |
