@@ -13,49 +13,36 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 17/12/2026 às 20:41 (horário de Brasília)** · 37 jogos de futebol hoje
+**Atualizado em 18/12/2026 às 02:35 (horário de Brasília)** · 24 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 08:30 | Indiano | Mumbai City FC x Mohun Bagan Super Giant | YouTube Indian Super League, Indian Super League |
-| 11:00 | Indiano | Bengaluru FC x East Bengal FC | YouTube Indian Super League, Indian Super League |
-| 11:45 | Saudita | Al Riyadh x Al Ittihad | Canal GOAT |
-| 12:00 | Libertadores | sorteio das fases preliminares | ESPN, ge tv, YouTube CONMEBOL Libertadores, YouTube Espn Brasil |
-| 13:00 | Campeonato Saudita | Al-Hilal Saudi x Abha | a confirmar |
-| 13:00 | Super Cup UAE/Qatar | Al Shamal x Shabab Al Ahli | YouTube UOL Esporte, UOL Play, UOL Esporte |
-| 14:30 | Saudita | Al Hilal x Abha | BandSports, XSports, Canal GOAT |
-| 15:00 | Copa del Rey | Andorra x Tenerife | Disney+ |
-| 15:00 | Copa del Rey | Cadiz x Sporting Gijén | Disney+ |
-| 15:00 | Copa Maria Bonita | Piripiri x Vitória | Canal GOAT, Canal GOL Brasil, FPF TV |
-| 16:00 | Taça de Portugal | Leiria x Porto | UOL Play |
-| 17:00 | Conference League | Ajax x Getafe | CazéTV |
-| 17:00 | Conference League | Atalanta x Mjallby AIF | CazéTV |
-| 17:00 | Conference League | Borac x Riga FC | CazéTV |
-| 17:00 | Conference League | Braga x Egnatia | CazéTV |
-| 17:00 | Conference League | CSKA Sofia x FC Thun | CazéTV |
-| 17:00 | Conference League | Estrela Vermelha x Trabzonspor | CazéTV |
-| 17:00 | Conference League | FK Crvena Zvezda x Trabzonspor | a confirmar |
-| 17:00 | EFL Cup | Fleetwood x Everton | ESPN 4 |
-| 17:00 | Conference League | Gent x Brann | CazéTV |
-| 17:00 | Copa del Rey | Granada x Athletic Bilbao | Disney+ |
-| 17:00 | Conference League | Inter Club d'Escaldes x Aarhus | a confirmar |
-| 17:00 | Conference League | Inter Escaldes x AGF Fodbold | CazéTV |
-| 17:00 | Conference League | Jablonec x Iberia | CazéTV |
-| 17:00 | Conference League | Kauno Žalgiris x SC Freiburg | CazéTV |
-| 17:00 | Conference League | Lugano x Sint-Truiden | CazéTV |
-| 17:00 | Conference League | Midtjylland x Hajduk Split | CazéTV |
-| 17:00 | Conference League | Monaco x Lincoln Red Imps | CazéTV |
-| 17:00 | Conference League | Nordsjaelland x KuPS | CazéTV |
-| 17:00 | Conference League | Pafos x Heart Of Midlothian | a confirmar |
-| 17:00 | Conference League | Pafos x Hearts | CazéTV |
-| 17:00 | Conference League | Panathinaikos x Brighton | CazéTV |
-| 17:00 | Copa del Rey | Real Avila x Real Madrid | Disney+ |
-| 17:00 | Conference League | Twente x Kairat Almaty | CazéTV |
-| 17:00 | Conference League | U Craiova x Copenhagen | CazéTV |
-| 17:45 | Taça de Portugal | Benfica x Tondela | UOL Play |
-| 20:00 | Copa Maria Bonita | Ceará x ABC/União | Canal GOAT, Canal GOL Brasil, FPF TV |
+| 06:40 | Australiano | Sydney FC x Perth Glory (Campeonato Australiano) | YouTube A-Leagues, YouTube Aleagues |
+| 10:00 | Campeonato Saudita | Al Khaleej Saihat x Al Diriyah | a confirmar |
+| 11:45 | Campeonato Saudita | Al Taawon x Al-Faisaly | a confirmar |
+| 13:00 | Super Cup UAE/Qatar | Al Ain x Al Sadd (Supercopa Emirados Árabes/Catar) | YouTube UOL Esporte, UOL Play, UOL Esporte |
+| 14:00 | Campeonato Turco | Amed x Göztepe | a confirmar |
+| 14:00 | Campeonato Turco | Kasımpaşa x Fenerbahçe | a confirmar |
+| 14:00 | Turco | Kasimpasa x Fenerbahce | ESPN 4 |
+| 14:30 | Saudita | Al Taawoun x Al Faisaly (Campeonato Saudita) | BandSports |
+| 14:30 | 2.Bundesliga | Cottbus x Kiel | OneFootball |
+| 14:30 | Alemão | Frankfurt x Freiburg (Campeonato Alemão) | DAZN |
+| 14:30 | Série A | Frosinone x Lazio (Série A) | ESPN, Disney+ |
+| 14:30 | 2.Bundesliga | Nürnberg x Osnabrück (2. Bundesliga) | Romário TV |
+| 15:00 | Copa Maria Bonita | Mixto-PB x Sport (Copa Maria Bonita) | Canal GOAT, Canal GOL Brasil, FPF TV |
+| 15:00 | 3.Liga | Viktoria Köln x Mannheim (3. Liga) | OneFootball |
+| 16:00 | Eerste Divisie | Almere x Vitesse | YouTube Link Alviverde, Link Alviverde |
+| 16:00 | Eerste Divisie | Jong PSV x Eindhoven (Eerste Divisie) | YouTube Link Alviverde, Link Alviverde |
+| 16:00 | Campeonato Holandês | Telstar x Willem II | a confirmar |
+| 16:30 | Bundesliga | Bayern x Bremen | sportv, sportv2, XSports, CazéTV, Globoplay |
+| 16:30 | Série B | Hellas Verona x Cremonese (Série B) | SportyNet, YouTube SportyNet |
+| 16:45 | Campeonato Belga | Antwerp x OH Leuven | a confirmar |
+| 16:45 | Série A | Lecce x Inter de Milão (Série A) | ESPN, Disney+ |
+| 17:00 | Português | Torreense x Porto (Campeonato Português) | Canal11.pt |
+| 17:00 | Championship | West Bromwich x Sheffield United (Championship) | ESPN 4 |
+| 23:00 | MLS | Vancouver Whitecaps x New England Revolution (final) | Apple TV |
 
-Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
