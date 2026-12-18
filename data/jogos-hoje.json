@@ -1,23 +1,23 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-18T02:35:49.098976-03:00",
+  "gerado_em": "2026-12-18T09:58:42.807755-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-18",
   "escopo": "futebol",
   "dias": 1,
-  "total": 24,
+  "total": 26,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18",
-      "eventos": 56,
+      "eventos": 60,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 56,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
     },
     {
       "nome": "Auvaro Maia",
@@ -44,7 +44,7 @@
       "data": "2026-12-18",
       "hora": "06:40",
       "inicio_iso": "2026-12-18T06:40:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -54,9 +54,9 @@
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube Aleagues",
-          "chave": "youtube-aleagues",
-          "tipo": "youtube"
+          "nome": "Aleagues",
+          "chave": "aleagues",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -66,10 +66,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -77,7 +73,7 @@
       "santstv": {
         "canais_chave": [
           "youtube-a-leagues",
-          "youtube-aleagues"
+          "aleagues"
         ],
         "canal_principal_chave": "youtube-a-leagues"
       }
@@ -171,10 +167,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -186,6 +178,40 @@
           "uol-esporte"
         ],
         "canal_principal_chave": "youtube-uol-esporte"
+      }
+    },
+    {
+      "id": "2026-12-18-1330-london-city-x-manchester-city",
+      "esporte": "Futebol",
+      "categoria": "Inglês",
+      "titulo": "London City x Manchester City",
+      "mandante": "London City",
+      "visitante": "Manchester City",
+      "data": "2026-12-18",
+      "hora": "13:30",
+      "inicio_iso": "2026-12-18T13:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOAT",
+          "chave": "canal-goat",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-goat"
+        ],
+        "canal_principal_chave": "canal-goat"
       }
     },
     {
@@ -267,10 +293,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -309,10 +331,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -339,6 +357,11 @@
       "transmissao": "confirmada",
       "canais": [
         {
+          "nome": "Jovem Pan Esportes",
+          "chave": "jovem-pan-esportes",
+          "tipo": "youtube"
+        },
+        {
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
@@ -351,19 +374,16 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
         "canais_chave": [
+          "jovem-pan-esportes",
           "onefootball"
         ],
-        "canal_principal_chave": "onefootball"
+        "canal_principal_chave": "jovem-pan-esportes"
       }
     },
     {
@@ -391,10 +411,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -440,10 +456,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         },
@@ -485,10 +497,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -539,10 +547,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -581,10 +585,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -630,10 +630,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -676,10 +672,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -767,10 +759,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         },
@@ -820,10 +808,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -896,10 +880,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         },
@@ -943,10 +923,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -985,10 +961,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -998,6 +970,40 @@
           "espn4"
         ],
         "canal_principal_chave": "espn4"
+      }
+    },
+    {
+      "id": "2026-12-18-2300-monterrey-x-america-final-ida",
+      "esporte": "Futebol",
+      "categoria": "Mexicano",
+      "titulo": "Monterrey x América (final, ida)",
+      "mandante": "Monterrey",
+      "visitante": "América (final, ida)",
+      "data": "2026-12-18",
+      "hora": "23:00",
+      "inicio_iso": "2026-12-18T23:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "LIGA FEMENIL BBVA",
+          "chave": "liga-femenil-bbva",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "liga-femenil-bbva"
+        ],
+        "canal_principal_chave": "liga-femenil-bbva"
       }
     },
     {
@@ -1025,10 +1031,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
