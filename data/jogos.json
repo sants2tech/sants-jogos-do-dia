@@ -1,11 +1,11 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-18T09:58:42.807755-03:00",
+  "gerado_em": "2026-12-18T15:11:44.206899-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-18",
   "escopo": "futebol",
   "dias": 1,
-  "total": 26,
+  "total": 27,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
@@ -16,8 +16,8 @@
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "eventos": 56,
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
@@ -66,6 +66,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -88,7 +92,7 @@
       "data": "2026-12-18",
       "hora": "10:00",
       "inicio_iso": "2026-12-18T10:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -105,6 +109,40 @@
       }
     },
     {
+      "id": "2026-12-18-1130-al-taawoun-x-al-faisaly",
+      "esporte": "Futebol",
+      "categoria": "Saudita",
+      "titulo": "Al Taawoun x Al Faisaly",
+      "mandante": "Al Taawoun",
+      "visitante": "Al Faisaly",
+      "data": "2026-12-18",
+      "hora": "11:30",
+      "inicio_iso": "2026-12-18T11:30:00-03:00",
+      "status": "encerrado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "BandSports",
+          "chave": "bandsports",
+          "tipo": "tv_fechada"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "bandsports"
+        ],
+        "canal_principal_chave": "bandsports"
+      }
+    },
+    {
       "id": "2026-12-18-1145-al-taawon-x-al-faisaly",
       "esporte": "Futebol",
       "categoria": "Campeonato Saudita",
@@ -114,7 +152,7 @@
       "data": "2026-12-18",
       "hora": "11:45",
       "inicio_iso": "2026-12-18T11:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -140,7 +178,7 @@
       "data": "2026-12-18",
       "hora": "13:00",
       "inicio_iso": "2026-12-18T13:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -167,6 +205,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -190,7 +232,7 @@
       "data": "2026-12-18",
       "hora": "13:30",
       "inicio_iso": "2026-12-18T13:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -224,7 +266,7 @@
       "data": "2026-12-18",
       "hora": "14:00",
       "inicio_iso": "2026-12-18T14:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -250,7 +292,7 @@
       "data": "2026-12-18",
       "hora": "14:00",
       "inicio_iso": "2026-12-18T14:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -276,7 +318,7 @@
       "data": "2026-12-18",
       "hora": "14:00",
       "inicio_iso": "2026-12-18T14:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -293,6 +335,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -307,14 +353,14 @@
     {
       "id": "2026-12-18-1430-al-taawoun-x-al-faisaly-campeonato-saudita",
       "esporte": "Futebol",
-      "categoria": "Saudita",
+      "categoria": "Futebol",
       "titulo": "Al Taawoun x Al Faisaly (Campeonato Saudita)",
       "mandante": "Al Taawoun",
       "visitante": "Al Faisaly (Campeonato Saudita)",
       "data": "2026-12-18",
       "hora": "14:30",
       "inicio_iso": "2026-12-18T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -327,8 +373,8 @@
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -352,7 +398,7 @@
       "data": "2026-12-18",
       "hora": "14:30",
       "inicio_iso": "2026-12-18T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -372,6 +418,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -396,7 +446,7 @@
       "data": "2026-12-18",
       "hora": "14:30",
       "inicio_iso": "2026-12-18T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -411,6 +461,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -434,7 +488,7 @@
       "data": "2026-12-18",
       "hora": "14:30",
       "inicio_iso": "2026-12-18T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -454,6 +508,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -482,7 +540,7 @@
       "data": "2026-12-18",
       "hora": "14:30",
       "inicio_iso": "2026-12-18T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -497,6 +555,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -520,7 +582,7 @@
       "data": "2026-12-18",
       "hora": "15:00",
       "inicio_iso": "2026-12-18T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -547,6 +609,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -570,7 +636,7 @@
       "data": "2026-12-18",
       "hora": "15:00",
       "inicio_iso": "2026-12-18T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -585,6 +651,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -630,6 +700,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -672,6 +746,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -759,6 +837,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         },
@@ -808,6 +890,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -880,6 +966,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         },
@@ -923,6 +1013,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/18/agenda-esportiva-desta-sexta-feira-18-onde-assistir-na-tv-e-streaming/"
         }
@@ -959,6 +1053,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1031,6 +1129,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-18"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/ agenda-esportiva-sexta-feira-18-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",

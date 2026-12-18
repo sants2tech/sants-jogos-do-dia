@@ -13,19 +13,20 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 18/12/2026 às 09:58 (horário de Brasília)** · 26 jogos de futebol hoje
+**Atualizado em 18/12/2026 às 15:11 (horário de Brasília)** · 27 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
 | 06:40 | Australiano | Sydney FC x Perth Glory (Campeonato Australiano) | YouTube A-Leagues, Aleagues |
 | 10:00 | Campeonato Saudita | Al Khaleej Saihat x Al Diriyah | a confirmar |
+| 11:30 | Saudita | Al Taawoun x Al Faisaly | BandSports |
 | 11:45 | Campeonato Saudita | Al Taawon x Al-Faisaly | a confirmar |
 | 13:00 | Super Cup UAE/Qatar | Al Ain x Al Sadd (Supercopa Emirados Árabes/Catar) | YouTube UOL Esporte, UOL Play, UOL Esporte |
 | 13:30 | Inglês | London City x Manchester City | Canal GOAT |
 | 14:00 | Campeonato Turco | Amed x Göztepe | a confirmar |
 | 14:00 | Campeonato Turco | Kasımpaşa x Fenerbahçe | a confirmar |
 | 14:00 | Turco | Kasimpasa x Fenerbahce | ESPN 4 |
-| 14:30 | Saudita | Al Taawoun x Al Faisaly (Campeonato Saudita) | BandSports |
+| 14:30 | Futebol | Al Taawoun x Al Faisaly (Campeonato Saudita) | BandSports |
 | 14:30 | 2.Bundesliga | Cottbus x Kiel | Jovem Pan Esportes, OneFootball |
 | 14:30 | Alemão | Frankfurt x Freiburg (Campeonato Alemão) | DAZN |
 | 14:30 | Série A | Frosinone x Lazio (Série A) | ESPN, Disney+ |
@@ -44,7 +45,7 @@ internet, de hora em hora, pelo GitHub Actions.
 | 23:00 | Mexicano | Monterrey x América (final, ida) | LIGA FEMENIL BBVA |
 | 23:00 | MLS | Vancouver Whitecaps x New England Revolution (final) | Apple TV |
 
-Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
