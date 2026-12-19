@@ -1,11 +1,11 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-19T16:09:26.584708-03:00",
+  "gerado_em": "2026-12-19T19:17:09.306219-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-19",
   "escopo": "futebol",
   "dias": 1,
-  "total": 91,
+  "total": 90,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
@@ -16,8 +16,8 @@
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "eventos": 103,
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
@@ -57,6 +57,11 @@
           "nome": "YouTube Canal GOL Brasil",
           "chave": "youtube-canal-gol-brasil",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Canal GOL Brasil",
+          "chave": "youtube-transmissao-canal-gol-brasil",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -66,6 +71,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -73,7 +82,8 @@
       "santstv": {
         "canais_chave": [
           "canal-gol-brasil",
-          "youtube-canal-gol-brasil"
+          "youtube-canal-gol-brasil",
+          "youtube-transmissao-canal-gol-brasil"
         ],
         "canal_principal_chave": "canal-gol-brasil"
       }
@@ -110,6 +120,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -140,6 +154,11 @@
           "nome": "Canal Zico 10",
           "chave": "canal-zico-10",
           "tipo": "youtube"
+        },
+        {
+          "nome": "Transmissão: Canal Zico 10",
+          "chave": "transmissao-canal-zico-10",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -149,13 +168,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "canal-zico-10"
+          "canal-zico-10",
+          "transmissao-canal-zico-10"
         ],
         "canal_principal_chave": "canal-zico-10"
       }
@@ -183,6 +207,11 @@
           "nome": "YouTube Canal GOL Brasil",
           "chave": "youtube-canal-gol-brasil",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Canal GOL Brasil",
+          "chave": "youtube-transmissao-canal-gol-brasil",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -192,6 +221,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -199,7 +232,8 @@
       "santstv": {
         "canais_chave": [
           "canal-gol-brasil",
-          "youtube-canal-gol-brasil"
+          "youtube-canal-gol-brasil",
+          "youtube-transmissao-canal-gol-brasil"
         ],
         "canal_principal_chave": "canal-gol-brasil"
       }
@@ -248,6 +282,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -257,13 +296,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -320,6 +364,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -329,13 +378,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -363,6 +417,11 @@
           "nome": "YouTube Romário TV",
           "chave": "youtube-romario-tv",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Romário TV",
+          "chave": "youtube-transmissao-romario-tv",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -372,6 +431,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -379,7 +442,8 @@
       "santstv": {
         "canais_chave": [
           "romario-tv",
-          "youtube-romario-tv"
+          "youtube-romario-tv",
+          "youtube-transmissao-romario-tv"
         ],
         "canal_principal_chave": "romario-tv"
       }
@@ -407,6 +471,11 @@
           "nome": "YouTube Jovem Pan Esportes",
           "chave": "youtube-jovem-pan-esportes",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Jovem Pan Esportes",
+          "chave": "youtube-transmissao-jovem-pan-esportes",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -416,6 +485,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -423,7 +496,8 @@
       "santstv": {
         "canais_chave": [
           "jovem-pan-esportes",
-          "youtube-jovem-pan-esportes"
+          "youtube-jovem-pan-esportes",
+          "youtube-transmissao-jovem-pan-esportes"
         ],
         "canal_principal_chave": "jovem-pan-esportes"
       }
@@ -446,6 +520,11 @@
           "nome": "ESPN 4",
           "chave": "espn4",
           "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Transmissão: ESPN4",
+          "chave": "transmissao-espn4",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -455,13 +534,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "espn4"
+          "espn4",
+          "transmissao-espn4"
         ],
         "canal_principal_chave": "espn4"
       }
@@ -489,6 +573,11 @@
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: ESPN",
+          "chave": "transmissao-espn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -496,6 +585,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -509,7 +602,8 @@
       "santstv": {
         "canais_chave": [
           "espn",
-          "disney-plus"
+          "disney-plus",
+          "transmissao-espn"
         ],
         "canal_principal_chave": "espn"
       }
@@ -544,6 +638,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -610,6 +708,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -619,13 +722,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -648,6 +756,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -657,13 +770,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -696,6 +814,11 @@
           "nome": "YouTube Canal GOAT",
           "chave": "youtube-canal-goat",
           "tipo": "youtube"
+        },
+        {
+          "nome": "Transmissão: XSports",
+          "chave": "transmissao-xsports",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -703,6 +826,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -713,7 +840,8 @@
         "canais_chave": [
           "xsports",
           "canal-goat",
-          "youtube-canal-goat"
+          "youtube-canal-goat",
+          "transmissao-xsports"
         ],
         "canal_principal_chave": "xsports"
       }
@@ -748,6 +876,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -806,6 +938,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -815,13 +952,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -844,6 +986,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -853,13 +1000,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -882,6 +1034,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -891,13 +1048,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -920,6 +1082,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -929,13 +1096,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -997,6 +1169,11 @@
           "nome": "YouTube CazéTV",
           "chave": "youtube-cazetv",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: CazéTV",
+          "chave": "youtube-transmissao-cazetv",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -1004,6 +1181,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1017,7 +1198,8 @@
       "santstv": {
         "canais_chave": [
           "cazetv",
-          "youtube-cazetv"
+          "youtube-cazetv",
+          "youtube-transmissao-cazetv"
         ],
         "canal_principal_chave": "cazetv"
       }
@@ -1059,7 +1241,7 @@
     {
       "id": "2026-12-19-1000-wurzburger-kickers-x-gro-aspach",
       "esporte": "Futebol",
-      "categoria": "CAMPEONATO ALEMÃO – 3. LIGA",
+      "categoria": "Jogos de futebol deste sábado (19/12)",
       "titulo": "Würzburger Kickers x Großaspach",
       "mandante": "Würzburger Kickers",
       "visitante": "Großaspach",
@@ -1074,10 +1256,19 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
-      "confianca": "media",
+      "confianca": "alta",
       "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
         {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
@@ -1085,7 +1276,8 @@
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -1108,6 +1300,11 @@
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: Disney+ Premium",
+          "chave": "transmissao-disney-premium",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1115,6 +1312,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1127,7 +1328,8 @@
       ],
       "santstv": {
         "canais_chave": [
-          "disney-plus"
+          "disney-plus",
+          "transmissao-disney-premium"
         ],
         "canal_principal_chave": "disney-plus"
       }
@@ -1150,6 +1352,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1157,6 +1364,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1169,7 +1380,8 @@
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -1197,6 +1409,11 @@
           "nome": "YouTube Canal GOAT",
           "chave": "youtube-canal-goat",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Canal GOAT",
+          "chave": "youtube-transmissao-canal-goat",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -1204,6 +1421,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1217,7 +1438,8 @@
       "santstv": {
         "canais_chave": [
           "canal-goat",
-          "youtube-canal-goat"
+          "youtube-canal-goat",
+          "youtube-transmissao-canal-goat"
         ],
         "canal_principal_chave": "canal-goat"
       }
@@ -1255,6 +1477,11 @@
           "nome": "Globoplay",
           "chave": "globoplay",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: sportv",
+          "chave": "transmissao-sportv",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1262,6 +1489,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1277,7 +1508,8 @@
           "sportv",
           "sportynet",
           "youtube-sportynet",
-          "globoplay"
+          "globoplay",
+          "transmissao-sportv"
         ],
         "canal_principal_chave": "sportv"
       }
@@ -1300,6 +1532,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1307,6 +1544,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1319,7 +1560,8 @@
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -1407,6 +1649,11 @@
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: ESPN",
+          "chave": "transmissao-espn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1414,6 +1661,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1427,7 +1678,8 @@
       "santstv": {
         "canais_chave": [
           "espn",
-          "disney-plus"
+          "disney-plus",
+          "transmissao-espn"
         ],
         "canal_principal_chave": "espn"
       }
@@ -1507,6 +1759,11 @@
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: ESPN4",
+          "chave": "transmissao-espn4",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1514,6 +1771,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1527,7 +1788,8 @@
       "santstv": {
         "canais_chave": [
           "espn4",
-          "disney-plus"
+          "disney-plus",
+          "transmissao-espn4"
         ],
         "canal_principal_chave": "espn4"
       }
@@ -1557,6 +1819,11 @@
           "tipo": "youtube"
         },
         {
+          "nome": "YouTube Transmissão: CazéTV",
+          "chave": "youtube-transmissao-cazetv",
+          "tipo": "youtube"
+        },
+        {
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
@@ -1567,6 +1834,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1581,6 +1852,7 @@
         "canais_chave": [
           "cazetv",
           "youtube-cazetv",
+          "youtube-transmissao-cazetv",
           "disney-plus"
         ],
         "canal_principal_chave": "cazetv"
@@ -1611,6 +1883,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1648,40 +1924,6 @@
       "santstv": {
         "canais_chave": [],
         "canal_principal_chave": null
-      }
-    },
-    {
-      "id": "2026-12-19-1200-nottingham-forest-x-everton",
-      "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Nottingham Forest x Everton",
-      "mandante": "Nottingham Forest",
-      "visitante": "Everton",
-      "data": "2026-12-19",
-      "hora": "12:00",
-      "inicio_iso": "2026-12-19T12:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
       }
     },
     {
@@ -1796,6 +2038,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1805,13 +2052,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -1933,6 +2185,11 @@
           "nome": "YouTube CazéTV",
           "chave": "youtube-cazetv",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: CazéTV",
+          "chave": "youtube-transmissao-cazetv",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -1940,6 +2197,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1953,7 +2214,8 @@
       "santstv": {
         "canais_chave": [
           "cazetv",
-          "youtube-cazetv"
+          "youtube-cazetv",
+          "youtube-transmissao-cazetv"
         ],
         "canal_principal_chave": "cazetv"
       }
@@ -1976,6 +2238,11 @@
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: Disney+ Premium",
+          "chave": "transmissao-disney-premium",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -1983,6 +2250,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1995,7 +2266,8 @@
       ],
       "santstv": {
         "canais_chave": [
-          "disney-plus"
+          "disney-plus",
+          "transmissao-disney-premium"
         ],
         "canal_principal_chave": "disney-plus"
       }
@@ -2018,6 +2290,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2027,13 +2304,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -2081,6 +2363,11 @@
           "nome": "YouTube Canal GOAT",
           "chave": "youtube-canal-goat",
           "tipo": "youtube"
+        },
+        {
+          "nome": "Transmissão: Band",
+          "chave": "transmissao-band",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2088,6 +2375,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2101,7 +2392,8 @@
           "sportv3",
           "canal-goat",
           "esporte-na-band",
-          "youtube-canal-goat"
+          "youtube-canal-goat",
+          "transmissao-band"
         ],
         "canal_principal_chave": "band"
       }
@@ -2133,6 +2425,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2162,6 +2458,11 @@
           "nome": "ESPN 2",
           "chave": "espn2",
           "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Transmissão: ESPN2",
+          "chave": "transmissao-espn2",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2169,6 +2470,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2181,7 +2486,8 @@
       ],
       "santstv": {
         "canais_chave": [
-          "espn2"
+          "espn2",
+          "transmissao-espn2"
         ],
         "canal_principal_chave": "espn2"
       }
@@ -2196,7 +2502,7 @@
       "data": "2026-12-19",
       "hora": "14:00",
       "inicio_iso": "2026-12-19T14:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2204,6 +2510,11 @@
           "nome": "ESPN 4",
           "chave": "espn4",
           "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Transmissão: ESPN4",
+          "chave": "transmissao-espn4",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2213,13 +2524,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "espn4"
+          "espn4",
+          "transmissao-espn4"
         ],
         "canal_principal_chave": "espn4"
       }
@@ -2234,7 +2550,7 @@
       "data": "2026-12-19",
       "hora": "14:00",
       "inicio_iso": "2026-12-19T14:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2254,6 +2570,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2278,13 +2598,18 @@
       "data": "2026-12-19",
       "hora": "14:00",
       "inicio_iso": "2026-12-19T14:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
           "nome": "YouTube Arkema Première Ligue",
           "chave": "youtube-arkema-premiere-ligue",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Arkema Première Ligue",
+          "chave": "youtube-transmissao-arkema-premiere-ligue",
           "tipo": "youtube"
         },
         {
@@ -2300,6 +2625,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2307,6 +2636,7 @@
       "santstv": {
         "canais_chave": [
           "youtube-arkema-premiere-ligue",
+          "youtube-transmissao-arkema-premiere-ligue",
           "arkema-premiere-ligue"
         ],
         "canal_principal_chave": "youtube-arkema-premiere-ligue"
@@ -2322,13 +2652,18 @@
       "data": "2026-12-19",
       "hora": "14:00",
       "inicio_iso": "2026-12-19T14:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
           "nome": "YouTube Arkema Première Ligue",
           "chave": "youtube-arkema-premiere-ligue",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Arkema Première Ligue",
+          "chave": "youtube-transmissao-arkema-premiere-ligue",
           "tipo": "youtube"
         },
         {
@@ -2344,6 +2679,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2351,6 +2690,7 @@
       "santstv": {
         "canais_chave": [
           "youtube-arkema-premiere-ligue",
+          "youtube-transmissao-arkema-premiere-ligue",
           "arkema-premiere-ligue"
         ],
         "canal_principal_chave": "youtube-arkema-premiere-ligue"
@@ -2366,7 +2706,7 @@
       "data": "2026-12-19",
       "hora": "14:00",
       "inicio_iso": "2026-12-19T14:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2378,6 +2718,11 @@
         {
           "nome": "YouTube CazéTV",
           "chave": "youtube-cazetv",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: CazéTV",
+          "chave": "youtube-transmissao-cazetv",
           "tipo": "youtube"
         },
         {
@@ -2393,6 +2738,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -2405,6 +2754,7 @@
         "canais_chave": [
           "cazetv",
           "youtube-cazetv",
+          "youtube-transmissao-cazetv",
           "disney-plus"
         ],
         "canal_principal_chave": "cazetv"
@@ -2420,13 +2770,18 @@
       "data": "2026-12-19",
       "hora": "14:00",
       "inicio_iso": "2026-12-19T14:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
           "nome": "YouTube Arkema Première Ligue",
           "chave": "youtube-arkema-premiere-ligue",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Arkema Première Ligue",
+          "chave": "youtube-transmissao-arkema-premiere-ligue",
           "tipo": "youtube"
         },
         {
@@ -2442,6 +2797,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2449,6 +2808,7 @@
       "santstv": {
         "canais_chave": [
           "youtube-arkema-premiere-ligue",
+          "youtube-transmissao-arkema-premiere-ligue",
           "arkema-premiere-ligue"
         ],
         "canal_principal_chave": "youtube-arkema-premiere-ligue"
@@ -2464,13 +2824,18 @@
       "data": "2026-12-19",
       "hora": "14:00",
       "inicio_iso": "2026-12-19T14:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
           "nome": "YouTube Arkema Première Ligue",
           "chave": "youtube-arkema-premiere-ligue",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Arkema Première Ligue",
+          "chave": "youtube-transmissao-arkema-premiere-ligue",
           "tipo": "youtube"
         },
         {
@@ -2486,6 +2851,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2493,6 +2862,7 @@
       "santstv": {
         "canais_chave": [
           "youtube-arkema-premiere-ligue",
+          "youtube-transmissao-arkema-premiere-ligue",
           "arkema-premiere-ligue"
         ],
         "canal_principal_chave": "youtube-arkema-premiere-ligue"
@@ -2508,10 +2878,15 @@
       "data": "2026-12-19",
       "hora": "14:15",
       "inicio_iso": "2026-12-19T14:15:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
+        {
+          "nome": "Transmissão: YouTube da SportyNet",
+          "chave": "transmissao-youtube-da-sportynet",
+          "tipo": "youtube"
+        },
         {
           "nome": "YouTube SportyNet",
           "chave": "youtube-sportynet",
@@ -2525,15 +2900,20 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
+          "transmissao-youtube-da-sportynet",
           "youtube-sportynet"
         ],
-        "canal_principal_chave": "youtube-sportynet"
+        "canal_principal_chave": "transmissao-youtube-da-sportynet"
       }
     },
     {
@@ -2546,7 +2926,7 @@
       "data": "2026-12-19",
       "hora": "14:15",
       "inicio_iso": "2026-12-19T14:15:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -2572,7 +2952,7 @@
       "data": "2026-12-19",
       "hora": "14:30",
       "inicio_iso": "2026-12-19T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2585,6 +2965,11 @@
           "nome": "YouTube Canal GOAT",
           "chave": "youtube-canal-goat",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: Canal GOAT",
+          "chave": "youtube-transmissao-canal-goat",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -2594,6 +2979,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2601,7 +2990,8 @@
       "santstv": {
         "canais_chave": [
           "canal-goat",
-          "youtube-canal-goat"
+          "youtube-canal-goat",
+          "youtube-transmissao-canal-goat"
         ],
         "canal_principal_chave": "canal-goat"
       }
@@ -2616,7 +3006,7 @@
       "data": "2026-12-19",
       "hora": "14:30",
       "inicio_iso": "2026-12-19T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2650,7 +3040,7 @@
       "data": "2026-12-19",
       "hora": "14:30",
       "inicio_iso": "2026-12-19T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2658,6 +3048,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2667,13 +3062,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -2688,7 +3088,7 @@
       "data": "2026-12-19",
       "hora": "14:30",
       "inicio_iso": "2026-12-19T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2701,6 +3101,11 @@
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: ESPN",
+          "chave": "transmissao-espn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2708,6 +3113,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2721,7 +3130,8 @@
       "santstv": {
         "canais_chave": [
           "espn",
-          "disney-plus"
+          "disney-plus",
+          "transmissao-espn"
         ],
         "canal_principal_chave": "espn"
       }
@@ -2736,7 +3146,7 @@
       "data": "2026-12-19",
       "hora": "14:30",
       "inicio_iso": "2026-12-19T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2749,6 +3159,11 @@
           "nome": "YouTube SportyNet",
           "chave": "youtube-sportynet",
           "tipo": "youtube"
+        },
+        {
+          "nome": "Transmissão: SportyNet",
+          "chave": "transmissao-sportynet",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2756,6 +3171,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2769,7 +3188,8 @@
       "santstv": {
         "canais_chave": [
           "sportynet",
-          "youtube-sportynet"
+          "youtube-sportynet",
+          "transmissao-sportynet"
         ],
         "canal_principal_chave": "sportynet"
       }
@@ -2784,7 +3204,7 @@
       "data": "2026-12-19",
       "hora": "14:30",
       "inicio_iso": "2026-12-19T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2807,6 +3227,11 @@
           "nome": "YouTube Romário TV",
           "chave": "youtube-romario-tv",
           "tipo": "youtube"
+        },
+        {
+          "nome": "Transmissão: XSports",
+          "chave": "transmissao-xsports",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2814,6 +3239,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2829,7 +3258,8 @@
           "sportynet",
           "xsports",
           "romario-tv",
-          "youtube-romario-tv"
+          "youtube-romario-tv",
+          "transmissao-xsports"
         ],
         "canal_principal_chave": "sportynet"
       }
@@ -2844,7 +3274,7 @@
       "data": "2026-12-19",
       "hora": "14:30",
       "inicio_iso": "2026-12-19T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2878,7 +3308,7 @@
       "data": "2026-12-19",
       "hora": "14:45",
       "inicio_iso": "2026-12-19T14:45:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -2904,7 +3334,7 @@
       "data": "2026-12-19",
       "hora": "15:00",
       "inicio_iso": "2026-12-19T15:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -2930,7 +3360,7 @@
       "data": "2026-12-19",
       "hora": "15:00",
       "inicio_iso": "2026-12-19T15:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2953,6 +3383,11 @@
           "nome": "FPF TV",
           "chave": "fpf-tv",
           "tipo": "outro"
+        },
+        {
+          "nome": "Transmissão: FPF TV",
+          "chave": "transmissao-fpf-tv",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -2960,6 +3395,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2971,7 +3410,8 @@
           "canal-goat",
           "canal-gol-brasil",
           "youtube-canal-goat",
-          "fpf-tv"
+          "fpf-tv",
+          "transmissao-fpf-tv"
         ],
         "canal_principal_chave": "canal-goat"
       }
@@ -2986,7 +3426,7 @@
       "data": "2026-12-19",
       "hora": "16:30",
       "inicio_iso": "2026-12-19T16:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -2994,6 +3434,11 @@
           "nome": "OneFootball",
           "chave": "onefootball",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: OneFootball",
+          "chave": "transmissao-onefootball",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -3003,13 +3448,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "onefootball"
+          "onefootball",
+          "transmissao-onefootball"
         ],
         "canal_principal_chave": "onefootball"
       }
@@ -3024,7 +3474,7 @@
       "data": "2026-12-19",
       "hora": "16:45",
       "inicio_iso": "2026-12-19T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -3050,7 +3500,7 @@
       "data": "2026-12-19",
       "hora": "16:45",
       "inicio_iso": "2026-12-19T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -3063,6 +3513,11 @@
           "nome": "Disney+",
           "chave": "disney-plus",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: ESPN",
+          "chave": "transmissao-espn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -3070,6 +3525,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -3083,7 +3542,8 @@
       "santstv": {
         "canais_chave": [
           "espn",
-          "disney-plus"
+          "disney-plus",
+          "transmissao-espn"
         ],
         "canal_principal_chave": "espn"
       }
@@ -3098,7 +3558,7 @@
       "data": "2026-12-19",
       "hora": "16:45",
       "inicio_iso": "2026-12-19T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -3106,6 +3566,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -3113,6 +3578,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -3125,7 +3594,8 @@
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -3140,7 +3610,7 @@
       "data": "2026-12-19",
       "hora": "17:00",
       "inicio_iso": "2026-12-19T17:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -3174,7 +3644,7 @@
       "data": "2026-12-19",
       "hora": "17:00",
       "inicio_iso": "2026-12-19T17:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -3187,6 +3657,11 @@
           "nome": "YouTube CazéTV",
           "chave": "youtube-cazetv",
           "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Transmissão: CazéTV",
+          "chave": "youtube-transmissao-cazetv",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -3194,6 +3669,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -3207,7 +3686,8 @@
       "santstv": {
         "canais_chave": [
           "cazetv",
-          "youtube-cazetv"
+          "youtube-cazetv",
+          "youtube-transmissao-cazetv"
         ],
         "canal_principal_chave": "cazetv"
       }
@@ -3222,7 +3702,7 @@
       "data": "2026-12-19",
       "hora": "17:00",
       "inicio_iso": "2026-12-19T17:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -3237,6 +3717,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -3260,7 +3744,7 @@
       "data": "2026-12-19",
       "hora": "17:00",
       "inicio_iso": "2026-12-19T17:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -3268,6 +3752,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -3277,13 +3766,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -3298,7 +3792,7 @@
       "data": "2026-12-19",
       "hora": "17:00",
       "inicio_iso": "2026-12-19T17:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -3324,7 +3818,7 @@
       "data": "2026-12-19",
       "hora": "17:30",
       "inicio_iso": "2026-12-19T17:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -3350,7 +3844,7 @@
       "data": "2026-12-19",
       "hora": "19:00",
       "inicio_iso": "2026-12-19T19:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -3363,6 +3857,11 @@
           "nome": "ESPN 4",
           "chave": "espn4",
           "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Transmissão: ESPN4",
+          "chave": "transmissao-espn4",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -3372,6 +3871,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -3379,7 +3882,8 @@
       "santstv": {
         "canais_chave": [
           "espn",
-          "espn4"
+          "espn4",
+          "transmissao-espn4"
         ],
         "canal_principal_chave": "espn"
       }
@@ -3417,6 +3921,11 @@
           "nome": "FPF TV",
           "chave": "fpf-tv",
           "tipo": "outro"
+        },
+        {
+          "nome": "Transmissão: FPF TV",
+          "chave": "transmissao-fpf-tv",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -3424,6 +3933,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -3435,7 +3948,8 @@
           "canal-goat",
           "canal-gol-brasil",
           "youtube-canal-goat",
-          "fpf-tv"
+          "fpf-tv",
+          "transmissao-fpf-tv"
         ],
         "canal_principal_chave": "canal-goat"
       }
@@ -3458,6 +3972,11 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -3467,13 +3986,18 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/19/agenda-esportiva-deste-sabado-19-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -3496,18 +4020,28 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "volta)",
+          "chave": "volta",
+          "tipo": "outro"
         }
       ],
-      "confianca": "media",
+      "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "volta"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -3610,6 +4144,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-19"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-sabado-19-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
