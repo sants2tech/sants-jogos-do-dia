@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-18T19:08:58.416445-03:00",
+  "gerado_em": "2026-12-18T22:24:19.006129-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-18",
   "escopo": "futebol",
@@ -862,7 +862,7 @@
       "data": "2026-12-18",
       "hora": "16:45",
       "inicio_iso": "2026-12-18T16:45:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -888,7 +888,7 @@
       "data": "2026-12-18",
       "hora": "16:45",
       "inicio_iso": "2026-12-18T16:45:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -936,7 +936,7 @@
       "data": "2026-12-18",
       "hora": "17:00",
       "inicio_iso": "2026-12-18T17:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -974,7 +974,7 @@
       "data": "2026-12-18",
       "hora": "17:00",
       "inicio_iso": "2026-12-18T17:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
