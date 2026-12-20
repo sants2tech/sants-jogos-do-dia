@@ -1,23 +1,23 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-20T03:34:24.810678-03:00",
+  "gerado_em": "2026-12-20T10:30:46.128831-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-20",
   "escopo": "futebol",
   "dias": 1,
-  "total": 75,
+  "total": 78,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20",
-      "eventos": 122,
+      "eventos": 126,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "eventos": 121,
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
@@ -44,7 +44,7 @@
       "data": "2026-12-20",
       "hora": "02:15",
       "inicio_iso": "2026-12-20T02:15:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -78,7 +78,7 @@
       "data": "2026-12-20",
       "hora": "03:00",
       "inicio_iso": "2026-12-20T03:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -98,6 +98,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -122,7 +126,7 @@
       "data": "2026-12-20",
       "hora": "03:00",
       "inicio_iso": "2026-12-20T03:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -142,6 +146,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -166,7 +174,7 @@
       "data": "2026-12-20",
       "hora": "07:30",
       "inicio_iso": "2026-12-20T07:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -183,6 +191,40 @@
       }
     },
     {
+      "id": "2026-12-20-0800-celta-de-vigo-x-granada",
+      "esporte": "Futebol",
+      "categoria": "Copa da Rainha",
+      "titulo": "Celta de Vigo x Granada",
+      "mandante": "Celta de Vigo",
+      "visitante": "Granada",
+      "data": "2026-12-20",
+      "hora": "08:00",
+      "inicio_iso": "2026-12-20T08:00:00-03:00",
+      "status": "encerrado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "RC Celta",
+          "chave": "rc-celta",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "rc-celta"
+        ],
+        "canal_principal_chave": "rc-celta"
+      }
+    },
+    {
       "id": "2026-12-20-0800-valencia-x-real-sociedad",
       "esporte": "Futebol",
       "categoria": "Copa da Rainha",
@@ -192,7 +234,7 @@
       "data": "2026-12-20",
       "hora": "08:00",
       "inicio_iso": "2026-12-20T08:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -212,6 +254,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -236,7 +282,7 @@
       "data": "2026-12-20",
       "hora": "08:15",
       "inicio_iso": "2026-12-20T08:15:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -262,7 +308,7 @@
       "data": "2026-12-20",
       "hora": "08:30",
       "inicio_iso": "2026-12-20T08:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -287,6 +333,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -316,7 +366,7 @@
       "data": "2026-12-20",
       "hora": "08:30",
       "inicio_iso": "2026-12-20T08:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -336,6 +386,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -360,7 +414,7 @@
       "data": "2026-12-20",
       "hora": "09:00",
       "inicio_iso": "2026-12-20T09:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -375,6 +429,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -402,12 +460,12 @@
       "data": "2026-12-20",
       "hora": "09:00",
       "inicio_iso": "2026-12-20T09:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube Women’s Super League",
+          "nome": "YouTube Women's Super League",
           "chave": "youtube-women-s-super-league",
           "tipo": "youtube"
         },
@@ -422,6 +480,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -446,7 +508,7 @@
       "data": "2026-12-20",
       "hora": "09:00",
       "inicio_iso": "2026-12-20T09:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -466,6 +528,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -490,7 +556,7 @@
       "data": "2026-12-20",
       "hora": "09:00",
       "inicio_iso": "2026-12-20T09:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -512,6 +578,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -525,6 +595,40 @@
       }
     },
     {
+      "id": "2026-12-20-0900-rsb-berkane-x-union-touarga",
+      "esporte": "Futebol",
+      "categoria": "Marroquino",
+      "titulo": "RSB Berkane x Union Touarga",
+      "mandante": "RSB Berkane",
+      "visitante": "Union Touarga",
+      "data": "2026-12-20",
+      "hora": "09:00",
+      "inicio_iso": "2026-12-20T09:00:00-03:00",
+      "status": "ao_vivo",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
       "id": "2026-12-20-0930-darmstadt-x-greuther-furth",
       "esporte": "Futebol",
       "categoria": "2.Bundesliga",
@@ -534,7 +638,7 @@
       "data": "2026-12-20",
       "hora": "09:30",
       "inicio_iso": "2026-12-20T09:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -549,6 +653,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -572,7 +680,7 @@
       "data": "2026-12-20",
       "hora": "09:30",
       "inicio_iso": "2026-12-20T09:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -587,6 +695,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -610,7 +722,7 @@
       "data": "2026-12-20",
       "hora": "09:30",
       "inicio_iso": "2026-12-20T09:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -625,6 +737,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -648,7 +764,7 @@
       "data": "2026-12-20",
       "hora": "09:30",
       "inicio_iso": "2026-12-20T09:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -663,6 +779,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -690,7 +810,7 @@
       "data": "2026-12-20",
       "hora": "09:30",
       "inicio_iso": "2026-12-20T09:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -705,6 +825,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -728,7 +852,7 @@
       "data": "2026-12-20",
       "hora": "10:00",
       "inicio_iso": "2026-12-20T10:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -743,6 +867,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -766,7 +894,7 @@
       "data": "2026-12-20",
       "hora": "10:00",
       "inicio_iso": "2026-12-20T10:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -781,6 +909,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -804,7 +936,7 @@
       "data": "2026-12-20",
       "hora": "10:00",
       "inicio_iso": "2026-12-20T10:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -819,6 +951,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -846,7 +982,7 @@
       "data": "2026-12-20",
       "hora": "10:00",
       "inicio_iso": "2026-12-20T10:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -872,7 +1008,7 @@
       "data": "2026-12-20",
       "hora": "10:00",
       "inicio_iso": "2026-12-20T10:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -887,6 +1023,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -910,7 +1050,7 @@
       "data": "2026-12-20",
       "hora": "10:30",
       "inicio_iso": "2026-12-20T10:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -936,7 +1076,7 @@
       "data": "2026-12-20",
       "hora": "10:30",
       "inicio_iso": "2026-12-20T10:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -951,6 +1091,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1000,6 +1144,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -1036,7 +1184,7 @@
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube Women’s Super League",
+          "nome": "YouTube Women's Super League",
           "chave": "youtube-women-s-super-league",
           "tipo": "youtube"
         },
@@ -1056,6 +1204,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1108,6 +1260,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -1150,6 +1306,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1200,6 +1360,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -1242,6 +1406,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1288,6 +1456,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -1325,6 +1497,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1369,6 +1545,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -1399,7 +1579,7 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube Women’s Super League",
+          "nome": "YouTube Women's Super League",
           "chave": "youtube-women-s-super-league",
           "tipo": "youtube"
         },
@@ -1414,6 +1594,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1465,6 +1649,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -1497,7 +1685,7 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube Women’s Super League",
+          "nome": "YouTube Women's Super League",
           "chave": "youtube-women-s-super-league",
           "tipo": "youtube"
         },
@@ -1512,6 +1700,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1579,6 +1771,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -1615,6 +1811,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1660,6 +1860,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -1697,6 +1901,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1737,6 +1945,40 @@
       }
     },
     {
+      "id": "2026-12-20-1200-us-sidi-slimane-x-municipale",
+      "esporte": "Futebol",
+      "categoria": "Marroquino",
+      "titulo": "US Sidi Slimane x Municipale",
+      "mandante": "US Sidi Slimane",
+      "visitante": "Municipale",
+      "data": "2026-12-20",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-20T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
       "id": "2026-12-20-1215-celta-de-vigo-x-atletico-de-madrid",
       "esporte": "Futebol",
       "categoria": "LaLiga",
@@ -1761,6 +2003,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1803,6 +2049,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1869,6 +2119,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -1905,6 +2159,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -1947,6 +2205,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2022,6 +2284,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2065,6 +2331,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2114,6 +2384,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -2155,6 +2429,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2204,6 +2482,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -2247,6 +2529,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -2287,6 +2573,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2332,6 +2622,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2371,6 +2665,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2407,6 +2705,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2451,6 +2753,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2487,6 +2793,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2529,6 +2839,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2621,6 +2935,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2684,6 +3002,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2725,6 +3047,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2769,6 +3095,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -2805,6 +3135,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2859,6 +3193,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -2903,6 +3241,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -2943,6 +3285,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -2988,6 +3334,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/20/agenda-esportiva-deste-domingo-20-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -3022,18 +3372,28 @@
           "nome": "ESPN",
           "chave": "espn",
           "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
         }
       ],
-      "confianca": "media",
+      "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "espn"
+          "espn",
+          "disney-plus"
         ],
         "canal_principal_chave": "espn"
       }
@@ -3103,6 +3463,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-20"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-jogos-hoje-domingo-20-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
