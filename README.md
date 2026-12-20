@@ -13,7 +13,7 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 20/12/2026 às 10:30 (horário de Brasília)** · 78 jogos de futebol hoje
+**Atualizado em 20/12/2026 às 15:34 (horário de Brasília)** · 78 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
@@ -27,7 +27,7 @@ internet, de hora em hora, pelo GitHub Actions.
 | 08:30 | Série A | Fiorentina x Bologna | SportyNet, YouTube SportyNet, Disney+ |
 | 08:30 | Indiano | Sporting Club Delhi x Churchill Brothers (Indiano) | YouTube YouTube Indian Super League, Indian Super League |
 | 09:00 | Escocês | Aberdeen x Celtic (Escocês) | Canal GOL Brasil |
-| 09:00 | Inglês | Charlton Athletic x Arsenal | YouTube Women's Super League, Barclays Women's Super League |
+| 09:00 | Inglês | Charlton Athletic x Arsenal | YouTube Women’s Super League, Barclays Women's Super League |
 | 09:00 | Inglês B | Durham x Ipswich Town | YouTube WSL 2, Barclays Women’s Super League 2 |
 | 09:00 | Inglês | Manchester City x Everton | XSports, Canal GOAT |
 | 09:00 | Marroquino | RSB Berkane x Union Touarga | DAZN |
@@ -44,7 +44,7 @@ internet, de hora em hora, pelo GitHub Actions.
 | 10:30 | Campeonato Holandês | Cambuur x Groningen | a confirmar |
 | 10:30 | Eredivisie | Feyenoord x Twente | Disney+ |
 | 11:00 | Premier League | Brighton x Ipswich | ESPN, Disney+ |
-| 11:00 | Inglês | Liverpool x Crystal Palace | YouTube Espn Brasil, YouTube Women's Super League, Disney+, Barclays Women's Super League |
+| 11:00 | Inglês | Liverpool x Crystal Palace | YouTube Espn Brasil, YouTube Women’s Super League, Disney+, Barclays Women's Super League |
 | 11:00 | Inglês B | Newcastle x Watford | YouTube WSL 2, Barclays Women’s Super League 2 |
 | 11:00 | Premier League | Nottingham x Everton | ESPN 4, Disney+ |
 | 11:00 | Indiano | Odisha FC x Kerala Blasters (Indiano) | YouTube YouTube Indian Super League, Indian Super League |
@@ -52,9 +52,9 @@ internet, de hora em hora, pelo GitHub Actions.
 | 11:00 | Inglês B | Southampton x Wolverhampton | YouTube WSL 2, Barclays Women’s Super League 2 |
 | 11:00 | Série A | Torino x Cagliari | Disney+ |
 | 11:00 | Série A | Venezia x Monza | Disney+ |
-| 11:00 | Inglês | West Ham x Birmingham | YouTube Women's Super League, Barclays Women's Super League |
+| 11:00 | Inglês | West Ham x Birmingham | YouTube Women’s Super League, Barclays Women's Super League |
 | 11:30 | Bundesliga | Freiburg x Stuttgart | SportyNet, Jovem Pan Esportes, YouTube SportyNet |
-| 11:30 | Inglês | Manchester United x Tottenham | YouTube Women's Super League, Barclays Women's Super League |
+| 11:30 | Inglês | Manchester United x Tottenham | YouTube Women’s Super League, Barclays Women's Super League |
 | 11:30 | Campeonato Escocês | Rangers x Heart Of Midlothian | a confirmar |
 | 11:30 | Escocês | Rangers x Hearts (Escocês) | Canal GOL Brasil |
 | 12:00 | Alemão | Hamburgo x Bayern de Munique (Alemão) | DAZN |
@@ -92,11 +92,11 @@ internet, de hora em hora, pelo GitHub Actions.
 | 17:00 | LaLiga | A Coruna x Real Madrid | CazéTV |
 | 17:00 | LaLiga2 | Castellón x Granada | DAZN |
 | 17:30 | Liga Portugal | Santa Clara x Vitória de Guimarães | YouTube Espn Brasil, Disney+ |
-| 18:00 | Amistosos | Despedida de Carlos Tevez | ESPN, Disney+ |
+| 18:00 | Amistosos | Despedida de Carlos Tevez | ESPN |
 | 19:00 | Adiós Apache | despedida de Carlos Tevez, com Messi | ESPN, Disney+ |
 | 19:00 | Futebol 7 | Craque do Amanhã x Escola de Lutas José Aldo | sportv |
 
-Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
