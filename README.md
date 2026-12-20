@@ -13,100 +13,85 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 19/12/2026 às 22:12 (horário de Brasília)** · 90 jogos de futebol hoje
+**Atualizado em 20/12/2026 às 03:34 (horário de Brasília)** · 75 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 01:00 | Australiano | Wellington Phoenix x Auckland | Canal GOL Brasil, YouTube Canal GOL Brasil |
-| 03:00 | Australiano | Brisbane Roar x Wanderers | YouTube A-Leagues, YouTube Aleagues |
-| 03:00 | Japonês | Kashima x Verdy | Canal Zico 10 |
-| 05:40 | Australiano | Melbourne City x Melbourne Victory | Canal GOL Brasil, YouTube Canal GOL Brasil |
-| 07:30 | Campeonato Turco | Konyaspor x Eyüpspor | a confirmar |
-| 08:00 | Alemão | Colônia x Stuttgart | DAZN |
-| 08:00 | Australiano | Perth Glory x Western Sydney Wanderers | YouTube Aleagues |
-| 09:00 | 2.Bundesliga | Karlsruher x Dynamo Dresden | OneFootball |
-| 09:00 | 2.Bundesliga | St. Pauli x Hertha Berlin | Romário TV, YouTube Romário TV |
-| 09:00 | 2.Bundesliga | Wolfsburg x Arminia Bielefeld | Jovem Pan Esportes, YouTube Jovem Pan Esportes |
-| 09:30 | Championship | Birmingham City x West Ham | ESPN 4 |
-| 09:30 | Premier League | Brentford x Newcastle | ESPN, Disney+ |
-| 09:30 | Galês | Cambrian United x Haverfordwest County | YouTube Sgorio, Sgorio |
-| 09:30 | Galês | Cambrian x Hwlffordd | Sgorio |
-| 09:30 | Albanês | Tirana x Vllaznia | DAZN |
-| 09:30 | Albanês | Vora x Laci | DAZN |
-| 09:45 | Inglês | Aston Villa x London City | XSports, Canal GOAT, YouTube Canal GOAT |
-| 09:45 | Inglês | Brighton x Chelsea | YouTube Barclays Women’s Super League, Barclays Women's Super League |
-| 10:00 | Campeonato Turco | Başakşehir x Erzurumspor FK | a confirmar |
-| 10:00 | 3.Liga | Duisburg x Aachen | OneFootball |
-| 10:00 | 3.Liga | Hoffenheim II x Wehen | OneFootball |
-| 10:00 | 3.Liga | Regensburg x Fortuna Koln | OneFootball |
-| 10:00 | 3.Liga | Rostock x Munster | OneFootball |
-| 10:00 | LaLiga2 | Sabadell x Las Palmas | DAZN |
-| 10:00 | LaLiga | Sevilla x Racing Santander | CazéTV, YouTube CazéTV |
-| 10:00 | 3.Liga | Wourzburger Kickers x Grossaspach | OneFootball |
-| 10:00 | CAMPEONATO ALEMÃO – 3. LIGA | Würzburger Kickers x Großaspach | OneFootball |
-| 11:00 | Série A | Sassuolo x Parma | Disney+ |
-| 11:30 | Bundesliga | Augsburg x Paderborn | OneFootball |
-| 11:30 | Bundesliga | Elversberg x Hamburgo | Canal GOAT, YouTube Canal GOAT |
-| 11:30 | Bundesliga | Leverkusen x Frankfurt | sportv, SportyNet, YouTube SportyNet, Globoplay |
-| 11:30 | Bundesliga | Mainz x Colônia | OneFootball |
-| 11:30 | Bundesliga | SV Elversberg x Hamburger SV | a confirmar |
-| 12:00 | Marroquino | ASFAR x Fath de Rabat | DAZN |
-| 12:00 | Premier League | Bournemouth x Coventry | ESPN, Disney+ |
-| 12:00 | Campeonato Escocês | Dundee Utd x Kilmarnock | a confirmar |
-| 12:00 | Campeonato Escocês | Hibernian x ST Johnstone | a confirmar |
-| 12:00 | Premier League | Leeds x Fulham | ESPN 4, Disney+ |
-| 12:00 | Premier League | Manchester City x Hull City | CazéTV, YouTube CazéTV, Disney+ |
-| 12:00 | Português | Marítimo x Rio Ave | Canal11.pt |
-| 12:00 | Campeonato Escocês | Motherwell x Dundee | a confirmar |
-| 12:00 | Marroquino | Phoenix Football x Hilal Témara | DAZN |
-| 12:00 | Marroquino | Raja Ait Iazza x Sporting Casablanca | DAZN |
-| 12:00 | Campeonato Belga | SK Beveren x KV Mechelen | a confirmar |
-| 12:00 | Albanês | Skenderbeu x Partizani | DAZN |
-| 12:00 | Championship | Southampton x Blackburn Rovers | Disney+ |
-| 12:00 | Campeonato Escocês | ST Mirren x Falkirk | a confirmar |
-| 12:15 | LaLiga2 | Ceuta x Eibar | DAZN |
-| 12:15 | LaLiga | Valencia x Espanyol | CazéTV, YouTube CazéTV |
-| 12:30 | Eredivisie | Excelsior x AZ Alkmaar | Disney+ |
-| 12:30 | 3.Liga | Meppen x Ingolstadt | OneFootball |
-| 13:00 | Supercopa Saudita | Al Qadsiah x Al Ahli (semifinal) | Band, BandSports, sportv3, Canal GOAT, Esporte na Band, YouTube Canal GOAT |
-| 13:00 | Super Cup UAE/Qatar | Al Rayyan x Al Wahda | UOL Play |
-| 13:00 | Turco | Galatasaray x Alanyaspor | ESPN 2 |
-| 14:00 | Copa da Rainha | CD Argual x Real Madrid | ESPN 4 |
-| 14:00 | Copa da Rainha | Celta de Vigo x Granada | YouTube RC Celta, RC Celta |
-| 14:00 | Francês | Havre x Toulouse | YouTube Arkema Première Ligue, Arkema Première Ligue |
-| 14:00 | Francês | Lens x Paris FC | YouTube Arkema Première Ligue, Arkema Première Ligue |
-| 14:00 | Série A | Milan x Como | CazéTV, YouTube CazéTV, Disney+ |
-| 14:00 | Francês | Nantes x US Saint Malo | YouTube Arkema Première Ligue, Arkema Première Ligue |
-| 14:00 | Francês | Strasbourg x PSG | YouTube Arkema Première Ligue, Arkema Première Ligue |
-| 14:15 | Grego | Asteras x PAOK | YouTube SportyNet |
-| 14:15 | Campeonato Belga | Cercle Brugge x Zulte Waregem | a confirmar |
-| 14:30 | Saudita | Al Ittihad x Al Shabab | Canal GOAT, YouTube Canal GOAT |
-| 14:30 | LaLiga2 | Burgos x Girona | DAZN |
-| 14:30 | Albanês | Elbasani x Teuta | DAZN |
-| 14:30 | Premier League | Liverpool x Tottenham | ESPN, Disney+ |
-| 14:30 | LaLiga | Osasuna x Villarreal | SportyNet, YouTube SportyNet |
-| 14:30 | Bundesliga | RB Leipzig x Borussia Dortmund | SportyNet, XSports, Romário TV, YouTube Romário TV |
-| 14:30 | LaLiga2 | Real Sociedad B x Córdoba | DAZN |
-| 14:45 | Campeonato Holandês | Fortuna Sittard x Sparta Rotterdam | a confirmar |
-| 15:00 | Liga Portugal | Alverca x GIL Vicente | a confirmar |
-| 15:00 | Copa Maria Bonita | Vitória x Sampaio Corrêa | Canal GOAT, Canal GOL Brasil, YouTube Canal GOAT, FPF TV |
-| 16:30 | 2.Bundesliga | Bochum x Magdeburg | OneFootball |
-| 16:45 | Campeonato Belga | Lommel United x RAAL La Louvière | a confirmar |
-| 16:45 | Série A | Roma x Juventus | ESPN, Disney+ |
-| 16:45 | Belga | Sporting Charleroi x Genk | DAZN |
-| 17:00 | LaLiga2 | Almeria x Valladolid | DAZN |
-| 17:00 | LaLiga | Barcelona x Real Sociedad | CazéTV, YouTube CazéTV |
-| 17:00 | Português | Braga x Vitória de Guimarães | Canal11.pt |
-| 17:00 | Jamaicano | Frazsiers Whip x Wifi United | DAZN |
-| 17:00 | Campeonato Holandês | Utrecht x Heerenveen | a confirmar |
-| 17:30 | Liga Portugal | Arouca x Casa Pia | a confirmar |
-| 19:00 | Troféu dos Campeões | Belgrano x River Plate | ESPN, ESPN 4 |
-| 20:00 | Copa Maria Bonita | Juventude/MA x Ceará | Canal GOAT, Canal GOL Brasil, YouTube Canal GOAT, FPF TV |
-| 20:00 | Jamaicano | Real Mona x Cavalier | DAZN |
-| 22:00 | Nicaraguense | Manágua FC x Esteli (final, volta) | DAZN |
-| 22:00 | CAMPEONATO NICARAGUENSE – FINAL (VOLTA) | Manágua FC x Real Estelí | DAZN |
-| 22:15 | Amistosos | Despedida de Teo Gutierrez | Disney+ |
-| 23:00 | Australiano | Wellington Phoenix x Brisbane Roar | YouTube A-Leagues, YouTube Aleagues |
+| 02:15 | Australiano | Melbourne Victory x Wellington Phoenix | YouTube Aleagues |
+| 03:00 | Australiano | Adelaide United x Newcastle Jets (Australiano) | YouTube Aleagues, YouTube YouTube A-Leagues |
+| 03:00 | Australiano | Sydney FC x Central Coast Mariners (Australiano) | YouTube Aleagues, YouTube YouTube A-Leagues |
+| 07:30 | Campeonato Turco | Gençlerbirliği S.K. x Çorum FK | a confirmar |
+| 08:00 | Copa da Rainha | Valencia x Real Sociedad | YouTube Federação Espanhola de Futebol, Real Federación Española Fútbol |
+| 08:15 | Campeonato Holandês | NEC Nijmegen x ADO Den Haag | a confirmar |
+| 08:30 | Série A | Fiorentina x Bologna | SportyNet, YouTube SportyNet, Disney+ |
+| 08:30 | Indiano | Sporting Club Delhi x Churchill Brothers (Indiano) | YouTube YouTube Indian Super League, Indian Super League |
+| 09:00 | Escocês | Aberdeen x Celtic (Escocês) | Canal GOL Brasil |
+| 09:00 | Inglês | Charlton Athletic x Arsenal | YouTube Women’s Super League, Barclays Women's Super League |
+| 09:00 | Inglês B | Durham x Ipswich Town | YouTube WSL 2, Barclays Women’s Super League 2 |
+| 09:00 | Inglês | Manchester City x Everton | XSports, Canal GOAT |
+| 09:30 | 2.Bundesliga | Darmstadt x Greuther Fürth | OneFootball |
+| 09:30 | 2.Bundesliga | Hannover x Kaiserslautern | OneFootball |
+| 09:30 | 2.Bundesliga | Heidenheim x Braunschweig | OneFootball |
+| 09:30 | Belga | Standard Liège x Anderlecht (Belga) | DAZN |
+| 09:30 | 3.Liga | Stuttgart Il x Saarbrucken | OneFootball |
+| 10:00 | LaLiga2 | Albacete x Mallorca | DAZN |
+| 10:00 | 2.Bundesliga | Bochum x Viktoria Berlin (Alemão B) | Leagues.Football |
+| 10:00 | LaLiga | Rayo Vallecano x Malaga | CazéTV |
+| 10:00 | Campeonato Turco | Samsunspor x Gaziantep FK | a confirmar |
+| 10:00 | Suíço | Vaduz x Lugano (Suíço) | Canal GOL Brasil |
+| 10:30 | Campeonato Holandês | Cambuur x Groningen | a confirmar |
+| 10:30 | Eredivisie | Feyenoord x Twente | Disney+ |
+| 11:00 | Premier League | Brighton x Ipswich | ESPN, Disney+ |
+| 11:00 | Inglês | Liverpool x Crystal Palace | YouTube Espn Brasil, YouTube Women’s Super League, Disney+, Barclays Women's Super League |
+| 11:00 | Inglês B | Newcastle x Watford | YouTube WSL 2, Barclays Women’s Super League 2 |
+| 11:00 | Premier League | Nottingham x Everton | ESPN 4, Disney+ |
+| 11:00 | Indiano | Odisha FC x Kerala Blasters (Indiano) | YouTube YouTube Indian Super League, Indian Super League |
+| 11:00 | Inglês B | Sheffield United x Sunderland | YouTube WSL 2, Barclays Women’s Super League 2 |
+| 11:00 | Inglês B | Southampton x Wolverhampton | YouTube WSL 2, Barclays Women’s Super League 2 |
+| 11:00 | Série A | Torino x Cagliari | Disney+ |
+| 11:00 | Série A | Venezia x Monza | Disney+ |
+| 11:00 | Inglês | West Ham x Birmingham | YouTube Women’s Super League, Barclays Women's Super League |
+| 11:30 | Bundesliga | Freiburg x Stuttgart | SportyNet, Jovem Pan Esportes, YouTube SportyNet |
+| 11:30 | Inglês | Manchester United x Tottenham | YouTube Women’s Super League, Barclays Women's Super League |
+| 11:30 | Campeonato Escocês | Rangers x Heart Of Midlothian | a confirmar |
+| 11:30 | Escocês | Rangers x Hearts (Escocês) | Canal GOL Brasil |
+| 12:00 | Alemão | Hamburgo x Bayern de Munique (Alemão) | DAZN |
+| 12:00 | Inglês B | Leicester x Burnley | YouTube WSL 2, Barclays Women’s Super League 2 |
+| 12:00 | Português | Sporting x Racing Power (Português) | canal11.pt |
+| 12:00 | Campeonato Belga | St. Truiden x Kortrijk | a confirmar |
+| 12:15 | LaLiga | Celta de Vigo x Atlético de Madrid | CazéTV |
+| 12:15 | LaLiga2 | Tenerife x Real Oviedo | DAZN |
+| 12:30 | Liga Portugal | Nacional x Moreirense | a confirmar |
+| 12:30 | 3.Liga | Verl x Havelse | OneFootball |
+| 12:45 | Eredivisie | G.A. Eagles x Ajax | ESPN 3 |
+| 13:00 | Super Cup UAE/Qatar | Al Jazira x Al Gharafa (Supercopa Emirados Árabes/Catar) | UOL Play |
+| 13:00 | Supercopa Saudita | Al Nassr x Al Kholood (semifinal) | Band, BandSports, sportv, XSports, Canal GOAT, Esporte na Band, BandPlay, Band.com.br |
+| 13:00 | Turco | Besiktas x Rizespor (Turco) | ESPN 4 |
+| 13:30 | Premier League | Arsenal x Manchester United | ESPN, Disney+ |
+| 13:30 | Bundesliga | Union Berlin x 1899 Hoffenheim | Canal GOAT |
+| 14:00 | Série A | Genoa x Udinese | YouTube Espn Brasil, Disney+ |
+| 14:30 | LaLiga | Alavés x Elche | CazéTV |
+| 14:30 | LaLiga2 | Andorra x Cádiz | DAZN |
+| 14:30 | Greco | Aris x AEK (Grego) | SportyNet, YouTube SportyNet |
+| 14:30 | Albanês | Egnatia x Dinamo City (Albanês) | DAZN |
+| 14:30 | LaLiga | Getafe x Levante | CazéTV |
+| 14:30 | LaLiga2 | Sporting Gijón x Leganés | DAZN |
+| 14:30 | Belga | Union Saint-Gilloise x Club Brugge (Belga) | DAZN |
+| 15:00 | Português | Benfica x Valadares Gaia (Português) | canal11.pt |
+| 15:00 | Liga Portugal | Estrela x Maritimo | a confirmar |
+| 15:15 | Campeonato Belga | KVC Westerlo x Gent | a confirmar |
+| 15:30 | 3.Liga | Dusseldorf x Essen | OneFootball |
+| 15:30 | Paulistão | Ferroviária x Palmeiras (final, volta) | Globo, Record News, sportv, CazéTV, YouTube Record News, HBO Max |
+| 15:30 | Bundesliga | Schalke x Monchengladbach | CazéTV |
+| 16:00 | Copa da Rainha | Logroño x Barcelona | ESPN |
+| 16:00 | Eredivisie | PSV x Zwolle | ESPN 3 |
+| 16:45 | Série A | Atalanta x Napoli | SportyNet, YouTube SportyNet, Disney+ |
+| 17:00 | LaLiga | A Coruna x Real Madrid | CazéTV |
+| 17:00 | LaLiga2 | Castellón x Granada | DAZN |
+| 17:30 | Liga Portugal | Santa Clara x Vitória de Guimarães | YouTube Espn Brasil, Disney+ |
+| 18:00 | Amistosos | Despedida de Carlos Tevez | ESPN |
+| 19:00 | Adiós Apache | despedida de Carlos Tevez, com Messi | ESPN, Disney+ |
+| 19:00 | Futebol 7 | Craque do Amanhã x Escola de Lutas José Aldo | sportv |
 
 Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
