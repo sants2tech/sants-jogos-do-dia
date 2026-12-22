@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-22T15:00:37.099436-03:00",
+  "gerado_em": "2026-12-22T20:16:53.503316-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-22",
   "escopo": "futebol",
@@ -132,7 +132,7 @@
       "data": "2026-12-22",
       "hora": "15:45",
       "inicio_iso": "2026-12-22T15:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -174,7 +174,7 @@
       "data": "2026-12-22",
       "hora": "16:45",
       "inicio_iso": "2026-12-22T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -214,7 +214,7 @@
       "data": "2026-12-22",
       "hora": "17:00",
       "inicio_iso": "2026-12-22T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -254,7 +254,7 @@
       "data": "2026-12-22",
       "hora": "17:45",
       "inicio_iso": "2026-12-22T17:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -296,7 +296,7 @@
       "data": "2026-12-22",
       "hora": "19:30",
       "inicio_iso": "2026-12-22T19:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
