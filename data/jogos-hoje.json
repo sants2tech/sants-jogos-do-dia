@@ -1,98 +1,50 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-21T23:44:09.239388-03:00",
+  "gerado_em": "2026-12-22T07:27:20.196610-03:00",
   "fuso_horario": "America/Sao_Paulo",
-  "hoje": "2026-12-21",
+  "hoje": "2026-12-22",
   "escopo": "futebol",
   "dias": 1,
-  "total": 14,
+  "total": 8,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
-      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21",
-      "eventos": 44,
+      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-22",
+      "eventos": 56,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 43,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
     },
     {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 41,
+      "eventos": 54,
       "erro": null
     },
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
-      "eventos": 7,
+      "eventos": 2,
       "erro": null
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
   "jogos": [
     {
-      "id": "2026-12-21-0500-macarthur-fc-x-central-coast-mariners",
-      "esporte": "Futebol",
-      "categoria": "Australiano",
-      "titulo": "Macarthur FC x Central Coast Mariners",
-      "mandante": "Macarthur FC",
-      "visitante": "Central Coast Mariners",
-      "data": "2026-12-21",
-      "hora": "05:00",
-      "inicio_iso": "2026-12-21T05:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "YouTube A-Leagues",
-          "chave": "youtube-a-leagues",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "YouTube Aleagues",
-          "chave": "youtube-aleagues",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "youtube-a-leagues",
-          "youtube-aleagues"
-        ],
-        "canal_principal_chave": "youtube-a-leagues"
-      }
-    },
-    {
-      "id": "2026-12-21-0830-mumbai-city-fc-x-inter-kashi-fc",
+      "id": "2026-12-22-0830-bengaluru-fc-x-punjab-fc",
       "esporte": "Futebol",
       "categoria": "Indiano",
-      "titulo": "Mumbai City FC x Inter Kashi FC",
-      "mandante": "Mumbai City FC",
-      "visitante": "Inter Kashi FC",
-      "data": "2026-12-21",
+      "titulo": "Bengaluru FC x Punjab FC",
+      "mandante": "Bengaluru FC",
+      "visitante": "Punjab FC",
+      "data": "2026-12-22",
       "hora": "08:30",
-      "inicio_iso": "2026-12-21T08:30:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-22T08:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -111,15 +63,11 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-22"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2026/12/22/agenda-esportiva-desta-terca-feira-22-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
@@ -131,37 +79,27 @@
       }
     },
     {
-      "id": "2026-12-21-1145-al-riyadh-x-al-hilal-saudi",
+      "id": "2026-12-22-1100-fc-goa-x-mohun-bagan-super-giant",
       "esporte": "Futebol",
-      "categoria": "Saudita",
-      "titulo": "Al Riyadh x Al-Hilal Saudi",
-      "mandante": "Al Riyadh",
-      "visitante": "Al-Hilal Saudi",
-      "data": "2026-12-21",
-      "hora": "11:45",
-      "inicio_iso": "2026-12-21T11:45:00-03:00",
-      "status": "encerrado",
+      "categoria": "Indiano",
+      "titulo": "FC Goa x Mohun Bagan Super Giant",
+      "mandante": "FC Goa",
+      "visitante": "Mohun Bagan Super Giant",
+      "data": "2026-12-22",
+      "hora": "11:00",
+      "inicio_iso": "2026-12-22T11:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "BandSports",
-          "chave": "bandsports",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Canal GOAT",
-          "chave": "canal-goat",
+          "nome": "YouTube Indian Super League",
+          "chave": "youtube-indian-super-league",
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube Canal GOAT",
-          "chave": "youtube-canal-goat",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Transmissão: BandSports",
-          "chave": "transmissao-bandsports",
+          "nome": "Indian Super League",
+          "chave": "indian-super-league",
           "tipo": "outro"
         }
       ],
@@ -169,314 +107,32 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-22"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
+          "url": "https://auvaromaia.com/2026/12/22/agenda-esportiva-desta-terca-feira-22-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "bandsports",
-          "canal-goat",
-          "youtube-canal-goat",
-          "transmissao-bandsports"
+          "youtube-indian-super-league",
+          "indian-super-league"
         ],
-        "canal_principal_chave": "bandsports"
+        "canal_principal_chave": "youtube-indian-super-league"
       }
     },
     {
-      "id": "2026-12-21-1400-al-ittihad-x-al-shabab",
-      "esporte": "Futebol",
-      "categoria": "Saudita",
-      "titulo": "Al Ittihad x Al Shabab",
-      "mandante": "Al Ittihad",
-      "visitante": "Al Shabab",
-      "data": "2026-12-21",
-      "hora": "14:00",
-      "inicio_iso": "2026-12-21T14:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "sportv2",
-          "chave": "sportv2",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "XSports",
-          "chave": "xsports",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Transmissão: XSports",
-          "chave": "transmissao-xsports",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "sportv2",
-          "xsports",
-          "transmissao-xsports"
-        ],
-        "canal_principal_chave": "sportv2"
-      }
-    },
-    {
-      "id": "2026-12-21-1400-bristol-city-x-nottingham-forest",
-      "esporte": "Futebol",
-      "categoria": "Inglês B",
-      "titulo": "Bristol City x Nottingham Forest",
-      "mandante": "Bristol City",
-      "visitante": "Nottingham Forest",
-      "data": "2026-12-21",
-      "hora": "14:00",
-      "inicio_iso": "2026-12-21T14:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "YouTube Barclays Women’s Super League 2",
-          "chave": "youtube-barclays-women-s-super-league-2",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Barclays Women’s Super League 2",
-          "chave": "barclays-women-s-super-league-2",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "youtube-barclays-women-s-super-league-2",
-          "barclays-women-s-super-league-2"
-        ],
-        "canal_principal_chave": "youtube-barclays-women-s-super-league-2"
-      }
-    },
-    {
-      "id": "2026-12-21-1400-trabzonspor-x-kocaelispor",
-      "esporte": "Futebol",
-      "categoria": "Turco",
-      "titulo": "Trabzonspor x Kocaelispor",
-      "mandante": "Trabzonspor",
-      "visitante": "Kocaelispor",
-      "data": "2026-12-21",
-      "hora": "14:00",
-      "inicio_iso": "2026-12-21T14:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 3",
-          "chave": "espn3",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Transmissão: ESPN 3",
-          "chave": "transmissao-espn-3",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn3",
-          "transmissao-espn-3"
-        ],
-        "canal_principal_chave": "espn3"
-      }
-    },
-    {
-      "id": "2026-12-21-1400-wolfsburg-x-union-berlin",
-      "esporte": "Futebol",
-      "categoria": "Alemão",
-      "titulo": "Wolfsburg x Union Berlin",
-      "mandante": "Wolfsburg",
-      "visitante": "Union Berlin",
-      "data": "2026-12-21",
-      "hora": "14:00",
-      "inicio_iso": "2026-12-21T14:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "DAZN",
-          "chave": "dazn",
-          "tipo": "streaming"
-        },
-        {
-          "nome": "Transmissão: DAZN",
-          "chave": "transmissao-dazn",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "dazn",
-          "transmissao-dazn"
-        ],
-        "canal_principal_chave": "dazn"
-      }
-    },
-    {
-      "id": "2026-12-21-1530-sport-x-sampaio-correa-semifinal",
-      "esporte": "Futebol",
-      "categoria": "Copa Maria Bonita",
-      "titulo": "Sport x Sampaio Corrêa (semifinal)",
-      "mandante": "Sport",
-      "visitante": "Sampaio Corrêa (semifinal)",
-      "data": "2026-12-21",
-      "hora": "15:30",
-      "inicio_iso": "2026-12-21T15:30:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Globo",
-          "chave": "globo",
-          "tipo": "tv_aberta"
-        },
-        {
-          "nome": "Canal GOAT",
-          "chave": "canal-goat",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Canal GOL Brasil",
-          "chave": "canal-gol-brasil",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Transmissão: TV Globo",
-          "chave": "transmissao-tv-globo",
-          "tipo": "streaming"
-        },
-        {
-          "nome": "FPF/PE",
-          "chave": "fpf-pe",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "globo",
-          "canal-goat",
-          "canal-gol-brasil",
-          "transmissao-tv-globo",
-          "fpf-pe"
-        ],
-        "canal_principal_chave": "globo"
-      }
-    },
-    {
-      "id": "2026-12-21-1545-rio-ave-x-benfica",
+      "id": "2026-12-22-1545-braga-x-academico-de-viseu",
       "esporte": "Futebol",
       "categoria": "Liga Portugal",
-      "titulo": "Rio Ave x Benfica",
-      "mandante": "Rio Ave",
-      "visitante": "Benfica",
-      "data": "2026-12-21",
+      "titulo": "Braga x Académico de Viseu",
+      "mandante": "Braga",
+      "visitante": "Académico de Viseu",
+      "data": "2026-12-22",
       "hora": "15:45",
-      "inicio_iso": "2026-12-21T15:45:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-22T15:45:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -484,26 +140,17 @@
           "nome": "ESPN 4",
           "chave": "espn4",
           "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Transmissão: ESPN 4",
-          "chave": "transmissao-espn-4",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-22"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2026/12/22/agenda-esportiva-desta-terca-feira-22-onde-assistir-na-tv-e-streaming-2/"
         },
         {
           "nome": "OddsFutebol",
@@ -512,71 +159,22 @@
       ],
       "santstv": {
         "canais_chave": [
-          "espn4",
-          "transmissao-espn-4"
+          "espn4"
         ],
         "canal_principal_chave": "espn4"
       }
     },
     {
-      "id": "2026-12-21-1630-celta-vigo-b-x-eldense",
+      "id": "2026-12-22-1645-inter-x-lazio",
       "esporte": "Futebol",
-      "categoria": "LaLiga2",
-      "titulo": "Celta Vigo B x Eldense",
-      "mandante": "Celta Vigo B",
-      "visitante": "Eldense",
-      "data": "2026-12-21",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-21T16:30:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "DAZN",
-          "chave": "dazn",
-          "tipo": "streaming"
-        },
-        {
-          "nome": "Transmissão: DAZN",
-          "chave": "transmissao-dazn",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "dazn",
-          "transmissao-dazn"
-        ],
-        "canal_principal_chave": "dazn"
-      }
-    },
-    {
-      "id": "2026-12-21-1700-athletic-bilbao-x-betis",
-      "esporte": "Futebol",
-      "categoria": "LaLiga",
-      "titulo": "Athletic Bilbao x Bétis",
-      "mandante": "Athletic Bilbao",
-      "visitante": "Bétis",
-      "data": "2026-12-21",
-      "hora": "17:00",
-      "inicio_iso": "2026-12-21T17:00:00-03:00",
-      "status": "encerrado",
+      "categoria": "Supercopa",
+      "titulo": "Inter x Lazio",
+      "mandante": "Inter",
+      "visitante": "Lazio",
+      "data": "2026-12-22",
+      "hora": "16:45",
+      "inicio_iso": "2026-12-22T16:45:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -589,52 +187,74 @@
           "nome": "YouTube SportyNet",
           "chave": "youtube-sportynet",
           "tipo": "youtube"
-        },
-        {
-          "nome": "Transmissão: SportyNet",
-          "chave": "transmissao-sportynet",
-          "tipo": "outro"
         }
       ],
-      "confianca": "alta",
+      "confianca": "media",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-22"
         }
       ],
       "santstv": {
         "canais_chave": [
           "sportynet",
-          "youtube-sportynet",
-          "transmissao-sportynet"
+          "youtube-sportynet"
         ],
         "canal_principal_chave": "sportynet"
       }
     },
     {
-      "id": "2026-12-21-1700-chelsea-x-aston-villa",
+      "id": "2026-12-22-1700-inter-de-milao-x-lazio",
       "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Chelsea x Aston Villa",
-      "mandante": "Chelsea",
-      "visitante": "Aston Villa",
-      "data": "2026-12-21",
+      "categoria": "SUPERCOPA DA ITÁLIA (FINAL)",
+      "titulo": "Inter de Milão x Lazio",
+      "mandante": "Inter de Milão",
+      "visitante": "Lazio",
+      "data": "2026-12-22",
       "hora": "17:00",
-      "inicio_iso": "2026-12-21T17:00:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-22T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "SportyNet",
+          "chave": "sportynet",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "YouTube SportyNet",
+          "chave": "youtube-sportynet",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/22/agenda-esportiva-desta-terca-feira-22-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "sportynet",
+          "youtube-sportynet"
+        ],
+        "canal_principal_chave": "sportynet"
+      }
+    },
+    {
+      "id": "2026-12-22-1745-sporting-x-estoril",
+      "esporte": "Futebol",
+      "categoria": "Liga Portugal",
+      "titulo": "Sporting x Estoril",
+      "mandante": "Sporting",
+      "visitante": "Estoril",
+      "data": "2026-12-22",
+      "hora": "17:45",
+      "inicio_iso": "2026-12-22T17:45:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -642,31 +262,17 @@
           "nome": "ESPN",
           "chave": "espn",
           "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        },
-        {
-          "nome": "Transmissão: ESPN",
-          "chave": "transmissao-espn",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-22"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2026/12/22/agenda-esportiva-desta-terca-feira-22-onde-assistir-na-tv-e-streaming-2/"
         },
         {
           "nome": "OddsFutebol",
@@ -675,97 +281,67 @@
       ],
       "santstv": {
         "canais_chave": [
-          "espn",
-          "disney-plus",
-          "transmissao-espn"
+          "espn"
         ],
         "canal_principal_chave": "espn"
       }
     },
     {
-      "id": "2026-12-21-1745-famalicao-x-fc-porto",
+      "id": "2026-12-22-1930-unifacisa-x-pato-basquete",
       "esporte": "Futebol",
-      "categoria": "Liga Portugal",
-      "titulo": "Famalicao x FC Porto",
-      "mandante": "Famalicao",
-      "visitante": "FC Porto",
-      "data": "2026-12-21",
-      "hora": "17:45",
-      "inicio_iso": "2026-12-21T17:45:00-03:00",
-      "status": "encerrado",
+      "categoria": "NBB",
+      "titulo": "Unifacisa x Pato Basquete",
+      "mandante": "Unifacisa",
+      "visitante": "Pato Basquete",
+      "data": "2026-12-22",
+      "hora": "19:30",
+      "inicio_iso": "2026-12-22T19:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "ESPN 4",
-          "chave": "espn4",
+          "nome": "ESPN 2",
+          "chave": "espn2",
           "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Transmissão: ESPN 4",
-          "chave": "transmissao-espn-4",
-          "tipo": "outro"
         }
       ],
-      "confianca": "alta",
+      "confianca": "media",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
+          "url": "https://auvaromaia.com/2026/12/22/agenda-esportiva-desta-terca-feira-22-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "espn4",
-          "transmissao-espn-4"
+          "espn2"
         ],
-        "canal_principal_chave": "espn4"
+        "canal_principal_chave": "espn2"
       }
     },
     {
-      "id": "2026-12-21-2030-piripiri-x-abc-uniao-rn-semifinal",
+      "id": "2026-12-22-2300-america-x-monterrey-final-volta",
       "esporte": "Futebol",
-      "categoria": "Copa Maria Bonita",
-      "titulo": "Piripiri x ABC/União/RN (semifinal)",
-      "mandante": "Piripiri",
-      "visitante": "ABC/União/RN (semifinal)",
-      "data": "2026-12-21",
-      "hora": "20:30",
-      "inicio_iso": "2026-12-21T20:30:00-03:00",
-      "status": "encerrado",
+      "categoria": "Mexicano",
+      "titulo": "América x Monterrey (final, volta)",
+      "mandante": "América",
+      "visitante": "Monterrey (final, volta)",
+      "data": "2026-12-22",
+      "hora": "23:00",
+      "inicio_iso": "2026-12-22T23:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "Canal GOAT",
-          "chave": "canal-goat",
+          "nome": "YouTube Liga Femenil BBVA",
+          "chave": "youtube-liga-femenil-bbva",
           "tipo": "youtube"
         },
         {
-          "nome": "Canal GOL Brasil",
-          "chave": "canal-gol-brasil",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "FPF/PE",
-          "chave": "fpf-pe",
-          "tipo": "outro"
-        },
-        {
-          "nome": "Transmissão: FPF/PE",
-          "chave": "transmissao-fpf-pe",
+          "nome": "LIGA FEMENIL BBVA",
+          "chave": "liga-femenil-bbva",
           "tipo": "outro"
         }
       ],
@@ -773,25 +349,19 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-21"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-22"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/21/agenda-esportiva-desta-segunda-feira-21-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2026/12/22/agenda-esportiva-desta-terca-feira-22-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "canal-goat",
-          "canal-gol-brasil",
-          "fpf-pe",
-          "transmissao-fpf-pe"
+          "youtube-liga-femenil-bbva",
+          "liga-femenil-bbva"
         ],
-        "canal_principal_chave": "canal-goat"
+        "canal_principal_chave": "youtube-liga-femenil-bbva"
       }
     }
   ]

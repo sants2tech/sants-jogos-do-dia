@@ -13,26 +13,20 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 21/12/2026 às 23:44 (horário de Brasília)** · 14 jogos de futebol hoje
+**Atualizado em 22/12/2026 às 07:27 (horário de Brasília)** · 8 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 05:00 | Australiano | Macarthur FC x Central Coast Mariners | YouTube A-Leagues, YouTube Aleagues |
-| 08:30 | Indiano | Mumbai City FC x Inter Kashi FC | YouTube Indian Super League, Indian Super League |
-| 11:45 | Saudita | Al Riyadh x Al-Hilal Saudi | BandSports, Canal GOAT, YouTube Canal GOAT, Transmissão: BandSports |
-| 14:00 | Saudita | Al Ittihad x Al Shabab | sportv2, XSports, Transmissão: XSports |
-| 14:00 | Inglês B | Bristol City x Nottingham Forest | YouTube Barclays Women’s Super League 2, Barclays Women’s Super League 2 |
-| 14:00 | Turco | Trabzonspor x Kocaelispor | ESPN 3, Transmissão: ESPN 3 |
-| 14:00 | Alemão | Wolfsburg x Union Berlin | DAZN, Transmissão: DAZN |
-| 15:30 | Copa Maria Bonita | Sport x Sampaio Corrêa (semifinal) | Globo, Canal GOAT, Canal GOL Brasil, Transmissão: TV Globo, FPF/PE |
-| 15:45 | Liga Portugal | Rio Ave x Benfica | ESPN 4, Transmissão: ESPN 4 |
-| 16:30 | LaLiga2 | Celta Vigo B x Eldense | DAZN, Transmissão: DAZN |
-| 17:00 | LaLiga | Athletic Bilbao x Bétis | SportyNet, YouTube SportyNet, Transmissão: SportyNet |
-| 17:00 | Premier League | Chelsea x Aston Villa | ESPN, Disney+, Transmissão: ESPN |
-| 17:45 | Liga Portugal | Famalicao x FC Porto | ESPN 4, Transmissão: ESPN 4 |
-| 20:30 | Copa Maria Bonita | Piripiri x ABC/União/RN (semifinal) | Canal GOAT, Canal GOL Brasil, FPF/PE, Transmissão: FPF/PE |
+| 08:30 | Indiano | Bengaluru FC x Punjab FC | YouTube Indian Super League, Indian Super League |
+| 11:00 | Indiano | FC Goa x Mohun Bagan Super Giant | YouTube Indian Super League, Indian Super League |
+| 15:45 | Liga Portugal | Braga x Académico de Viseu | ESPN 4 |
+| 16:45 | Supercopa | Inter x Lazio | SportyNet, YouTube SportyNet |
+| 17:00 | SUPERCOPA DA ITÁLIA (FINAL) | Inter de Milão x Lazio | SportyNet, YouTube SportyNet |
+| 17:45 | Liga Portugal | Sporting x Estoril | ESPN |
+| 19:30 | NBB | Unifacisa x Pato Basquete | ESPN 2 |
+| 23:00 | Mexicano | América x Monterrey (final, volta) | YouTube Liga Femenil BBVA, LIGA FEMENIL BBVA |
 
-Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
