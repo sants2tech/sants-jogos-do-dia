@@ -13,7 +13,7 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 21/12/2026 às 17:18 (horário de Brasília)** · 14 jogos de futebol hoje
+**Atualizado em 21/12/2026 às 23:44 (horário de Brasília)** · 14 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|

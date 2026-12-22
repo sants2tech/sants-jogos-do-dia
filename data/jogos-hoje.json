@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-21T17:18:58.321672-03:00",
+  "gerado_em": "2026-12-21T23:44:09.239388-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-21",
   "escopo": "futebol",
@@ -410,7 +410,7 @@
       "data": "2026-12-21",
       "hora": "15:30",
       "inicio_iso": "2026-12-21T15:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -476,7 +476,7 @@
       "data": "2026-12-21",
       "hora": "15:45",
       "inicio_iso": "2026-12-21T15:45:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -528,7 +528,7 @@
       "data": "2026-12-21",
       "hora": "16:30",
       "inicio_iso": "2026-12-21T16:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -576,7 +576,7 @@
       "data": "2026-12-21",
       "hora": "17:00",
       "inicio_iso": "2026-12-21T17:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -634,7 +634,7 @@
       "data": "2026-12-21",
       "hora": "17:00",
       "inicio_iso": "2026-12-21T17:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -692,7 +692,7 @@
       "data": "2026-12-21",
       "hora": "17:45",
       "inicio_iso": "2026-12-21T17:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -744,7 +744,7 @@
       "data": "2026-12-21",
       "hora": "20:30",
       "inicio_iso": "2026-12-21T20:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
