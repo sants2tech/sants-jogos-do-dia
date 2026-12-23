@@ -13,19 +13,19 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 23/12/2026 às 00:26 (horário de Brasília)** · 7 jogos de futebol hoje
+**Atualizado em 23/12/2026 às 08:37 (horário de Brasília)** · 7 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 09:30 | Futebol – Quarta-feira, 23/12/2026 | Laci x Skenderbeu | DAZN |
-| 13:00 | Futebol – Quarta-feira, 23/12/2026 | Al Ahli x Al Nassr | Band, BandSports, sportv, XSports, YouTube Canal GOAT |
-| 14:30 | Futebol – Quarta-feira, 23/12/2026 | Partizani x Elbasani | DAZN |
-| 14:30 | Futebol – Quarta-feira, 23/12/2026 | Vllaznia x Vora | DAZN |
-| 15:00 | Futebol – Quarta-feira, 23/12/2026 | Olympiacos x AEK | SportyNet, YouTube SportyNet |
-| 15:30 | Futebol – Quarta-feira, 23/12/2026 | Sport x Piripiri-PI | Globo, sportv, Canal GOAT, TV FPF, GoLBRASIL |
-| 19:00 | Futebol – Quarta-feira, 23/12/2026 | Modena x Palermo | SportyNet, YouTube SportyNet |
+| 09:30 | Albanês | Laci x Skenderbeu | DAZN |
+| 13:00 | Supercopa Saudita | Al Nassr x Al Ahli (final) | Band, BandSports, sportv, XSports, Canal GOAT, Esporte na Band, YouTube Canal GOAT |
+| 14:30 | Albanês | Partizani x Elbasani | DAZN |
+| 14:30 | Albanês | Vllaznia x Vora | DAZN |
+| 15:00 | Grego | Olympiacos x AEK | SportyNet, YouTube SportyNet |
+| 15:30 | Copa Maria Bonita | Sport x Piripiri (final) | Globo, sportv, Canal GOAT, Canal GOL Brasil, TV FPF, AL, BA), CE, FPF/PE, Globo (MA, GOL BR, PB, PE, PI, RN, SE |
+| 19:00 | Série B | Modena x Palermo | SportyNet, YouTube SportyNet |
 
-Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
