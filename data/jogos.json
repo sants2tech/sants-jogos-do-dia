@@ -1,16 +1,16 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-23T08:37:24.570798-03:00",
+  "gerado_em": "2026-12-23T16:07:07.478972-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-23",
   "escopo": "futebol",
   "dias": 1,
-  "total": 7,
+  "total": 6,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23",
-      "eventos": 64,
+      "eventos": 63,
       "erro": null
     },
     {
@@ -44,7 +44,7 @@
       "data": "2026-12-23",
       "hora": "09:30",
       "inicio_iso": "2026-12-23T09:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -82,7 +82,7 @@
       "data": "2026-12-23",
       "hora": "13:00",
       "inicio_iso": "2026-12-23T13:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -156,7 +156,7 @@
       "data": "2026-12-23",
       "hora": "14:30",
       "inicio_iso": "2026-12-23T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -194,7 +194,7 @@
       "data": "2026-12-23",
       "hora": "14:30",
       "inicio_iso": "2026-12-23T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -232,7 +232,7 @@
       "data": "2026-12-23",
       "hora": "15:00",
       "inicio_iso": "2026-12-23T15:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -276,7 +276,7 @@
       "data": "2026-12-23",
       "hora": "15:30",
       "inicio_iso": "2026-12-23T15:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -392,46 +392,6 @@
           "se"
         ],
         "canal_principal_chave": "globo"
-      }
-    },
-    {
-      "id": "2026-12-23-1900-modena-x-palermo",
-      "esporte": "Futebol",
-      "categoria": "Série B",
-      "titulo": "Modena x Palermo",
-      "mandante": "Modena",
-      "visitante": "Palermo",
-      "data": "2026-12-23",
-      "hora": "19:00",
-      "inicio_iso": "2026-12-23T19:00:00-03:00",
-      "status": "agendado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "SportyNet",
-          "chave": "sportynet",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "YouTube SportyNet",
-          "chave": "youtube-sportynet",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "sportynet",
-          "youtube-sportynet"
-        ],
-        "canal_principal_chave": "sportynet"
       }
     }
   ]
