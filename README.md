@@ -13,20 +13,19 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 22/12/2026 às 20:16 (horário de Brasília)** · 8 jogos de futebol hoje
+**Atualizado em 23/12/2026 às 00:26 (horário de Brasília)** · 7 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 08:30 | Indiano | Bengaluru FC x Punjab FC | YouTube Indian Super League, Indian Super League |
-| 11:00 | Indiano | FC Goa x Mohun Bagan Super Giant | YouTube Indian Super League, Indian Super League |
-| 15:45 | Liga Portugal | Braga x Académico de Viseu | ESPN 4 |
-| 16:45 | Supercopa | Inter x Lazio | SportyNet, YouTube SportyNet |
-| 17:00 | SUPERCOPA DA ITÁLIA (FINAL) | Inter de Milão x Lazio | SportyNet, YouTube SportyNet |
-| 17:45 | Liga Portugal | Sporting x Estoril | ESPN |
-| 19:30 | NBB | Unifacisa x Pato Basquete | ESPN 2 |
-| 23:00 | Mexicano | América x Monterrey (final, volta) | YouTube Liga Femenil BBVA, LIGA FEMENIL BBVA |
+| 09:30 | Futebol – Quarta-feira, 23/12/2026 | Laci x Skenderbeu | DAZN |
+| 13:00 | Futebol – Quarta-feira, 23/12/2026 | Al Ahli x Al Nassr | Band, BandSports, sportv, XSports, YouTube Canal GOAT |
+| 14:30 | Futebol – Quarta-feira, 23/12/2026 | Partizani x Elbasani | DAZN |
+| 14:30 | Futebol – Quarta-feira, 23/12/2026 | Vllaznia x Vora | DAZN |
+| 15:00 | Futebol – Quarta-feira, 23/12/2026 | Olympiacos x AEK | SportyNet, YouTube SportyNet |
+| 15:30 | Futebol – Quarta-feira, 23/12/2026 | Sport x Piripiri-PI | Globo, sportv, Canal GOAT, TV FPF, GoLBRASIL |
+| 19:00 | Futebol – Quarta-feira, 23/12/2026 | Modena x Palermo | SportyNet, YouTube SportyNet |
 
-Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
