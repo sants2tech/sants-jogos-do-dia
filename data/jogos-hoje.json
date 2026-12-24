@@ -1,28 +1,28 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-23T20:45:38.002305-03:00",
+  "gerado_em": "2026-12-24T03:21:21.487040-03:00",
   "fuso_horario": "America/Sao_Paulo",
-  "hoje": "2026-12-23",
+  "hoje": "2026-12-24",
   "escopo": "futebol",
   "dias": 1,
-  "total": 6,
+  "total": 2,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
-      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23",
-      "eventos": 63,
+      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24",
+      "eventos": 8,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "eventos": 8,
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 64,
+      "eventos": 8,
       "erro": null
     },
     {
@@ -35,128 +35,16 @@
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
   "jogos": [
     {
-      "id": "2026-12-23-0930-laci-x-skenderbeu",
+      "id": "2026-12-24-1430-dinamo-ci-x-tirana",
       "esporte": "Futebol",
       "categoria": "Albanês",
-      "titulo": "Laci x Skenderbeu",
-      "mandante": "Laci",
-      "visitante": "Skenderbeu",
-      "data": "2026-12-23",
-      "hora": "09:30",
-      "inicio_iso": "2026-12-23T09:30:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "DAZN",
-          "chave": "dazn",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/23/agenda-esportiva-desta-quarta-feira-23-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "dazn"
-        ],
-        "canal_principal_chave": "dazn"
-      }
-    },
-    {
-      "id": "2026-12-23-1300-al-nassr-x-al-ahli-final",
-      "esporte": "Futebol",
-      "categoria": "Supercopa Saudita",
-      "titulo": "Al Nassr x Al Ahli (final)",
-      "mandante": "Al Nassr",
-      "visitante": "Al Ahli (final)",
-      "data": "2026-12-23",
-      "hora": "13:00",
-      "inicio_iso": "2026-12-23T13:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Band",
-          "chave": "band",
-          "tipo": "tv_aberta"
-        },
-        {
-          "nome": "BandSports",
-          "chave": "bandsports",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "sportv",
-          "chave": "sportv",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "XSports",
-          "chave": "xsports",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Canal GOAT",
-          "chave": "canal-goat",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Esporte na Band",
-          "chave": "esporte-na-band",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "YouTube Canal GOAT",
-          "chave": "youtube-canal-goat",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/23/agenda-esportiva-desta-quarta-feira-23-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "band",
-          "bandsports",
-          "sportv",
-          "xsports",
-          "canal-goat",
-          "esporte-na-band",
-          "youtube-canal-goat"
-        ],
-        "canal_principal_chave": "band"
-      }
-    },
-    {
-      "id": "2026-12-23-1430-partizani-x-elbasani",
-      "esporte": "Futebol",
-      "categoria": "Albanês",
-      "titulo": "Partizani x Elbasani",
-      "mandante": "Partizani",
-      "visitante": "Elbasani",
-      "data": "2026-12-23",
+      "titulo": "Dinamo Ci x Tirana",
+      "mandante": "Dinamo Ci",
+      "visitante": "Tirana",
+      "data": "2026-12-24",
       "hora": "14:30",
-      "inicio_iso": "2026-12-23T14:30:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-24T14:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -164,37 +52,47 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-quinta-feira-24-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/23/agenda-esportiva-desta-quarta-feira-23-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2026/12/24/agenda-esportiva-desta-quinta-feira-24-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
       }
     },
     {
-      "id": "2026-12-23-1430-vllaznia-x-vora",
+      "id": "2026-12-24-1430-teuta-x-egnatia",
       "esporte": "Futebol",
       "categoria": "Albanês",
-      "titulo": "Vllaznia x Vora",
-      "mandante": "Vllaznia",
-      "visitante": "Vora",
-      "data": "2026-12-23",
+      "titulo": "Teuta x Egnatia",
+      "mandante": "Teuta",
+      "visitante": "Egnatia",
+      "data": "2026-12-24",
       "hora": "14:30",
-      "inicio_iso": "2026-12-23T14:30:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2026-12-24T14:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -202,196 +100,34 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
+        },
+        {
+          "nome": "Transmissão: DAZN",
+          "chave": "transmissao-dazn",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-quinta-feira-24-12-2026.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/23/agenda-esportiva-desta-quarta-feira-23-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2026/12/24/agenda-esportiva-desta-quinta-feira-24-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn"
+          "dazn",
+          "transmissao-dazn"
         ],
         "canal_principal_chave": "dazn"
-      }
-    },
-    {
-      "id": "2026-12-23-1500-olympiacos-x-aek",
-      "esporte": "Futebol",
-      "categoria": "Grego",
-      "titulo": "Olympiacos x AEK",
-      "mandante": "Olympiacos",
-      "visitante": "AEK",
-      "data": "2026-12-23",
-      "hora": "15:00",
-      "inicio_iso": "2026-12-23T15:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "SportyNet",
-          "chave": "sportynet",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "YouTube SportyNet",
-          "chave": "youtube-sportynet",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/23/agenda-esportiva-desta-quarta-feira-23-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "sportynet",
-          "youtube-sportynet"
-        ],
-        "canal_principal_chave": "sportynet"
-      }
-    },
-    {
-      "id": "2026-12-23-1530-sport-x-piripiri-final",
-      "esporte": "Futebol",
-      "categoria": "Copa Maria Bonita",
-      "titulo": "Sport x Piripiri (final)",
-      "mandante": "Sport",
-      "visitante": "Piripiri (final)",
-      "data": "2026-12-23",
-      "hora": "15:30",
-      "inicio_iso": "2026-12-23T15:30:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Globo",
-          "chave": "globo",
-          "tipo": "tv_aberta"
-        },
-        {
-          "nome": "sportv",
-          "chave": "sportv",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Canal GOAT",
-          "chave": "canal-goat",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Canal GOL Brasil",
-          "chave": "canal-gol-brasil",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "TV FPF",
-          "chave": "tv-fpf",
-          "tipo": "streaming"
-        },
-        {
-          "nome": "AL",
-          "chave": "al",
-          "tipo": "outro"
-        },
-        {
-          "nome": "BA)",
-          "chave": "ba",
-          "tipo": "outro"
-        },
-        {
-          "nome": "CE",
-          "chave": "ce",
-          "tipo": "outro"
-        },
-        {
-          "nome": "FPF/PE",
-          "chave": "fpf-pe",
-          "tipo": "outro"
-        },
-        {
-          "nome": "Globo (MA",
-          "chave": "globo-ma",
-          "tipo": "outro"
-        },
-        {
-          "nome": "GOL BR",
-          "chave": "gol-br",
-          "tipo": "outro"
-        },
-        {
-          "nome": "PB",
-          "chave": "pb",
-          "tipo": "outro"
-        },
-        {
-          "nome": "PE",
-          "chave": "pe",
-          "tipo": "outro"
-        },
-        {
-          "nome": "PI",
-          "chave": "pi",
-          "tipo": "outro"
-        },
-        {
-          "nome": "RN",
-          "chave": "rn",
-          "tipo": "outro"
-        },
-        {
-          "nome": "SE",
-          "chave": "se",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-23"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/23/agenda-esportiva-desta-quarta-feira-23-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "globo",
-          "sportv",
-          "canal-goat",
-          "canal-gol-brasil",
-          "tv-fpf",
-          "al",
-          "ba",
-          "ce",
-          "fpf-pe",
-          "globo-ma",
-          "gol-br",
-          "pb",
-          "pe",
-          "pi",
-          "rn",
-          "se"
-        ],
-        "canal_principal_chave": "globo"
       }
     }
   ]

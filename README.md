@@ -13,18 +13,14 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 23/12/2026 às 20:45 (horário de Brasília)** · 6 jogos de futebol hoje
+**Atualizado em 24/12/2026 às 03:21 (horário de Brasília)** · 2 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 09:30 | Albanês | Laci x Skenderbeu | DAZN |
-| 13:00 | Supercopa Saudita | Al Nassr x Al Ahli (final) | Band, BandSports, sportv, XSports, Canal GOAT, Esporte na Band, YouTube Canal GOAT |
-| 14:30 | Albanês | Partizani x Elbasani | DAZN |
-| 14:30 | Albanês | Vllaznia x Vora | DAZN |
-| 15:00 | Grego | Olympiacos x AEK | SportyNet, YouTube SportyNet |
-| 15:30 | Copa Maria Bonita | Sport x Piripiri (final) | Globo, sportv, Canal GOAT, Canal GOL Brasil, TV FPF, AL, BA), CE, FPF/PE, Globo (MA, GOL BR, PB, PE, PI, RN, SE |
+| 14:30 | Albanês | Dinamo Ci x Tirana | DAZN, Transmissão: DAZN |
+| 14:30 | Albanês | Teuta x Egnatia | DAZN, Transmissão: DAZN |
 
-Fontes desta coleta: Auvaro Maia, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
