@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-24T03:21:21.487040-03:00",
+  "gerado_em": "2026-12-24T11:54:50.694442-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-24",
   "escopo": "futebol",
@@ -16,8 +16,8 @@
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 8,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
     },
     {
       "nome": "Auvaro Maia",
@@ -52,11 +52,6 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
-        },
-        {
-          "nome": "Transmissão: DAZN",
-          "chave": "transmissao-dazn",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -66,18 +61,13 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-quinta-feira-24-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/24/agenda-esportiva-desta-quinta-feira-24-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn",
-          "transmissao-dazn"
+          "dazn"
         ],
         "canal_principal_chave": "dazn"
       }
@@ -100,11 +90,6 @@
           "nome": "DAZN",
           "chave": "dazn",
           "tipo": "streaming"
-        },
-        {
-          "nome": "Transmissão: DAZN",
-          "chave": "transmissao-dazn",
-          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -114,18 +99,13 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-quinta-feira-24-12-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/24/agenda-esportiva-desta-quinta-feira-24-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "dazn",
-          "transmissao-dazn"
+          "dazn"
         ],
         "canal_principal_chave": "dazn"
       }
