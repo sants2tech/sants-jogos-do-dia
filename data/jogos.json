@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-25T13:40:16.120988-03:00",
+  "gerado_em": "2026-12-25T18:58:52.072903-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-25",
   "escopo": "futebol",
@@ -44,7 +44,7 @@
       "data": "2026-12-25",
       "hora": "14:00",
       "inicio_iso": "2026-12-25T14:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -84,7 +84,7 @@
       "data": "2026-12-25",
       "hora": "16:30",
       "inicio_iso": "2026-12-25T16:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
