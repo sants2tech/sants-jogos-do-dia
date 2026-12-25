@@ -13,14 +13,14 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 24/12/2026 às 17:42 (horário de Brasília)** · 2 jogos de futebol hoje
+**Atualizado em 24/12/2026 às 22:26 (horário de Brasília)** · 2 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 14:30 | Futebol | Dinamo City x Tirana | Transmissão: DAZN |
-| 14:30 | Futebol | Teuta x Egnatia | Transmissão: DAZN |
+| 14:30 | Albanês | Dinamo Ci x Tirana | DAZN |
+| 14:30 | Albanês | Teuta x Egnatia | DAZN |
 
-Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados

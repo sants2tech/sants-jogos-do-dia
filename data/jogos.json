@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-24T17:42:36.252360-03:00",
+  "gerado_em": "2026-12-24T22:26:49.112905-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-24",
   "escopo": "futebol",
@@ -10,36 +10,36 @@
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://ondeassistir.net.br/?oa_dia=2026-12-24"
-    },
-    {
-      "nome": "Antenados na TV e Streaming",
-      "url": "https://www.antenadosnatvestreaming.com/",
       "eventos": 8,
       "erro": null
     },
     {
+      "nome": "Antenados na TV e Streaming",
+      "url": "https://www.antenadosnatvestreaming.com/",
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+    },
+    {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 0,
-      "erro": "HTTPError: HTTP Error 403: Forbidden"
+      "eventos": 8,
+      "erro": null
     },
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
       "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://oddsfutebol.com/jogos-hoje/"
+      "erro": null
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
   "jogos": [
     {
-      "id": "2026-12-24-1430-dinamo-city-x-tirana",
+      "id": "2026-12-24-1430-dinamo-ci-x-tirana",
       "esporte": "Futebol",
-      "categoria": "Futebol",
-      "titulo": "Dinamo City x Tirana",
-      "mandante": "Dinamo City",
+      "categoria": "Albanês",
+      "titulo": "Dinamo Ci x Tirana",
+      "mandante": "Dinamo Ci",
       "visitante": "Tirana",
       "data": "2026-12-24",
       "hora": "14:30",
@@ -49,29 +49,33 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "Transmissão: DAZN",
-          "chave": "transmissao-dazn",
-          "tipo": "outro"
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
         }
       ],
-      "confianca": "media",
+      "confianca": "alta",
       "fontes": [
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-quinta-feira-24-12-2026.html"
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/24/agenda-esportiva-desta-quinta-feira-24-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "transmissao-dazn"
+          "dazn"
         ],
-        "canal_principal_chave": "transmissao-dazn"
+        "canal_principal_chave": "dazn"
       }
     },
     {
       "id": "2026-12-24-1430-teuta-x-egnatia",
       "esporte": "Futebol",
-      "categoria": "Futebol",
+      "categoria": "Albanês",
       "titulo": "Teuta x Egnatia",
       "mandante": "Teuta",
       "visitante": "Egnatia",
@@ -83,23 +87,27 @@
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "Transmissão: DAZN",
-          "chave": "transmissao-dazn",
-          "tipo": "outro"
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
         }
       ],
-      "confianca": "media",
+      "confianca": "alta",
       "fontes": [
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-quinta-feira-24-12-2026.html"
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-24"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/24/agenda-esportiva-desta-quinta-feira-24-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "transmissao-dazn"
+          "dazn"
         ],
-        "canal_principal_chave": "transmissao-dazn"
+        "canal_principal_chave": "dazn"
       }
     }
   ]
