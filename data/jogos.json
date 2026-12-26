@@ -1,37 +1,982 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-25T23:25:18.549724-03:00",
+  "gerado_em": "2026-12-26T07:16:07.093132-03:00",
   "fuso_horario": "America/Sao_Paulo",
-  "hoje": "2026-12-25",
+  "hoje": "2026-12-26",
   "escopo": "futebol",
   "dias": 1,
-  "total": 0,
+  "total": 25,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
-      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-25",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://ondeassistir.net.br/?oa_dia=2026-12-25"
+      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26",
+      "eventos": 45,
+      "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 8,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
     },
     {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 0,
-      "erro": "HTTPError: HTTP Error 403: Forbidden"
+      "eventos": 42,
+      "erro": null
     },
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://oddsfutebol.com/jogos-hoje/"
+      "eventos": 21,
+      "erro": null
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
-  "jogos": []
+  "jogos": [
+    {
+      "id": "2026-12-26-0540-wanderers-x-newcastle-jets",
+      "esporte": "Futebol",
+      "categoria": "Australiano",
+      "titulo": "Wanderers x Newcastle Jets",
+      "mandante": "Wanderers",
+      "visitante": "Newcastle Jets",
+      "data": "2026-12-26",
+      "hora": "05:40",
+      "inicio_iso": "2026-12-26T05:40:00-03:00",
+      "status": "ao_vivo",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube A-Leagues",
+          "chave": "youtube-a-leagues",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Aleagues",
+          "chave": "aleagues",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-a-leagues",
+          "aleagues"
+        ],
+        "canal_principal_chave": "youtube-a-leagues"
+      }
+    },
+    {
+      "id": "2026-12-26-0900-fath-de-rabat-x-wydad-de-casablanca",
+      "esporte": "Futebol",
+      "categoria": "Marroquino",
+      "titulo": "Fath de Rabat x Wydad de Casablanca",
+      "mandante": "Fath de Rabat",
+      "visitante": "Wydad de Casablanca",
+      "data": "2026-12-26",
+      "hora": "09:00",
+      "inicio_iso": "2026-12-26T09:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2026-12-26-0930-aston-villa-x-leeds-united",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Aston Villa x Leeds United",
+      "mandante": "Aston Villa",
+      "visitante": "Leeds United",
+      "data": "2026-12-26",
+      "hora": "09:30",
+      "inicio_iso": "2026-12-26T09:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2026-12-26-0930-club-brugge-x-sporting-charleroi",
+      "esporte": "Futebol",
+      "categoria": "Belga",
+      "titulo": "Club Brugge x Sporting Charleroi",
+      "mandante": "Club Brugge",
+      "visitante": "Sporting Charleroi",
+      "data": "2026-12-26",
+      "hora": "09:30",
+      "inicio_iso": "2026-12-26T09:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2026-12-26-0930-sheffield-united-x-middlesbrough",
+      "esporte": "Futebol",
+      "categoria": "Championship",
+      "titulo": "Sheffield United x Middlesbrough",
+      "mandante": "Sheffield United",
+      "visitante": "Middlesbrough",
+      "data": "2026-12-26",
+      "hora": "09:30",
+      "inicio_iso": "2026-12-26T09:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN 4",
+          "chave": "espn4",
+          "tipo": "tv_fechada"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn4"
+        ],
+        "canal_principal_chave": "espn4"
+      }
+    },
+    {
+      "id": "2026-12-26-0930-trefelin-x-briton-ferry-llansawel",
+      "esporte": "Futebol",
+      "categoria": "Galês",
+      "titulo": "Trefelin x Briton Ferry Llansawel",
+      "mandante": "Trefelin",
+      "visitante": "Briton Ferry Llansawel",
+      "data": "2026-12-26",
+      "hora": "09:30",
+      "inicio_iso": "2026-12-26T09:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube Sgorio",
+          "chave": "youtube-sgorio",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Sgorio",
+          "chave": "sgorio",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-sgorio",
+          "sgorio"
+        ],
+        "canal_principal_chave": "youtube-sgorio"
+      }
+    },
+    {
+      "id": "2026-12-26-1100-rsb-berkane-x-phoenix-footbal",
+      "esporte": "Futebol",
+      "categoria": "Marroquino",
+      "titulo": "RSB Berkane x Phoenix Footbal",
+      "mandante": "RSB Berkane",
+      "visitante": "Phoenix Footbal",
+      "data": "2026-12-26",
+      "hora": "11:00",
+      "inicio_iso": "2026-12-26T11:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-blackburn-rovers-x-birmingham-city",
+      "esporte": "Futebol",
+      "categoria": "Championship",
+      "titulo": "Blackburn Rovers x Birmingham City",
+      "mandante": "Blackburn Rovers",
+      "visitante": "Birmingham City",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN 2",
+          "chave": "espn2",
+          "tipo": "tv_fechada"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn2"
+        ],
+        "canal_principal_chave": "espn2"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-celtic-x-motherwel",
+      "esporte": "Futebol",
+      "categoria": "Escocês",
+      "titulo": "Celtic x Motherwel",
+      "mandante": "Celtic",
+      "visitante": "Motherwel",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOL Brasil",
+          "chave": "canal-gol-brasil",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-gol-brasil"
+        ],
+        "canal_principal_chave": "canal-gol-brasil"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-celtic-x-motherwell",
+      "esporte": "Futebol",
+      "categoria": "FUTEBOL – CAMPEONATO ESCOCÊS",
+      "titulo": "Celtic x Motherwell",
+      "mandante": "Celtic",
+      "visitante": "Motherwell",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube Canal GOL Brasil",
+          "chave": "youtube-canal-gol-brasil",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-canal-gol-brasil"
+        ],
+        "canal_principal_chave": "youtube-canal-gol-brasil"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-dundee-x-st-mirren",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Escocês",
+      "titulo": "Dundee x ST Mirren",
+      "mandante": "Dundee",
+      "visitante": "ST Mirren",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-26-1200-everton-x-sunderland",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Everton x Sunderland",
+      "mandante": "Everton",
+      "visitante": "Sunderland",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube Espn Brasil",
+          "chave": "youtube-espn",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "youtube-espn"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-falkirk-x-dundee-utd",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Escocês",
+      "titulo": "Falkirk x Dundee Utd",
+      "mandante": "Falkirk",
+      "visitante": "Dundee Utd",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-26-1200-fulham-x-brighton",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Fulham x Brighton",
+      "mandante": "Fulham",
+      "visitante": "Brighton",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-ipswich-x-brentford",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Ipswich x Brentford",
+      "mandante": "Ipswich",
+      "visitante": "Brentford",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN 4",
+          "chave": "espn4",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn4",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn4"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-kortrijk-x-cercle-brugge",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Belga",
+      "titulo": "Kortrijk x Cercle Brugge",
+      "mandante": "Kortrijk",
+      "visitante": "Cercle Brugge",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-26-1200-peterborough-united-x-wycombe-wanderers",
+      "esporte": "Futebol",
+      "categoria": "League One",
+      "titulo": "Peterborough United x Wycombe Wanderers",
+      "mandante": "Peterborough United",
+      "visitante": "Wycombe Wanderers",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "disney-plus"
+        ],
+        "canal_principal_chave": "disney-plus"
+      }
+    },
+    {
+      "id": "2026-12-26-1200-st-johnstone-x-aberdeen",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Escocês",
+      "titulo": "ST Johnstone x Aberdeen",
+      "mandante": "ST Johnstone",
+      "visitante": "Aberdeen",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-26-1200-tottenham-x-bournemouth",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Tottenham x Bournemouth",
+      "mandante": "Tottenham",
+      "visitante": "Bournemouth",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "inicio_iso": "2026-12-26T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "disney-plus"
+        ],
+        "canal_principal_chave": "disney-plus"
+      }
+    },
+    {
+      "id": "2026-12-26-1415-oh-leuven-x-kvc-westerlo",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Belga",
+      "titulo": "OH Leuven x KVC Westerlo",
+      "mandante": "OH Leuven",
+      "visitante": "KVC Westerlo",
+      "data": "2026-12-26",
+      "hora": "14:15",
+      "inicio_iso": "2026-12-26T14:15:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-26-1430-hull-x-liverpool",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Hull x Liverpool",
+      "mandante": "Hull",
+      "visitante": "Liverpool",
+      "data": "2026-12-26",
+      "hora": "14:30",
+      "inicio_iso": "2026-12-26T14:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2026-12-26-1445-kilmarnock-x-rangers",
+      "esporte": "Futebol",
+      "categoria": "Escocês",
+      "titulo": "Kilmarnock x Rangers",
+      "mandante": "Kilmarnock",
+      "visitante": "Rangers",
+      "data": "2026-12-26",
+      "hora": "14:45",
+      "inicio_iso": "2026-12-26T14:45:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOL Brasil",
+          "chave": "canal-gol-brasil",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube Canal GOL Brasil",
+          "chave": "youtube-canal-gol-brasil",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-gol-brasil",
+          "youtube-canal-gol-brasil"
+        ],
+        "canal_principal_chave": "canal-gol-brasil"
+      }
+    },
+    {
+      "id": "2026-12-26-1645-raal-la-louviere-x-sk-beveren",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Belga",
+      "titulo": "RAAL La Louvière x SK Beveren",
+      "mandante": "RAAL La Louvière",
+      "visitante": "SK Beveren",
+      "data": "2026-12-26",
+      "hora": "16:45",
+      "inicio_iso": "2026-12-26T16:45:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-26-1645-standard-liege-x-union-st-gilloise",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Belga",
+      "titulo": "Standard Liege x Union St. Gilloise",
+      "mandante": "Standard Liege",
+      "visitante": "Union St. Gilloise",
+      "data": "2026-12-26",
+      "hora": "16:45",
+      "inicio_iso": "2026-12-26T16:45:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-26-1700-newcastle-x-manchester-city",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Newcastle x Manchester City",
+      "mandante": "Newcastle",
+      "visitante": "Manchester City",
+      "data": "2026-12-26",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-26T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-26"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/26/agenda-esportiva-deste-sabado-26-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    }
+  ]
 }

@@ -13,12 +13,37 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 25/12/2026 às 23:25 (horário de Brasília)** · 0 jogos de futebol hoje
+**Atualizado em 26/12/2026 às 07:16 (horário de Brasília)** · 25 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
+| 05:40 | Australiano | Wanderers x Newcastle Jets | YouTube A-Leagues, Aleagues |
+| 09:00 | Marroquino | Fath de Rabat x Wydad de Casablanca | DAZN |
+| 09:30 | Premier League | Aston Villa x Leeds United | ESPN, Disney+ |
+| 09:30 | Belga | Club Brugge x Sporting Charleroi | DAZN |
+| 09:30 | Championship | Sheffield United x Middlesbrough | ESPN 4 |
+| 09:30 | Galês | Trefelin x Briton Ferry Llansawel | YouTube Sgorio, Sgorio |
+| 11:00 | Marroquino | RSB Berkane x Phoenix Footbal | DAZN |
+| 12:00 | Championship | Blackburn Rovers x Birmingham City | ESPN 2 |
+| 12:00 | Escocês | Celtic x Motherwel | Canal GOL Brasil |
+| 12:00 | FUTEBOL – CAMPEONATO ESCOCÊS | Celtic x Motherwell | YouTube Canal GOL Brasil |
+| 12:00 | Campeonato Escocês | Dundee x ST Mirren | a confirmar |
+| 12:00 | Premier League | Everton x Sunderland | YouTube Espn Brasil, Disney+ |
+| 12:00 | Campeonato Escocês | Falkirk x Dundee Utd | a confirmar |
+| 12:00 | Premier League | Fulham x Brighton | ESPN, Disney+ |
+| 12:00 | Premier League | Ipswich x Brentford | ESPN 4, Disney+ |
+| 12:00 | Campeonato Belga | Kortrijk x Cercle Brugge | a confirmar |
+| 12:00 | League One | Peterborough United x Wycombe Wanderers | Disney+ |
+| 12:00 | Campeonato Escocês | ST Johnstone x Aberdeen | a confirmar |
+| 12:00 | Premier League | Tottenham x Bournemouth | Disney+ |
+| 14:15 | Campeonato Belga | OH Leuven x KVC Westerlo | a confirmar |
+| 14:30 | Premier League | Hull x Liverpool | ESPN, Disney+ |
+| 14:45 | Escocês | Kilmarnock x Rangers | Canal GOL Brasil, YouTube Canal GOL Brasil |
+| 16:45 | Campeonato Belga | RAAL La Louvière x SK Beveren | a confirmar |
+| 16:45 | Campeonato Belga | Standard Liege x Union St. Gilloise | a confirmar |
+| 17:00 | Premier League | Newcastle x Manchester City | ESPN, Disney+ |
 
-Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
