@@ -1,198 +1,37 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-25T18:58:52.072903-03:00",
+  "gerado_em": "2026-12-25T23:25:18.549724-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-25",
   "escopo": "futebol",
   "dias": 1,
-  "total": 4,
+  "total": 0,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-25",
-      "eventos": 7,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://ondeassistir.net.br/?oa_dia=2026-12-25"
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "eventos": 8,
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 7,
-      "erro": null
+      "eventos": 0,
+      "erro": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
-      "eventos": 7,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://oddsfutebol.com/jogos-hoje/"
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
-  "jogos": [
-    {
-      "id": "2026-12-25-1400-new-york-knicks-x-san-antonio-spurs",
-      "esporte": "Futebol",
-      "categoria": "NBA – RODADA DE NATAL",
-      "titulo": "New York Knicks x San Antonio Spurs",
-      "mandante": "New York Knicks",
-      "visitante": "San Antonio Spurs",
-      "data": "2026-12-25",
-      "hora": "14:00",
-      "inicio_iso": "2026-12-25T14:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 2",
-          "chave": "espn2",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/25/agenda-esportiva-desta-sexta-feira-25-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn2",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "espn2"
-      }
-    },
-    {
-      "id": "2026-12-25-1630-boston-celtics-x-miami-heat",
-      "esporte": "Futebol",
-      "categoria": "NBA – RODADA DE NATAL",
-      "titulo": "Boston Celtics x Miami Heat",
-      "mandante": "Boston Celtics",
-      "visitante": "Miami Heat",
-      "data": "2026-12-25",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-25T16:30:00-03:00",
-      "status": "ao_vivo",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 2",
-          "chave": "espn2",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/25/agenda-esportiva-desta-sexta-feira-25-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn2",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "espn2"
-      }
-    },
-    {
-      "id": "2026-12-25-1900-los-angeles-lakers-x-philadelphia-76ers",
-      "esporte": "Futebol",
-      "categoria": "NBA – RODADA DE NATAL",
-      "titulo": "Los Angeles Lakers x Philadelphia 76ers",
-      "mandante": "Los Angeles Lakers",
-      "visitante": "Philadelphia 76ers",
-      "data": "2026-12-25",
-      "hora": "19:00",
-      "inicio_iso": "2026-12-25T19:00:00-03:00",
-      "status": "agendado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 2",
-          "chave": "espn2",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/25/agenda-esportiva-desta-sexta-feira-25-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn2",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "espn2"
-      }
-    },
-    {
-      "id": "2026-12-25-2200-minnesota-timberwolves-x-oklahoma-city-thunder",
-      "esporte": "Futebol",
-      "categoria": "NBA – RODADA DE NATAL",
-      "titulo": "Minnesota Timberwolves x Oklahoma City Thunder",
-      "mandante": "Minnesota Timberwolves",
-      "visitante": "Oklahoma City Thunder",
-      "data": "2026-12-25",
-      "hora": "22:00",
-      "inicio_iso": "2026-12-25T22:00:00-03:00",
-      "status": "agendado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 2",
-          "chave": "espn2",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "media",
-      "fontes": [
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/25/agenda-esportiva-desta-sexta-feira-25-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn2",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "espn2"
-      }
-    }
-  ]
+  "jogos": []
 }

@@ -13,16 +13,12 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 25/12/2026 às 18:58 (horário de Brasília)** · 4 jogos de futebol hoje
+**Atualizado em 25/12/2026 às 23:25 (horário de Brasília)** · 0 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 14:00 | NBA – RODADA DE NATAL | New York Knicks x San Antonio Spurs | ESPN 2, Disney+ |
-| 16:30 | NBA – RODADA DE NATAL | Boston Celtics x Miami Heat | ESPN 2, Disney+ |
-| 19:00 | NBA – RODADA DE NATAL | Los Angeles Lakers x Philadelphia 76ers | ESPN 2, Disney+ |
-| 22:00 | NBA – RODADA DE NATAL | Minnesota Timberwolves x Oklahoma City Thunder | ESPN 2, Disney+ |
 
-Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
