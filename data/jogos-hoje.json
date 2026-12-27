@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-27T04:22:38.127108-03:00",
+  "gerado_em": "2026-12-27T12:26:16.723043-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-27",
   "escopo": "futebol",
@@ -10,14 +10,14 @@
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27",
-      "eventos": 62,
+      "eventos": 64,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 64,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
     },
     {
       "nome": "Auvaro Maia",
@@ -54,7 +54,7 @@
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube 📺 Canal GOL Brasil",
+          "nome": "YouTube Canal GOL Brasil",
           "chave": "youtube-canal-gol-brasil",
           "tipo": "youtube"
         }
@@ -64,10 +64,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -92,7 +88,7 @@
       "data": "2026-12-27",
       "hora": "02:50",
       "inicio_iso": "2026-12-27T02:50:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -105,11 +101,6 @@
           "nome": "YouTube Aleagues",
           "chave": "youtube-aleagues",
           "tipo": "youtube"
-        },
-        {
-          "nome": "📺 YouTube",
-          "chave": "youtube",
-          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
@@ -119,10 +110,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/27/agenda-esportiva-deste-domingo-27-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -130,8 +117,7 @@
       "santstv": {
         "canais_chave": [
           "youtube-a-leagues",
-          "youtube-aleagues",
-          "youtube"
+          "youtube-aleagues"
         ],
         "canal_principal_chave": "youtube-a-leagues"
       }
@@ -146,7 +132,7 @@
       "data": "2026-12-27",
       "hora": "04:00",
       "inicio_iso": "2026-12-27T04:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -156,7 +142,7 @@
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube 📺 Canal GOL Brasil",
+          "nome": "YouTube Canal GOL Brasil",
           "chave": "youtube-canal-gol-brasil",
           "tipo": "youtube"
         }
@@ -166,10 +152,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -194,7 +176,7 @@
       "data": "2026-12-27",
       "hora": "06:00",
       "inicio_iso": "2026-12-27T06:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -204,7 +186,7 @@
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube 📺 Canal GOL Brasil",
+          "nome": "YouTube Canal GOL Brasil",
           "chave": "youtube-canal-gol-brasil",
           "tipo": "youtube"
         }
@@ -214,10 +196,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -242,7 +220,7 @@
       "data": "2026-12-27",
       "hora": "08:30",
       "inicio_iso": "2026-12-27T08:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -262,10 +240,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -290,7 +264,7 @@
       "data": "2026-12-27",
       "hora": "09:00",
       "inicio_iso": "2026-12-27T09:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -316,7 +290,7 @@
       "data": "2026-12-27",
       "hora": "09:00",
       "inicio_iso": "2026-12-27T09:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -326,7 +300,7 @@
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube 📺 Canal GOL Brasil",
+          "nome": "YouTube Canal GOL Brasil",
           "chave": "youtube-canal-gol-brasil",
           "tipo": "youtube"
         }
@@ -336,10 +310,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -355,29 +325,41 @@
       }
     },
     {
-      "id": "2026-12-27-0930-anderlecht-x-st-truiden",
+      "id": "2026-12-27-0930-anderlecht-x-sint-truiden",
       "esporte": "Futebol",
-      "categoria": "Campeonato Belga",
-      "titulo": "Anderlecht x St. Truiden",
+      "categoria": "Belga",
+      "titulo": "Anderlecht x Sint-Truiden",
       "mandante": "Anderlecht",
-      "visitante": "St. Truiden",
+      "visitante": "Sint-Truiden",
       "data": "2026-12-27",
       "hora": "09:30",
       "inicio_iso": "2026-12-27T09:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
       "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
+        },
         {
           "nome": "OddsFutebol",
           "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
       }
     },
     {
@@ -390,7 +372,7 @@
       "data": "2026-12-27",
       "hora": "11:00",
       "inicio_iso": "2026-12-27T11:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -410,10 +392,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -442,7 +420,7 @@
       "data": "2026-12-27",
       "hora": "12:00",
       "inicio_iso": "2026-12-27T12:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -468,7 +446,7 @@
       "data": "2026-12-27",
       "hora": "12:00",
       "inicio_iso": "2026-12-27T12:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -483,10 +461,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -510,7 +484,7 @@
       "data": "2026-12-27",
       "hora": "12:00",
       "inicio_iso": "2026-12-27T12:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -525,10 +499,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -567,10 +537,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -618,10 +584,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -672,10 +634,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/27/agenda-esportiva-deste-domingo-27-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -719,10 +677,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/27/agenda-esportiva-deste-domingo-27-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -737,7 +691,7 @@
     {
       "id": "2026-12-27-1430-gent-x-antwerp",
       "esporte": "Futebol",
-      "categoria": "Campeonato Belga",
+      "categoria": "Belga",
       "titulo": "Gent x Antwerp",
       "mandante": "Gent",
       "visitante": "Antwerp",
@@ -746,18 +700,30 @@
       "inicio_iso": "2026-12-27T14:30:00-03:00",
       "status": "agendado",
       "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
       "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
+        },
         {
           "nome": "OddsFutebol",
           "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
       }
     },
     {
@@ -789,7 +755,7 @@
     {
       "id": "2026-12-27-1530-inicio-da-transmissao",
       "esporte": "Futebol",
-      "categoria": "Futebol",
+      "categoria": "JOGO DAS ESTRELAS DE ZICO",
       "titulo": "Início da transmissão",
       "mandante": null,
       "visitante": null,
@@ -811,12 +777,8 @@
           "tipo": "youtube"
         }
       ],
-      "confianca": "alta",
+      "confianca": "media",
       "fontes": [
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
-        },
         {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/27/agenda-esportiva-deste-domingo-27-onde-assistir-na-tv-e-streaming-2/"
@@ -902,10 +864,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-27"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/27/agenda-esportiva-deste-domingo-27-onde-assistir-na-tv-e-streaming-2/"
         },
@@ -925,7 +883,7 @@
     {
       "id": "2026-12-27-1600-jogo-das-celebridades",
       "esporte": "Futebol",
-      "categoria": "Futebol",
+      "categoria": "JOGO DAS ESTRELAS DE ZICO",
       "titulo": "Jogo das Celebridades",
       "mandante": null,
       "visitante": null,
@@ -947,12 +905,8 @@
           "tipo": "youtube"
         }
       ],
-      "confianca": "alta",
+      "confianca": "media",
       "fontes": [
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
-        },
         {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/27/agenda-esportiva-deste-domingo-27-onde-assistir-na-tv-e-streaming-2/"
@@ -969,7 +923,7 @@
     {
       "id": "2026-12-27-1800-jogo-das-estrelas",
       "esporte": "Futebol",
-      "categoria": "Futebol",
+      "categoria": "JOGO DAS ESTRELAS DE ZICO",
       "titulo": "Jogo das Estrelas",
       "mandante": null,
       "visitante": null,
@@ -991,12 +945,8 @@
           "tipo": "youtube"
         }
       ],
-      "confianca": "alta",
+      "confianca": "media",
       "fontes": [
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-domingo-27-dezembro-2026.html"
-        },
         {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/27/agenda-esportiva-deste-domingo-27-onde-assistir-na-tv-e-streaming-2/"

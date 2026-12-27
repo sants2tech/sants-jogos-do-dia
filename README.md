@@ -13,18 +13,18 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 27/12/2026 às 04:22 (horário de Brasília)** · 23 jogos de futebol hoje
+**Atualizado em 27/12/2026 às 12:26 (horário de Brasília)** · 23 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 01:15 | Australiano | Melbourne City x Sydney | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
-| 02:50 | Australiano | Adelaide x Central Coast Mariners | YouTube A-Leagues, YouTube Aleagues, 📺 YouTube |
-| 04:00 | Australiano | Melbourne City x Auckland FC | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
-| 06:00 | Australiano | Adelaide United x Central Coast Mariners | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
+| 01:15 | Australiano | Melbourne City x Sydney | Canal GOL Brasil, YouTube Canal GOL Brasil |
+| 02:50 | Australiano | Adelaide x Central Coast Mariners | YouTube A-Leagues, YouTube Aleagues |
+| 04:00 | Australiano | Melbourne City x Auckland FC | Canal GOL Brasil, YouTube Canal GOL Brasil |
+| 06:00 | Australiano | Adelaide United x Central Coast Mariners | Canal GOL Brasil, YouTube Canal GOL Brasil |
 | 08:30 | Série B | Modena x Palermo | SportyNet, YouTube SportyNet |
 | 09:00 | Campeonato Escocês | Heart Of Midlothian x Hibernian | a confirmar |
-| 09:00 | Escocês | Hearts x Hibernian | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
-| 09:30 | Campeonato Belga | Anderlecht x St. Truiden | a confirmar |
+| 09:00 | Escocês | Hearts x Hibernian | Canal GOL Brasil, YouTube Canal GOL Brasil |
+| 09:30 | Belga | Anderlecht x Sint-Truiden | DAZN |
 | 11:00 | Premier League | Coventry x Chelsea | ESPN, Disney+ |
 | 12:00 | Campeonato Belga | Genk x Lommel United | a confirmar |
 | 12:00 | Marroquino | Hilal Témara x Raja Ait Iazza | DAZN |
@@ -33,15 +33,15 @@ internet, de hora em hora, pelo GitHub Actions.
 | 13:00 | AFC Champions League Elite | Al Nassr x Al Wasl | ESPN 4, Disney+ |
 | 13:30 | Premier League | Manchester United x Nottingham Forest | ESPN, Disney+ |
 | 14:30 | Supercopa da Albânia | Egnatia x Dinamo | DAZN |
-| 14:30 | Campeonato Belga | Gent x Antwerp | a confirmar |
+| 14:30 | Belga | Gent x Antwerp | DAZN |
 | 15:15 | Campeonato Belga | KV Mechelen x Zulte Waregem | a confirmar |
-| 15:30 | Futebol | Início da transmissão | sportv, YouTube Ge TV |
+| 15:30 | JOGO DAS ESTRELAS DE ZICO | Início da transmissão | sportv, YouTube Ge TV |
 | 15:30 | Amistosos | Jogo das Estrelas de Zico | sportv, ge tv |
 | 16:00 | Premier League | Crystal Palace x Arsenal | CazéTV, Disney+ |
-| 16:00 | Futebol | Jogo das Celebridades | sportv, YouTube Ge TV |
-| 18:00 | Futebol | Jogo das Estrelas | sportv, YouTube Ge TV |
+| 16:00 | JOGO DAS ESTRELAS DE ZICO | Jogo das Celebridades | sportv, YouTube Ge TV |
+| 18:00 | JOGO DAS ESTRELAS DE ZICO | Jogo das Estrelas | sportv, YouTube Ge TV |
 
-Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
