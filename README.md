@@ -13,37 +13,35 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 26/12/2026 às 21:55 (horário de Brasília)** · 25 jogos de futebol hoje
+**Atualizado em 27/12/2026 às 04:22 (horário de Brasília)** · 23 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 05:40 | Australiano | Wanderers x Newcastle Jets | YouTube A-Leagues, Aleagues |
-| 09:00 | Marroquino | Fath de Rabat x Wydad de Casablanca | DAZN |
-| 09:30 | Premier League | Aston Villa x Leeds United | ESPN, Disney+ |
-| 09:30 | Belga | Club Brugge x Sporting Charleroi | DAZN |
-| 09:30 | Championship | Sheffield United x Middlesbrough | ESPN 4 |
-| 09:30 | Galês | Trefelin x Briton Ferry Llansawel | YouTube Sgorio, Sgorio |
-| 11:00 | Marroquino | RSB Berkane x Phoenix Footbal | DAZN |
-| 12:00 | Championship | Blackburn Rovers x Birmingham City | ESPN 2 |
-| 12:00 | Escocês | Celtic x Motherwel | Canal GOL Brasil |
-| 12:00 | FUTEBOL – CAMPEONATO ESCOCÊS | Celtic x Motherwell | YouTube Canal GOL Brasil |
-| 12:00 | Campeonato Escocês | Dundee x ST Mirren | a confirmar |
-| 12:00 | Premier League | Everton x Sunderland | YouTube Espn Brasil, Disney+ |
-| 12:00 | Campeonato Escocês | Falkirk x Dundee Utd | a confirmar |
-| 12:00 | Premier League | Fulham x Brighton | ESPN, Disney+ |
-| 12:00 | Premier League | Ipswich x Brentford | ESPN 4, Disney+ |
-| 12:00 | Campeonato Belga | Kortrijk x Cercle Brugge | a confirmar |
-| 12:00 | League One | Peterborough United x Wycombe Wanderers | Disney+ |
-| 12:00 | Campeonato Escocês | ST Johnstone x Aberdeen | a confirmar |
-| 12:00 | Premier League | Tottenham x Bournemouth | Disney+ |
-| 14:15 | Campeonato Belga | OH Leuven x KVC Westerlo | a confirmar |
-| 14:30 | Premier League | Hull x Liverpool | ESPN, Disney+ |
-| 14:45 | Escocês | Kilmarnock x Rangers | Canal GOL Brasil, YouTube Canal GOL Brasil |
-| 16:45 | Campeonato Belga | RAAL La Louvière x SK Beveren | a confirmar |
-| 16:45 | Campeonato Belga | Standard Liege x Union St. Gilloise | a confirmar |
-| 17:00 | Premier League | Newcastle x Manchester City | ESPN, Disney+ |
+| 01:15 | Australiano | Melbourne City x Sydney | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
+| 02:50 | Australiano | Adelaide x Central Coast Mariners | YouTube A-Leagues, YouTube Aleagues, 📺 YouTube |
+| 04:00 | Australiano | Melbourne City x Auckland FC | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
+| 06:00 | Australiano | Adelaide United x Central Coast Mariners | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
+| 08:30 | Série B | Modena x Palermo | SportyNet, YouTube SportyNet |
+| 09:00 | Campeonato Escocês | Heart Of Midlothian x Hibernian | a confirmar |
+| 09:00 | Escocês | Hearts x Hibernian | Canal GOL Brasil, YouTube 📺 Canal GOL Brasil |
+| 09:30 | Campeonato Belga | Anderlecht x St. Truiden | a confirmar |
+| 11:00 | Premier League | Coventry x Chelsea | ESPN, Disney+ |
+| 12:00 | Campeonato Belga | Genk x Lommel United | a confirmar |
+| 12:00 | Marroquino | Hilal Témara x Raja Ait Iazza | DAZN |
+| 12:00 | Marroquino | Sporting Casablanca x US Sidi Slimane | DAZN |
+| 12:30 | Liga Portugal | Santa Clara x Estrela Amadora | YouTube Espn Brasil |
+| 13:00 | AFC Champions League Elite | Al Nassr x Al Wasl | ESPN 4, Disney+ |
+| 13:30 | Premier League | Manchester United x Nottingham Forest | ESPN, Disney+ |
+| 14:30 | Supercopa da Albânia | Egnatia x Dinamo | DAZN |
+| 14:30 | Campeonato Belga | Gent x Antwerp | a confirmar |
+| 15:15 | Campeonato Belga | KV Mechelen x Zulte Waregem | a confirmar |
+| 15:30 | Futebol | Início da transmissão | sportv, YouTube Ge TV |
+| 15:30 | Amistosos | Jogo das Estrelas de Zico | sportv, ge tv |
+| 16:00 | Premier League | Crystal Palace x Arsenal | CazéTV, Disney+ |
+| 16:00 | Futebol | Jogo das Celebridades | sportv, YouTube Ge TV |
+| 18:00 | Futebol | Jogo das Estrelas | sportv, YouTube Ge TV |
 
-Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
