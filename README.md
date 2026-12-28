@@ -13,12 +13,12 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 28/12/2026 às 06:56 (horário de Brasília)** · 10 jogos de futebol hoje
+**Atualizado em 28/12/2026 às 17:53 (horário de Brasília)** · 10 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 03:00 | Australiano | Wanderers x Canberra | YouTube A-Leagues, Aleagues |
-| 06:00 | Australiano | Sydney FC x Macarthur FC | YouTube A-Leagues, Aleagues |
+| 03:00 | Australiano | Wanderers x Canberra | YouTube A-Leagues, 📺 YouTube, Aleagues |
+| 06:00 | Australiano | Sydney FC x Macarthur FC | YouTube A-Leagues, 📺 YouTube, Aleagues |
 | 11:00 | Marroquino | Union Touarga x ASFAR | DAZN |
 | 15:00 | Liga Portugal | Maritimo x Braga | ESPN |
 | 15:45 | Liga Portugal | GIL Vicente x Arouca | a confirmar |
@@ -28,7 +28,7 @@ internet, de hora em hora, pelo GitHub Actions.
 | 22:00 | NBA | Boston Celtics x Cleveland Cavaliers | ESPN 4 |
 | 23:00 | NBA | Phoenix Suns x Golden State Warriors | NBA League Pass |
 
-Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados

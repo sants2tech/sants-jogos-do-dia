@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-28T06:56:23.730160-03:00",
+  "gerado_em": "2026-12-28T17:53:42.590407-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-28",
   "escopo": "futebol",
@@ -16,8 +16,8 @@
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "eventos": 20,
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
@@ -54,47 +54,8 @@
           "tipo": "youtube"
         },
         {
-          "nome": "Aleagues",
-          "chave": "aleagues",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-28"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/28/agenda-esportiva-desta-segunda-feira-28-onde-assistir-na-tv-e-streaming-3/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "youtube-a-leagues",
-          "aleagues"
-        ],
-        "canal_principal_chave": "youtube-a-leagues"
-      }
-    },
-    {
-      "id": "2026-12-28-0600-sydney-fc-x-macarthur-fc",
-      "esporte": "Futebol",
-      "categoria": "Australiano",
-      "titulo": "Sydney FC x Macarthur FC",
-      "mandante": "Sydney FC",
-      "visitante": "Macarthur FC",
-      "data": "2026-12-28",
-      "hora": "06:00",
-      "inicio_iso": "2026-12-28T06:00:00-03:00",
-      "status": "ao_vivo",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "YouTube A-Leagues",
-          "chave": "youtube-a-leagues",
+          "nome": "📺 YouTube",
+          "chave": "youtube",
           "tipo": "youtube"
         },
         {
@@ -110,6 +71,10 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-28"
         },
         {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-segunda-feira-28-dezembro-2026.html"
+        },
+        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/28/agenda-esportiva-desta-segunda-feira-28-onde-assistir-na-tv-e-streaming-3/"
         }
@@ -117,6 +82,61 @@
       "santstv": {
         "canais_chave": [
           "youtube-a-leagues",
+          "youtube",
+          "aleagues"
+        ],
+        "canal_principal_chave": "youtube-a-leagues"
+      }
+    },
+    {
+      "id": "2026-12-28-0600-sydney-fc-x-macarthur-fc",
+      "esporte": "Futebol",
+      "categoria": "Australiano",
+      "titulo": "Sydney FC x Macarthur FC",
+      "mandante": "Sydney FC",
+      "visitante": "Macarthur FC",
+      "data": "2026-12-28",
+      "hora": "06:00",
+      "inicio_iso": "2026-12-28T06:00:00-03:00",
+      "status": "encerrado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube A-Leagues",
+          "chave": "youtube-a-leagues",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "📺 YouTube",
+          "chave": "youtube",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Aleagues",
+          "chave": "aleagues",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-28"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-segunda-feira-28-dezembro-2026.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/28/agenda-esportiva-desta-segunda-feira-28-onde-assistir-na-tv-e-streaming-3/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-a-leagues",
+          "youtube",
           "aleagues"
         ],
         "canal_principal_chave": "youtube-a-leagues"
@@ -132,7 +152,7 @@
       "data": "2026-12-28",
       "hora": "11:00",
       "inicio_iso": "2026-12-28T11:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -147,6 +167,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-28"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-segunda-feira-28-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -170,7 +194,7 @@
       "data": "2026-12-28",
       "hora": "15:00",
       "inicio_iso": "2026-12-28T15:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -185,6 +209,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-28"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-segunda-feira-28-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -212,7 +240,7 @@
       "data": "2026-12-28",
       "hora": "15:45",
       "inicio_iso": "2026-12-28T15:45:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -238,7 +266,7 @@
       "data": "2026-12-28",
       "hora": "17:45",
       "inicio_iso": "2026-12-28T17:45:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -253,6 +281,10 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-28"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-segunda-feira-28-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
