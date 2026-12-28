@@ -13,29 +13,22 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 27/12/2026 às 22:19 (horário de Brasília)** · 17 jogos de futebol hoje
+**Atualizado em 28/12/2026 às 06:56 (horário de Brasília)** · 10 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 01:15 | Futebol feminino | Melbourne City x Sydney | YouTube 📺 Canal GOL Brasil |
-| 02:50 | Futebol feminino | Adelaide x Central Coast Mariners | 📺 YouTube |
-| 04:00 | Futebol | Melbourne City x Auckland FC | YouTube 📺 Canal GOL Brasil |
-| 06:00 | Futebol | Adelaide United x Central Coast Mariners | YouTube 📺 Canal GOL Brasil |
-| 08:30 | Futebol | Modena x Palermo | SportyNet, YouTube SportyNet |
-| 09:00 | Futebol | Hearts x Hibernian | YouTube 📺 Canal GOL Brasil |
-| 11:00 | Futebol | Coventry x Chelsea | ESPN |
-| 12:00 | Futebol feminino | Hilal Témara x Raja Ait Iazza | DAZN |
-| 12:00 | Futebol feminino | Sporting Casablanca x US Sidi Slimane | DAZN |
-| 12:30 | Futebol | Santa Clara x Estrela Amadora | YouTube 📺 YouTube da ESPN Brasil |
-| 13:00 | Futebol | Al Nassr x Al Wasl | ESPN 4 |
-| 13:30 | Futebol | Manchester United x Nottingham Forest | ESPN |
-| 14:30 | Futebol | Egnatia x Dinamo | DAZN |
-| 15:30 | Futebol | Início da transmissão | a confirmar |
-| 16:00 | Futebol | Crystal Palace x Arsenal | CazéTV, Disney+ |
-| 16:00 | Futebol | Jogo das Celebridades | a confirmar |
-| 18:00 | Futebol | Jogo das Estrelas | sportv, YouTube Ge TV |
+| 03:00 | Australiano | Wanderers x Canberra | YouTube A-Leagues, Aleagues |
+| 06:00 | Australiano | Sydney FC x Macarthur FC | YouTube A-Leagues, Aleagues |
+| 11:00 | Marroquino | Union Touarga x ASFAR | DAZN |
+| 15:00 | Liga Portugal | Maritimo x Braga | ESPN |
+| 15:45 | Liga Portugal | GIL Vicente x Arouca | a confirmar |
+| 17:45 | Liga Portugal | Porto x Nacional | ESPN |
+| 19:30 | NBB | Unifacisa x Basquete Cearense | NBB, Rede Ita |
+| 21:30 | NBA | Toronto Raptors x New Orleans Pelicans | NBA League Pass |
+| 22:00 | NBA | Boston Celtics x Cleveland Cavaliers | ESPN 4 |
+| 23:00 | NBA | Phoenix Suns x Golden State Warriors | NBA League Pass |
 
-Fontes desta coleta: Antenados na TV e Streaming. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
