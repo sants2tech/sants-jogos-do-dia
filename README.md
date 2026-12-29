@@ -13,12 +13,12 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 29/12/2026 às 00:45 (horário de Brasília)** · 23 jogos de futebol hoje
+**Atualizado em 29/12/2026 às 09:45 (horário de Brasília)** · 23 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
 | 00:30 | NBA | Denver Nuggets x Minnesota Timberwolves | ESPN 4 |
-| 05:00 | Australiano | Melbourne Victory x Wellington Phoenix | YouTube A-Leagues, YouTube Aleagues |
+| 05:00 | Australiano | Melbourne Victory x Wellington Phoenix | YouTube A-Leagues, Aleagues |
 | 15:00 | Championship | Wrexham x Blackburn Rovers | ESPN |
 | 15:45 | Liga Portugal | Casa Pia x Famalicao | a confirmar |
 | 16:30 | Premier League | Hull x Leeds | Disney+ |

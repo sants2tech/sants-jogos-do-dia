@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-29T00:45:47.262416-03:00",
+  "gerado_em": "2026-12-29T09:45:28.080474-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-29",
   "escopo": "futebol",
@@ -44,7 +44,7 @@
       "data": "2026-12-29",
       "hora": "00:30",
       "inicio_iso": "2026-12-29T00:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -78,7 +78,7 @@
       "data": "2026-12-29",
       "hora": "05:00",
       "inicio_iso": "2026-12-29T05:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -88,9 +88,9 @@
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube Aleagues",
-          "chave": "youtube-aleagues",
-          "tipo": "youtube"
+          "nome": "Aleagues",
+          "chave": "aleagues",
+          "tipo": "outro"
         }
       ],
       "confianca": "alta",
@@ -107,7 +107,7 @@
       "santstv": {
         "canais_chave": [
           "youtube-a-leagues",
-          "youtube-aleagues"
+          "aleagues"
         ],
         "canal_principal_chave": "youtube-a-leagues"
       }
