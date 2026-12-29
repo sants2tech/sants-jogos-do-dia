@@ -13,22 +13,35 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 28/12/2026 às 17:53 (horário de Brasília)** · 10 jogos de futebol hoje
+**Atualizado em 29/12/2026 às 00:45 (horário de Brasília)** · 23 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 03:00 | Australiano | Wanderers x Canberra | YouTube A-Leagues, 📺 YouTube, Aleagues |
-| 06:00 | Australiano | Sydney FC x Macarthur FC | YouTube A-Leagues, 📺 YouTube, Aleagues |
-| 11:00 | Marroquino | Union Touarga x ASFAR | DAZN |
-| 15:00 | Liga Portugal | Maritimo x Braga | ESPN |
-| 15:45 | Liga Portugal | GIL Vicente x Arouca | a confirmar |
-| 17:45 | Liga Portugal | Porto x Nacional | ESPN |
-| 19:30 | NBB | Unifacisa x Basquete Cearense | NBB, Rede Ita |
-| 21:30 | NBA | Toronto Raptors x New Orleans Pelicans | NBA League Pass |
-| 22:00 | NBA | Boston Celtics x Cleveland Cavaliers | ESPN 4 |
-| 23:00 | NBA | Phoenix Suns x Golden State Warriors | NBA League Pass |
+| 00:30 | NBA | Denver Nuggets x Minnesota Timberwolves | ESPN 4 |
+| 05:00 | Australiano | Melbourne Victory x Wellington Phoenix | YouTube A-Leagues, YouTube Aleagues |
+| 15:00 | Championship | Wrexham x Blackburn Rovers | ESPN |
+| 15:45 | Liga Portugal | Casa Pia x Famalicao | a confirmar |
+| 16:30 | Premier League | Hull x Leeds | Disney+ |
+| 16:30 | Premier League | Tottenham x Brighton | ESPN 4, Disney+ |
+| 17:15 | Premier League | Everton x Manchester City | ESPN, Disney+ |
+| 17:15 | Championship | Southampton x West Ham | Disney+ |
+| 17:45 | Liga Portugal | Benfica x Sporting CP | ESPN 3 |
+| 18:00 | NBB | Pinheiros x Franca | ESPN 2 |
+| 19:30 | NBB | Cruzeiro x Flamengo | XSports, YouTube XSports, TV Flamengo |
+| 19:30 | NBB | Minas x Botafogo | sportv2 |
+| 19:30 | NBB | Paulistano x União Corinthians | NBB |
+| 19:30 | NBB | São José x Pato | NBB |
+| 20:00 | NBB | Corinthians x Caxias | NBB |
+| 20:00 | NBB | Mogi x Brasília | Mogi Basquete, NBB |
+| 20:00 | NBB | Osasco x Bauru | NBB |
+| 21:00 | NBA | Atlanta Hawks x Chicago Bulls | NBA League Pass |
+| 21:00 | NBA | Charlotte Hornets x Orlando Magic | NBA League Pass |
+| 21:00 | NBA | Indiana Pacers x Los Angeles Clippers | NBA League Pass |
+| 22:00 | NBA | Dallas Mavericks x Miami Heat | Prime Video |
+| 22:00 | NBA | Memphis Grizzlies x San Antonio Spurs | NBA League Pass |
+| 22:00 | NBA | Oklahoma City Thunder x Milwaukee Bucks | NBA League Pass |
 
-Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
