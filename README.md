@@ -13,33 +13,26 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 29/12/2026 às 22:55 (horário de Brasília)** · 23 jogos de futebol hoje
+**Atualizado em 30/12/2026 às 06:30 (horário de Brasília)** · 16 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 00:30 | NBA | Denver Nuggets x Minnesota Timberwolves | ESPN 4 |
-| 05:00 | Australiano | Melbourne Victory x Wellington Phoenix | YouTube A-Leagues, Aleagues |
-| 15:00 | Championship | Wrexham x Blackburn Rovers | ESPN |
-| 15:45 | Liga Portugal | Casa Pia x Famalicao | a confirmar |
-| 16:30 | Premier League | Hull x Leeds | Disney+ |
-| 16:30 | Premier League | Tottenham x Brighton | ESPN 4, Disney+ |
-| 17:15 | Premier League | Everton x Manchester City | ESPN, Disney+ |
-| 17:15 | Championship | Southampton x West Ham | Disney+ |
-| 17:45 | Liga Portugal | Benfica x Sporting CP | ESPN 3 |
-| 18:00 | NBB | Pinheiros x Franca | ESPN 2 |
-| 19:30 | NBB | Cruzeiro x Flamengo | XSports, YouTube XSports, TV Flamengo |
-| 19:30 | NBB | Minas x Botafogo | sportv2 |
-| 19:30 | NBB | Paulistano x União Corinthians | NBB |
-| 19:30 | NBB | São José x Pato | NBB |
-| 20:00 | NBB | Corinthians x Caxias | NBB |
-| 20:00 | NBB | Mogi x Brasília | Mogi Basquete, NBB |
-| 20:00 | NBB | Osasco x Bauru | NBB |
-| 21:00 | NBA | Atlanta Hawks x Chicago Bulls | NBA League Pass |
-| 21:00 | NBA | Charlotte Hornets x Orlando Magic | NBA League Pass |
-| 21:00 | NBA | Indiana Pacers x Los Angeles Clippers | NBA League Pass |
-| 22:00 | NBA | Dallas Mavericks x Miami Heat | Prime Video |
-| 22:00 | NBA | Memphis Grizzlies x San Antonio Spurs | NBA League Pass |
-| 22:00 | NBA | Oklahoma City Thunder x Milwaukee Bucks | NBA League Pass |
+| 02:50 | Australiano | Brisbane Roar x Perth Glory | YouTube A-Leagues, YouTube Aleagues |
+| 05:40 | Australiano | Brisbane Roar x Perth Glory | YouTube A-Leagues, Aleagues |
+| 16:30 | Premier League | Coventry x Brentford | Disney+ |
+| 16:30 | Premier League | Crystal Palace x Bournemouth | YouTube Espn Brasil, Disney+ |
+| 16:30 | Premier League | Fulham x Arsenal | ESPN, Disney+ |
+| 16:30 | Premier League | Manchester United x Sunderland | ESPN 2, Disney+ |
+| 16:30 | Premier League | Newcastle x Nottingham Forest | Disney+ |
+| 16:45 | Campeonato Escocês | Aberdeen x Motherwell | a confirmar |
+| 16:45 | Escocês | Dundee United x Celtic | Canal GOL Brasil, YouTube Canal GOL Brasil |
+| 16:45 | Campeonato Escocês | Hibernian x ST Mirren | a confirmar |
+| 16:45 | Campeonato Escocês | Kilmarnock x Falkirk | a confirmar |
+| 16:45 | Escocês | Rangers x Dundee | Canal GOL Brasil, YouTube Canal GOL Brasil |
+| 16:45 | Campeonato Escocês | ST Johnstone x Heart Of Midlothian | a confirmar |
+| 17:15 | Premier League | Aston Villa x Liverpool | ESPN 4, Disney+ |
+| 17:15 | Liga Portugal | Estoril x Alverca | Disney+ |
+| 17:15 | Premier League | Ipswich x Chelsea | CazéTV, Disney+ |
 
 Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
