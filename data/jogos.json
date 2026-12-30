@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-30T06:30:04.197747-03:00",
+  "gerado_em": "2026-12-30T14:45:25.858480-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-30",
   "escopo": "futebol",
@@ -88,7 +88,7 @@
       "data": "2026-12-30",
       "hora": "05:40",
       "inicio_iso": "2026-12-30T05:40:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
