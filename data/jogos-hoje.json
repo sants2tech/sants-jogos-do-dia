@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-29T17:50:35.467553-03:00",
+  "gerado_em": "2026-12-29T22:55:28.113403-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-29",
   "escopo": "futebol",
@@ -16,8 +16,8 @@
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 44,
-      "erro": null
+      "eventos": 0,
+      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
     },
     {
       "nome": "Auvaro Maia",
@@ -88,11 +88,6 @@
           "tipo": "youtube"
         },
         {
-          "nome": "📺 YouTube",
-          "chave": "youtube",
-          "tipo": "youtube"
-        },
-        {
           "nome": "Aleagues",
           "chave": "aleagues",
           "tipo": "outro"
@@ -105,10 +100,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-29"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-terca-feira-29-dezembro-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/29/agenda-esportiva-desta-terca-feira-29-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -116,7 +107,6 @@
       "santstv": {
         "canais_chave": [
           "youtube-a-leagues",
-          "youtube",
           "aleagues"
         ],
         "canal_principal_chave": "youtube-a-leagues"
@@ -149,10 +139,6 @@
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-29"
         },
         {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-terca-feira-29-dezembro-2026.html"
-        },
-        {
           "nome": "Auvaro Maia",
           "url": "https://auvaromaia.com/2026/12/29/agenda-esportiva-desta-terca-feira-29-onde-assistir-na-tv-e-streaming-2/"
         }
@@ -174,7 +160,7 @@
       "data": "2026-12-29",
       "hora": "15:45",
       "inicio_iso": "2026-12-29T15:45:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -200,7 +186,7 @@
       "data": "2026-12-29",
       "hora": "16:30",
       "inicio_iso": "2026-12-29T16:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -215,10 +201,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-29"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-terca-feira-29-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -246,7 +228,7 @@
       "data": "2026-12-29",
       "hora": "16:30",
       "inicio_iso": "2026-12-29T16:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -266,10 +248,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-29"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-terca-feira-29-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -298,7 +276,7 @@
       "data": "2026-12-29",
       "hora": "17:15",
       "inicio_iso": "2026-12-29T17:15:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -318,10 +296,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-29"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-terca-feira-29-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -350,7 +324,7 @@
       "data": "2026-12-29",
       "hora": "17:15",
       "inicio_iso": "2026-12-29T17:15:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -365,10 +339,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-29"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-terca-feira-29-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -392,7 +362,7 @@
       "data": "2026-12-29",
       "hora": "17:45",
       "inicio_iso": "2026-12-29T17:45:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -407,10 +377,6 @@
         {
           "nome": "OndeAssistir",
           "url": "https://ondeassistir.net.br/?oa_dia=2026-12-29"
-        },
-        {
-          "nome": "Antenados na TV e Streaming",
-          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-terca-feira-29-dezembro-2026.html"
         },
         {
           "nome": "Auvaro Maia",
@@ -438,7 +404,7 @@
       "data": "2026-12-29",
       "hora": "18:00",
       "inicio_iso": "2026-12-29T18:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -472,7 +438,7 @@
       "data": "2026-12-29",
       "hora": "19:30",
       "inicio_iso": "2026-12-29T19:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -518,7 +484,7 @@
       "data": "2026-12-29",
       "hora": "19:30",
       "inicio_iso": "2026-12-29T19:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -552,7 +518,7 @@
       "data": "2026-12-29",
       "hora": "19:30",
       "inicio_iso": "2026-12-29T19:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -586,7 +552,7 @@
       "data": "2026-12-29",
       "hora": "19:30",
       "inicio_iso": "2026-12-29T19:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -620,7 +586,7 @@
       "data": "2026-12-29",
       "hora": "20:00",
       "inicio_iso": "2026-12-29T20:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -654,7 +620,7 @@
       "data": "2026-12-29",
       "hora": "20:00",
       "inicio_iso": "2026-12-29T20:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -694,7 +660,7 @@
       "data": "2026-12-29",
       "hora": "20:00",
       "inicio_iso": "2026-12-29T20:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -728,7 +694,7 @@
       "data": "2026-12-29",
       "hora": "21:00",
       "inicio_iso": "2026-12-29T21:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -762,7 +728,7 @@
       "data": "2026-12-29",
       "hora": "21:00",
       "inicio_iso": "2026-12-29T21:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -796,7 +762,7 @@
       "data": "2026-12-29",
       "hora": "21:00",
       "inicio_iso": "2026-12-29T21:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -830,7 +796,7 @@
       "data": "2026-12-29",
       "hora": "22:00",
       "inicio_iso": "2026-12-29T22:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -864,7 +830,7 @@
       "data": "2026-12-29",
       "hora": "22:00",
       "inicio_iso": "2026-12-29T22:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -898,7 +864,7 @@
       "data": "2026-12-29",
       "hora": "22:00",
       "inicio_iso": "2026-12-29T22:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
