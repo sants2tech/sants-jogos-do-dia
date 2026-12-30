@@ -1,16 +1,16 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-30T14:45:25.858480-03:00",
+  "gerado_em": "2026-12-30T20:45:20.112988-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-30",
   "escopo": "futebol",
   "dias": 1,
-  "total": 16,
+  "total": 18,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
       "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30",
-      "eventos": 40,
+      "eventos": 42,
       "erro": null
     },
     {
@@ -123,6 +123,46 @@
       }
     },
     {
+      "id": "2026-12-30-1515-csa-x-america-de-propria",
+      "esporte": "Futebol",
+      "categoria": "Amistosos",
+      "titulo": "CSA x América de Propriá",
+      "mandante": "CSA",
+      "visitante": "América de Propriá",
+      "data": "2026-12-30",
+      "hora": "15:15",
+      "inicio_iso": "2026-12-30T15:15:00-03:00",
+      "status": "encerrado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "TV Gazeta",
+          "chave": "tv-gazeta",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "CSA",
+          "chave": "csa",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "tv-gazeta",
+          "csa"
+        ],
+        "canal_principal_chave": "tv-gazeta"
+      }
+    },
+    {
       "id": "2026-12-30-1630-coventry-x-brentford",
       "esporte": "Futebol",
       "categoria": "Premier League",
@@ -132,7 +172,7 @@
       "data": "2026-12-30",
       "hora": "16:30",
       "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -174,7 +214,7 @@
       "data": "2026-12-30",
       "hora": "16:30",
       "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -222,7 +262,7 @@
       "data": "2026-12-30",
       "hora": "16:30",
       "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -270,7 +310,7 @@
       "data": "2026-12-30",
       "hora": "16:30",
       "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -318,7 +358,7 @@
       "data": "2026-12-30",
       "hora": "16:30",
       "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -360,7 +400,7 @@
       "data": "2026-12-30",
       "hora": "16:45",
       "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -386,7 +426,7 @@
       "data": "2026-12-30",
       "hora": "16:45",
       "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -434,7 +474,7 @@
       "data": "2026-12-30",
       "hora": "16:45",
       "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -460,7 +500,7 @@
       "data": "2026-12-30",
       "hora": "16:45",
       "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -486,7 +526,7 @@
       "data": "2026-12-30",
       "hora": "16:45",
       "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -534,7 +574,7 @@
       "data": "2026-12-30",
       "hora": "16:45",
       "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -560,7 +600,7 @@
       "data": "2026-12-30",
       "hora": "17:15",
       "inicio_iso": "2026-12-30T17:15:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -608,7 +648,7 @@
       "data": "2026-12-30",
       "hora": "17:15",
       "inicio_iso": "2026-12-30T17:15:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -650,7 +690,7 @@
       "data": "2026-12-30",
       "hora": "17:15",
       "inicio_iso": "2026-12-30T17:15:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -686,6 +726,40 @@
           "disney-plus"
         ],
         "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2026-12-30-1900-abc-x-campinense",
+      "esporte": "Futebol",
+      "categoria": "Amistosos",
+      "titulo": "ABC x Campinense",
+      "mandante": "ABC",
+      "visitante": "Campinense",
+      "data": "2026-12-30",
+      "hora": "19:00",
+      "inicio_iso": "2026-12-30T19:00:00-03:00",
+      "status": "ao_vivo",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "96 FM Natal",
+          "chave": "96-fm-natal",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "96-fm-natal"
+        ],
+        "canal_principal_chave": "96-fm-natal"
       }
     }
   ]

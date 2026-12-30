@@ -13,12 +13,13 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 30/12/2026 às 14:45 (horário de Brasília)** · 16 jogos de futebol hoje
+**Atualizado em 30/12/2026 às 20:45 (horário de Brasília)** · 18 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
 | 02:50 | Australiano | Brisbane Roar x Perth Glory | YouTube A-Leagues, YouTube Aleagues |
 | 05:40 | Australiano | Brisbane Roar x Perth Glory | YouTube A-Leagues, Aleagues |
+| 15:15 | Amistosos | CSA x América de Propriá | TV Gazeta, CSA |
 | 16:30 | Premier League | Coventry x Brentford | Disney+ |
 | 16:30 | Premier League | Crystal Palace x Bournemouth | YouTube Espn Brasil, Disney+ |
 | 16:30 | Premier League | Fulham x Arsenal | ESPN, Disney+ |
@@ -33,6 +34,7 @@ internet, de hora em hora, pelo GitHub Actions.
 | 17:15 | Premier League | Aston Villa x Liverpool | ESPN 4, Disney+ |
 | 17:15 | Liga Portugal | Estoril x Alverca | Disney+ |
 | 17:15 | Premier League | Ipswich x Chelsea | CazéTV, Disney+ |
+| 19:00 | Amistosos | ABC x Campinense | 96 FM Natal |
 
 Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
