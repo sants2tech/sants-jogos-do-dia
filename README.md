@@ -13,30 +13,33 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 30/12/2026 às 20:45 (horário de Brasília)** · 18 jogos de futebol hoje
+**Atualizado em 31/12/2026 às 03:45 (horário de Brasília)** · 21 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 02:50 | Australiano | Brisbane Roar x Perth Glory | YouTube A-Leagues, YouTube Aleagues |
-| 05:40 | Australiano | Brisbane Roar x Perth Glory | YouTube A-Leagues, Aleagues |
-| 15:15 | Amistosos | CSA x América de Propriá | TV Gazeta, CSA |
-| 16:30 | Premier League | Coventry x Brentford | Disney+ |
-| 16:30 | Premier League | Crystal Palace x Bournemouth | YouTube Espn Brasil, Disney+ |
-| 16:30 | Premier League | Fulham x Arsenal | ESPN, Disney+ |
-| 16:30 | Premier League | Manchester United x Sunderland | ESPN 2, Disney+ |
-| 16:30 | Premier League | Newcastle x Nottingham Forest | Disney+ |
-| 16:45 | Campeonato Escocês | Aberdeen x Motherwell | a confirmar |
-| 16:45 | Escocês | Dundee United x Celtic | Canal GOL Brasil, YouTube Canal GOL Brasil |
-| 16:45 | Campeonato Escocês | Hibernian x ST Mirren | a confirmar |
-| 16:45 | Campeonato Escocês | Kilmarnock x Falkirk | a confirmar |
-| 16:45 | Escocês | Rangers x Dundee | Canal GOL Brasil, YouTube Canal GOL Brasil |
-| 16:45 | Campeonato Escocês | ST Johnstone x Heart Of Midlothian | a confirmar |
-| 17:15 | Premier League | Aston Villa x Liverpool | ESPN 4, Disney+ |
-| 17:15 | Liga Portugal | Estoril x Alverca | Disney+ |
-| 17:15 | Premier League | Ipswich x Chelsea | CazéTV, Disney+ |
-| 19:00 | Amistosos | ABC x Campinense | 96 FM Natal |
+| 00:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Golden State Warriors x Houston Rockets | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 00:00 | NBA G LEAGUE | Memphis Hustle x Coachella Valley Lakers | Disney+ |
+| 02:15 | Australiano | Central Coast Mariners x Melbourne City | YouTube A-Leagues, YouTube Aleagues |
+| 05:00 | Australiano | Central Coast Mariners x Melbourne City | YouTube A-Leagues, YouTube Aleagues |
+| 05:50 | Futebol | 101ª Corrida Internacional de São Silvestre | Globoplay, TV Gazeta, 📺 Onde assistir: Globo |
+| 05:50 | Futebol | Cadeirantes; | Globo, Globoplay, TV Gazeta |
+| 06:00 | Futebol | Elite feminina; | Globo, Globoplay, TV Gazeta |
+| 06:10 | Futebol | Elite masculina. | Globo, Globoplay, TV Gazeta |
+| 10:10 | Saudita | Al Ettifaq x Al Fayha | Canal GOAT, YouTube Canal GOAT, YouTube 📺 Onde assistir: Canal GOAT |
+| 12:10 | Campeonato Saudita | Al Kholood x Al-Hazm | a confirmar |
+| 14:00 | Campeonato Saudita | Al-Ittihad x Al Taawon | a confirmar |
+| 14:00 | Saudita | Al Ittihad x Al Taawoun | sportv, Canal GOAT, YouTube Canal GOAT, 📺 Onde assistir: sportv |
+| 15:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Charlotte Hornets x San Antonio Spurs | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 17:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Atlanta Hawks x Milwaukee Bucks | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 17:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Cleveland Cavaliers x Los Angeles Clippers | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 17:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Indiana Pacers x Orlando Magic | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 18:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Minnesota Timberwolves x Denver Nuggets | Prime Video, 📺 Onde assistir: Prime Video |
+| 20:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Sacramento Kings x Brooklyn Nets | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 22:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | New Orleans Pelicans x Los Angeles Lakers | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 22:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Oklahoma City Thunder x Miami Heat | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 23:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Phoenix Suns x New York Knicks | NBA League Pass, 📺 Onde assistir: NBA League Pass |
 
-Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados

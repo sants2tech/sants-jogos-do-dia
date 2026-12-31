@@ -1,50 +1,128 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-30T20:45:20.112988-03:00",
+  "gerado_em": "2026-12-31T03:45:31.920617-03:00",
   "fuso_horario": "America/Sao_Paulo",
-  "hoje": "2026-12-30",
+  "hoje": "2026-12-31",
   "escopo": "futebol",
   "dias": 1,
-  "total": 18,
+  "total": 21,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
-      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30",
-      "eventos": 42,
+      "url": "https://ondeassistir.net.br/?oa_dia=2026-12-31",
+      "eventos": 30,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
-      "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "eventos": 33,
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 40,
+      "eventos": 32,
       "erro": null
     },
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
-      "eventos": 14,
+      "eventos": 4,
       "erro": null
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
   "jogos": [
     {
-      "id": "2026-12-30-0250-brisbane-roar-x-perth-glory",
+      "id": "2026-12-31-0000-golden-state-warriors-x-houston-rockets",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Golden State Warriors x Houston Rockets",
+      "mandante": "Golden State Warriors",
+      "visitante": "Houston Rockets",
+      "data": "2026-12-31",
+      "hora": "00:00",
+      "inicio_iso": "2026-12-31T00:00:00-03:00",
+      "status": "encerrado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-0000-memphis-hustle-x-coachella-valley-lakers",
+      "esporte": "Futebol",
+      "categoria": "NBA G LEAGUE",
+      "titulo": "Memphis Hustle x Coachella Valley Lakers",
+      "mandante": "Memphis Hustle",
+      "visitante": "Coachella Valley Lakers",
+      "data": "2026-12-31",
+      "hora": "00:00",
+      "inicio_iso": "2026-12-31T00:00:00-03:00",
+      "status": "encerrado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "disney-plus"
+        ],
+        "canal_principal_chave": "disney-plus"
+      }
+    },
+    {
+      "id": "2026-12-31-0215-central-coast-mariners-x-melbourne-city",
       "esporte": "Futebol",
       "categoria": "Australiano",
-      "titulo": "Brisbane Roar x Perth Glory",
-      "mandante": "Brisbane Roar",
-      "visitante": "Perth Glory",
-      "data": "2026-12-30",
-      "hora": "02:50",
-      "inicio_iso": "2026-12-30T02:50:00-03:00",
-      "status": "encerrado",
+      "titulo": "Central Coast Mariners x Melbourne City",
+      "mandante": "Central Coast Mariners",
+      "visitante": "Melbourne City",
+      "data": "2026-12-31",
+      "hora": "02:15",
+      "inicio_iso": "2026-12-31T02:15:00-03:00",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -63,11 +141,15 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-31"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
@@ -79,16 +161,16 @@
       }
     },
     {
-      "id": "2026-12-30-0540-brisbane-roar-x-perth-glory",
+      "id": "2026-12-31-0500-central-coast-mariners-x-melbourne-city",
       "esporte": "Futebol",
       "categoria": "Australiano",
-      "titulo": "Brisbane Roar x Perth Glory",
-      "mandante": "Brisbane Roar",
-      "visitante": "Perth Glory",
-      "data": "2026-12-30",
-      "hora": "05:40",
-      "inicio_iso": "2026-12-30T05:40:00-03:00",
-      "status": "encerrado",
+      "titulo": "Central Coast Mariners x Melbourne City",
+      "mandante": "Central Coast Mariners",
+      "visitante": "Melbourne City",
+      "data": "2026-12-31",
+      "hora": "05:00",
+      "inicio_iso": "2026-12-31T05:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -98,146 +180,273 @@
           "tipo": "youtube"
         },
         {
-          "nome": "Aleagues",
-          "chave": "aleagues",
-          "tipo": "outro"
+          "nome": "YouTube Aleagues",
+          "chave": "youtube-aleagues",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-31"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
         "canais_chave": [
           "youtube-a-leagues",
-          "aleagues"
+          "youtube-aleagues"
         ],
         "canal_principal_chave": "youtube-a-leagues"
       }
     },
     {
-      "id": "2026-12-30-1515-csa-x-america-de-propria",
+      "id": "2026-12-31-0550-101a-corrida-internacional-de-sao-silvestre",
       "esporte": "Futebol",
-      "categoria": "Amistosos",
-      "titulo": "CSA x América de Propriá",
-      "mandante": "CSA",
-      "visitante": "América de Propriá",
-      "data": "2026-12-30",
-      "hora": "15:15",
-      "inicio_iso": "2026-12-30T15:15:00-03:00",
-      "status": "encerrado",
+      "categoria": "Futebol",
+      "titulo": "101ª Corrida Internacional de São Silvestre",
+      "mandante": null,
+      "visitante": null,
+      "data": "2026-12-31",
+      "hora": "05:50",
+      "inicio_iso": "2026-12-31T05:50:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
+        {
+          "nome": "Globoplay",
+          "chave": "globoplay",
+          "tipo": "streaming"
+        },
         {
           "nome": "TV Gazeta",
           "chave": "tv-gazeta",
           "tipo": "streaming"
         },
         {
-          "nome": "CSA",
-          "chave": "csa",
+          "nome": "📺 Onde assistir: Globo",
+          "chave": "onde-assistir-globo",
           "tipo": "outro"
         }
       ],
       "confianca": "media",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
         }
       ],
       "santstv": {
         "canais_chave": [
+          "globoplay",
           "tv-gazeta",
-          "csa"
+          "onde-assistir-globo"
         ],
-        "canal_principal_chave": "tv-gazeta"
+        "canal_principal_chave": "globoplay"
       }
     },
     {
-      "id": "2026-12-30-1630-coventry-x-brentford",
+      "id": "2026-12-31-0550-cadeirantes",
       "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Coventry x Brentford",
-      "mandante": "Coventry",
-      "visitante": "Brentford",
-      "data": "2026-12-30",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "encerrado",
+      "categoria": "Futebol",
+      "titulo": "Cadeirantes;",
+      "mandante": null,
+      "visitante": null,
+      "data": "2026-12-31",
+      "hora": "05:50",
+      "inicio_iso": "2026-12-31T05:50:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "Disney+",
-          "chave": "disney-plus",
+          "nome": "Globo",
+          "chave": "globo",
+          "tipo": "tv_aberta"
+        },
+        {
+          "nome": "Globoplay",
+          "chave": "globoplay",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "TV Gazeta",
+          "chave": "tv-gazeta",
           "tipo": "streaming"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "disney-plus"
+          "globo",
+          "globoplay",
+          "tv-gazeta"
         ],
-        "canal_principal_chave": "disney-plus"
+        "canal_principal_chave": "globo"
       }
     },
     {
-      "id": "2026-12-30-1630-crystal-palace-x-bournemouth",
+      "id": "2026-12-31-0600-elite-feminina",
       "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Crystal Palace x Bournemouth",
-      "mandante": "Crystal Palace",
-      "visitante": "Bournemouth",
-      "data": "2026-12-30",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "encerrado",
+      "categoria": "Futebol",
+      "titulo": "Elite feminina;",
+      "mandante": null,
+      "visitante": null,
+      "data": "2026-12-31",
+      "hora": "06:00",
+      "inicio_iso": "2026-12-31T06:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube Espn Brasil",
-          "chave": "youtube-espn",
+          "nome": "Globo",
+          "chave": "globo",
+          "tipo": "tv_aberta"
+        },
+        {
+          "nome": "Globoplay",
+          "chave": "globoplay",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "TV Gazeta",
+          "chave": "tv-gazeta",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "globo",
+          "globoplay",
+          "tv-gazeta"
+        ],
+        "canal_principal_chave": "globo"
+      }
+    },
+    {
+      "id": "2026-12-31-0610-elite-masculina",
+      "esporte": "Futebol",
+      "categoria": "Futebol",
+      "titulo": "Elite masculina.",
+      "mandante": null,
+      "visitante": null,
+      "data": "2026-12-31",
+      "hora": "06:10",
+      "inicio_iso": "2026-12-31T06:10:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Globo",
+          "chave": "globo",
+          "tipo": "tv_aberta"
+        },
+        {
+          "nome": "Globoplay",
+          "chave": "globoplay",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "TV Gazeta",
+          "chave": "tv-gazeta",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "globo",
+          "globoplay",
+          "tv-gazeta"
+        ],
+        "canal_principal_chave": "globo"
+      }
+    },
+    {
+      "id": "2026-12-31-1010-al-ettifaq-x-al-fayha",
+      "esporte": "Futebol",
+      "categoria": "Saudita",
+      "titulo": "Al Ettifaq x Al Fayha",
+      "mandante": "Al Ettifaq",
+      "visitante": "Al Fayha",
+      "data": "2026-12-31",
+      "hora": "10:10",
+      "inicio_iso": "2026-12-31T10:10:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOAT",
+          "chave": "canal-goat",
           "tipo": "youtube"
         },
         {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
+          "nome": "YouTube Canal GOAT",
+          "chave": "youtube-canal-goat",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "YouTube 📺 Onde assistir: Canal GOAT",
+          "chave": "youtube-onde-assistir-canal-goat",
+          "tipo": "youtube"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-31"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
         },
         {
           "nome": "OddsFutebol",
@@ -246,520 +455,519 @@
       ],
       "santstv": {
         "canais_chave": [
-          "youtube-espn",
-          "disney-plus"
+          "canal-goat",
+          "youtube-canal-goat",
+          "youtube-onde-assistir-canal-goat"
         ],
-        "canal_principal_chave": "youtube-espn"
+        "canal_principal_chave": "canal-goat"
       }
     },
     {
-      "id": "2026-12-30-1630-fulham-x-arsenal",
+      "id": "2026-12-31-1210-al-kholood-x-al-hazm",
       "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Fulham x Arsenal",
-      "mandante": "Fulham",
-      "visitante": "Arsenal",
-      "data": "2026-12-30",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "encerrado",
+      "categoria": "Campeonato Saudita",
+      "titulo": "Al Kholood x Al-Hazm",
+      "mandante": "Al Kholood",
+      "visitante": "Al-Hazm",
+      "data": "2026-12-31",
+      "hora": "12:10",
+      "inicio_iso": "2026-12-31T12:10:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-31-1400-al-ittihad-x-al-taawon",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Saudita",
+      "titulo": "Al-Ittihad x Al Taawon",
+      "mandante": "Al-Ittihad",
+      "visitante": "Al Taawon",
+      "data": "2026-12-31",
+      "hora": "14:00",
+      "inicio_iso": "2026-12-31T14:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2026-12-31-1400-al-ittihad-x-al-taawoun",
+      "esporte": "Futebol",
+      "categoria": "Saudita",
+      "titulo": "Al Ittihad x Al Taawoun",
+      "mandante": "Al Ittihad",
+      "visitante": "Al Taawoun",
+      "data": "2026-12-31",
+      "hora": "14:00",
+      "inicio_iso": "2026-12-31T14:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "ESPN",
-          "chave": "espn",
+          "nome": "sportv",
+          "chave": "sportv",
           "tipo": "tv_fechada"
         },
         {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "espn"
-      }
-    },
-    {
-      "id": "2026-12-30-1630-manchester-united-x-sunderland",
-      "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Manchester United x Sunderland",
-      "mandante": "Manchester United",
-      "visitante": "Sunderland",
-      "data": "2026-12-30",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 2",
-          "chave": "espn2",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn2",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "espn2"
-      }
-    },
-    {
-      "id": "2026-12-30-1630-newcastle-x-nottingham-forest",
-      "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Newcastle x Nottingham Forest",
-      "mandante": "Newcastle",
-      "visitante": "Nottingham Forest",
-      "data": "2026-12-30",
-      "hora": "16:30",
-      "inicio_iso": "2026-12-30T16:30:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-30-1645-aberdeen-x-motherwell",
-      "esporte": "Futebol",
-      "categoria": "Campeonato Escocês",
-      "titulo": "Aberdeen x Motherwell",
-      "mandante": "Aberdeen",
-      "visitante": "Motherwell",
-      "data": "2026-12-30",
-      "hora": "16:45",
-      "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
-      "fontes": [
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
-      }
-    },
-    {
-      "id": "2026-12-30-1645-dundee-united-x-celtic",
-      "esporte": "Futebol",
-      "categoria": "Escocês",
-      "titulo": "Dundee United x Celtic",
-      "mandante": "Dundee United",
-      "visitante": "Celtic",
-      "data": "2026-12-30",
-      "hora": "16:45",
-      "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Canal GOL Brasil",
-          "chave": "canal-gol-brasil",
+          "nome": "Canal GOAT",
+          "chave": "canal-goat",
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube Canal GOL Brasil",
-          "chave": "youtube-canal-gol-brasil",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "canal-gol-brasil",
-          "youtube-canal-gol-brasil"
-        ],
-        "canal_principal_chave": "canal-gol-brasil"
-      }
-    },
-    {
-      "id": "2026-12-30-1645-hibernian-x-st-mirren",
-      "esporte": "Futebol",
-      "categoria": "Campeonato Escocês",
-      "titulo": "Hibernian x ST Mirren",
-      "mandante": "Hibernian",
-      "visitante": "ST Mirren",
-      "data": "2026-12-30",
-      "hora": "16:45",
-      "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
-      "fontes": [
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
-      }
-    },
-    {
-      "id": "2026-12-30-1645-kilmarnock-x-falkirk",
-      "esporte": "Futebol",
-      "categoria": "Campeonato Escocês",
-      "titulo": "Kilmarnock x Falkirk",
-      "mandante": "Kilmarnock",
-      "visitante": "Falkirk",
-      "data": "2026-12-30",
-      "hora": "16:45",
-      "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
-      "fontes": [
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
-      }
-    },
-    {
-      "id": "2026-12-30-1645-rangers-x-dundee",
-      "esporte": "Futebol",
-      "categoria": "Escocês",
-      "titulo": "Rangers x Dundee",
-      "mandante": "Rangers",
-      "visitante": "Dundee",
-      "data": "2026-12-30",
-      "hora": "16:45",
-      "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Canal GOL Brasil",
-          "chave": "canal-gol-brasil",
+          "nome": "YouTube Canal GOAT",
+          "chave": "youtube-canal-goat",
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube Canal GOL Brasil",
-          "chave": "youtube-canal-gol-brasil",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "canal-gol-brasil",
-          "youtube-canal-gol-brasil"
-        ],
-        "canal_principal_chave": "canal-gol-brasil"
-      }
-    },
-    {
-      "id": "2026-12-30-1645-st-johnstone-x-heart-of-midlothian",
-      "esporte": "Futebol",
-      "categoria": "Campeonato Escocês",
-      "titulo": "ST Johnstone x Heart Of Midlothian",
-      "mandante": "ST Johnstone",
-      "visitante": "Heart Of Midlothian",
-      "data": "2026-12-30",
-      "hora": "16:45",
-      "inicio_iso": "2026-12-30T16:45:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "a_confirmar",
-      "canais": [],
-      "confianca": "baixa",
-      "fontes": [
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [],
-        "canal_principal_chave": null
-      }
-    },
-    {
-      "id": "2026-12-30-1715-aston-villa-x-liverpool",
-      "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Aston Villa x Liverpool",
-      "mandante": "Aston Villa",
-      "visitante": "Liverpool",
-      "data": "2026-12-30",
-      "hora": "17:15",
-      "inicio_iso": "2026-12-30T17:15:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "ESPN 4",
-          "chave": "espn4",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "espn4",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "espn4"
-      }
-    },
-    {
-      "id": "2026-12-30-1715-estoril-x-alverca",
-      "esporte": "Futebol",
-      "categoria": "Liga Portugal",
-      "titulo": "Estoril x Alverca",
-      "mandante": "Estoril",
-      "visitante": "Alverca",
-      "data": "2026-12-30",
-      "hora": "17:15",
-      "inicio_iso": "2026-12-30T17:15:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "disney-plus"
-        ],
-        "canal_principal_chave": "disney-plus"
-      }
-    },
-    {
-      "id": "2026-12-30-1715-ipswich-x-chelsea",
-      "esporte": "Futebol",
-      "categoria": "Premier League",
-      "titulo": "Ipswich x Chelsea",
-      "mandante": "Ipswich",
-      "visitante": "Chelsea",
-      "data": "2026-12-30",
-      "hora": "17:15",
-      "inicio_iso": "2026-12-30T17:15:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "CazéTV",
-          "chave": "cazetv",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "Disney+",
-          "chave": "disney-plus",
-          "tipo": "streaming"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2026/12/30/agenda-esportiva-desta-quarta-feira-30-onde-assistir-na-tv-e-streaming/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "cazetv",
-          "disney-plus"
-        ],
-        "canal_principal_chave": "cazetv"
-      }
-    },
-    {
-      "id": "2026-12-30-1900-abc-x-campinense",
-      "esporte": "Futebol",
-      "categoria": "Amistosos",
-      "titulo": "ABC x Campinense",
-      "mandante": "ABC",
-      "visitante": "Campinense",
-      "data": "2026-12-30",
-      "hora": "19:00",
-      "inicio_iso": "2026-12-30T19:00:00-03:00",
-      "status": "ao_vivo",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "96 FM Natal",
-          "chave": "96-fm-natal",
+          "nome": "📺 Onde assistir: sportv",
+          "chave": "onde-assistir-sportv",
           "tipo": "outro"
         }
       ],
-      "confianca": "media",
+      "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-30"
+          "url": "https://ondeassistir.net.br/?oa_dia=2026-12-31"
+        },
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "96-fm-natal"
+          "sportv",
+          "canal-goat",
+          "youtube-canal-goat",
+          "onde-assistir-sportv"
         ],
-        "canal_principal_chave": "96-fm-natal"
+        "canal_principal_chave": "sportv"
+      }
+    },
+    {
+      "id": "2026-12-31-1500-charlotte-hornets-x-san-antonio-spurs",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Charlotte Hornets x San Antonio Spurs",
+      "mandante": "Charlotte Hornets",
+      "visitante": "San Antonio Spurs",
+      "data": "2026-12-31",
+      "hora": "15:00",
+      "inicio_iso": "2026-12-31T15:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-1700-atlanta-hawks-x-milwaukee-bucks",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Atlanta Hawks x Milwaukee Bucks",
+      "mandante": "Atlanta Hawks",
+      "visitante": "Milwaukee Bucks",
+      "data": "2026-12-31",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-31T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-1700-cleveland-cavaliers-x-los-angeles-clippers",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Cleveland Cavaliers x Los Angeles Clippers",
+      "mandante": "Cleveland Cavaliers",
+      "visitante": "Los Angeles Clippers",
+      "data": "2026-12-31",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-31T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-1700-indiana-pacers-x-orlando-magic",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Indiana Pacers x Orlando Magic",
+      "mandante": "Indiana Pacers",
+      "visitante": "Orlando Magic",
+      "data": "2026-12-31",
+      "hora": "17:00",
+      "inicio_iso": "2026-12-31T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-1800-minnesota-timberwolves-x-denver-nuggets",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Minnesota Timberwolves x Denver Nuggets",
+      "mandante": "Minnesota Timberwolves",
+      "visitante": "Denver Nuggets",
+      "data": "2026-12-31",
+      "hora": "18:00",
+      "inicio_iso": "2026-12-31T18:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Prime Video",
+          "chave": "prime-video",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: Prime Video",
+          "chave": "onde-assistir-prime-video",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "prime-video",
+          "onde-assistir-prime-video"
+        ],
+        "canal_principal_chave": "prime-video"
+      }
+    },
+    {
+      "id": "2026-12-31-2000-sacramento-kings-x-brooklyn-nets",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Sacramento Kings x Brooklyn Nets",
+      "mandante": "Sacramento Kings",
+      "visitante": "Brooklyn Nets",
+      "data": "2026-12-31",
+      "hora": "20:00",
+      "inicio_iso": "2026-12-31T20:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-2200-new-orleans-pelicans-x-los-angeles-lakers",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "New Orleans Pelicans x Los Angeles Lakers",
+      "mandante": "New Orleans Pelicans",
+      "visitante": "Los Angeles Lakers",
+      "data": "2026-12-31",
+      "hora": "22:00",
+      "inicio_iso": "2026-12-31T22:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-2200-oklahoma-city-thunder-x-miami-heat",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Oklahoma City Thunder x Miami Heat",
+      "mandante": "Oklahoma City Thunder",
+      "visitante": "Miami Heat",
+      "data": "2026-12-31",
+      "hora": "22:00",
+      "inicio_iso": "2026-12-31T22:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2026-12-31-2300-phoenix-suns-x-new-york-knicks",
+      "esporte": "Futebol",
+      "categoria": "NBA – Jogos e transmissões desta quinta-feira (31/12)",
+      "titulo": "Phoenix Suns x New York Knicks",
+      "mandante": "Phoenix Suns",
+      "visitante": "New York Knicks",
+      "data": "2026-12-31",
+      "hora": "23:00",
+      "inicio_iso": "2026-12-31T23:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        },
+        {
+          "nome": "📺 Onde assistir: NBA League Pass",
+          "chave": "onde-assistir-nba-league-pass",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Antenados na TV e Streaming",
+          "url": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-quinta-feira-31-12-2026-onde-assistir.html"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2026/12/31/agenda-esportiva-desta-quinta-feira-31-onde-assistir-na-tv-e-streaming/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass",
+          "onde-assistir-nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
       }
     }
   ]
