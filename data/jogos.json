@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2027-01-01T08:23:00.055761-03:00",
+  "gerado_em": "2027-01-01T16:59:44.083465-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2027-01-01",
   "escopo": "futebol",
@@ -170,7 +170,7 @@
       "data": "2027-01-01",
       "hora": "09:30",
       "inicio_iso": "2027-01-01T09:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -204,7 +204,7 @@
       "data": "2027-01-01",
       "hora": "09:50",
       "inicio_iso": "2027-01-01T09:50:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -230,7 +230,7 @@
       "data": "2027-01-01",
       "hora": "11:00",
       "inicio_iso": "2027-01-01T11:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -284,7 +284,7 @@
       "data": "2027-01-01",
       "hora": "13:30",
       "inicio_iso": "2027-01-01T13:30:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -350,7 +350,7 @@
       "data": "2027-01-01",
       "hora": "14:00",
       "inicio_iso": "2027-01-01T14:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -384,7 +384,7 @@
       "data": "2027-01-01",
       "hora": "14:00",
       "inicio_iso": "2027-01-01T14:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -428,7 +428,7 @@
       "data": "2027-01-01",
       "hora": "14:30",
       "inicio_iso": "2027-01-01T14:30:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
