@@ -13,33 +13,23 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 31/12/2026 às 23:50 (horário de Brasília)** · 21 jogos de futebol hoje
+**Atualizado em 01/01/2027 às 08:23 (horário de Brasília)** · 11 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 00:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Golden State Warriors x Houston Rockets | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 00:00 | NBA G LEAGUE | Memphis Hustle x Coachella Valley Lakers | Disney+ |
-| 02:15 | Australiano | Central Coast Mariners x Melbourne City | YouTube A-Leagues, YouTube Aleagues |
-| 05:00 | Australiano | Central Coast Mariners x Melbourne City | YouTube A-Leagues, YouTube Aleagues |
-| 05:50 | Futebol | 101ª Corrida Internacional de São Silvestre | Globoplay, TV Gazeta, 📺 Onde assistir: Globo |
-| 05:50 | Futebol | Cadeirantes; | Globo, Globoplay, TV Gazeta |
-| 06:00 | Futebol | Elite feminina; | Globo, Globoplay, TV Gazeta |
-| 06:10 | Futebol | Elite masculina. | Globo, Globoplay, TV Gazeta |
-| 10:10 | Saudita | Al Ettifaq x Al Fayha | Canal GOAT, YouTube Canal GOAT, YouTube 📺 Onde assistir: Canal GOAT |
-| 12:10 | Campeonato Saudita | Al Kholood x Al-Hazm | a confirmar |
-| 14:00 | Campeonato Saudita | Al-Ittihad x Al Taawon | a confirmar |
-| 14:00 | Saudita | Al Ittihad x Al Taawoun | sportv, Canal GOAT, YouTube Canal GOAT, 📺 Onde assistir: sportv |
-| 15:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Charlotte Hornets x San Antonio Spurs | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 17:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Atlanta Hawks x Milwaukee Bucks | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 17:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Cleveland Cavaliers x Los Angeles Clippers | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 17:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Indiana Pacers x Orlando Magic | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 18:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Minnesota Timberwolves x Denver Nuggets | Prime Video, 📺 Onde assistir: Prime Video |
-| 20:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Sacramento Kings x Brooklyn Nets | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 22:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | New Orleans Pelicans x Los Angeles Lakers | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 22:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Oklahoma City Thunder x Miami Heat | NBA League Pass, 📺 Onde assistir: NBA League Pass |
-| 23:00 | NBA – Jogos e transmissões desta quinta-feira (31/12) | Phoenix Suns x New York Knicks | NBA League Pass, 📺 Onde assistir: NBA League Pass |
+| 01:00 | Australiano | Auckland FC x Adelaide United | YouTube A-Leagues, YouTube Aleagues |
+| 01:10 | Copa do Imperador do Japão | Gamba Osaka x Kashima Antlers (final) | NHK |
+| 05:00 | Australiano | WS Wanderers x Macarthur FC | YouTube A-Leagues, YouTube Aleagues |
+| 09:30 | Championship | Millwall x Wolverhampton | Disney+ |
+| 09:50 | Campeonato Saudita | Abha x Al-Fateh | a confirmar |
+| 11:00 | Saudita | NEOM x Al-Ahli Jeddah | XSports, Canal GOAT, YouTube Canal GOAT |
+| 13:30 | Saudita | Al-Nassr x Al-Hilal Saudi | Band, BandSports, XSports, Canal GOAT, YouTube Canal GOAT |
+| 14:00 | Galês | Bae Colwyn x Caernarfon | Sgorio |
+| 14:00 | Galês | Colwyn Bay x Caernarfon Town | YouTube Sgorio, Sgorio |
+| 14:30 | Championship | Burnley x Sheffield United | ESPN |
+| 17:00 | Premier League | Leeds x Everton | ESPN, Disney+ |
 
-Fontes desta coleta: Antenados na TV e Streaming, Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
+Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->
 
 ## Como usar os dados
