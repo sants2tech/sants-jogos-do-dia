@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-31T18:56:08.040930-03:00",
+  "gerado_em": "2026-12-31T23:50:57.005142-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2026-12-31",
   "escopo": "futebol",
@@ -628,7 +628,7 @@
       "data": "2026-12-31",
       "hora": "17:00",
       "inicio_iso": "2026-12-31T17:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -672,7 +672,7 @@
       "data": "2026-12-31",
       "hora": "17:00",
       "inicio_iso": "2026-12-31T17:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -716,7 +716,7 @@
       "data": "2026-12-31",
       "hora": "17:00",
       "inicio_iso": "2026-12-31T17:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -760,7 +760,7 @@
       "data": "2026-12-31",
       "hora": "18:00",
       "inicio_iso": "2026-12-31T18:00:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -804,7 +804,7 @@
       "data": "2026-12-31",
       "hora": "20:00",
       "inicio_iso": "2026-12-31T20:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -848,7 +848,7 @@
       "data": "2026-12-31",
       "hora": "22:00",
       "inicio_iso": "2026-12-31T22:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -892,7 +892,7 @@
       "data": "2026-12-31",
       "hora": "22:00",
       "inicio_iso": "2026-12-31T22:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -936,7 +936,7 @@
       "data": "2026-12-31",
       "hora": "23:00",
       "inicio_iso": "2026-12-31T23:00:00-03:00",
-      "status": "agendado",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
