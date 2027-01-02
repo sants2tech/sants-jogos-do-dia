@@ -13,21 +13,68 @@ internet, de hora em hora, pelo GitHub Actions.
 ## Jogos de hoje
 
 <!-- JOGOS:INICIO (gerado por scripts/atualizar.py — não editar à mão) -->
-**Atualizado em 01/01/2027 às 22:16 (horário de Brasília)** · 11 jogos de futebol hoje
+**Atualizado em 02/01/2027 às 04:54 (horário de Brasília)** · 58 jogos de futebol hoje
 
 | Hora | Competição | Jogo | Canais |
 |---|---|---|---|
-| 01:00 | Australiano | Auckland FC x Adelaide United | YouTube A-Leagues, YouTube Aleagues |
-| 01:10 | Copa do Imperador do Japão | Gamba Osaka x Kashima Antlers (final) | NHK |
-| 05:00 | Australiano | WS Wanderers x Macarthur FC | YouTube A-Leagues, YouTube Aleagues |
-| 09:30 | Championship | Millwall x Wolverhampton | Disney+ |
-| 09:50 | Campeonato Saudita | Abha x Al-Fateh | a confirmar |
-| 11:00 | Saudita | NEOM x Al-Ahli Jeddah | XSports, Canal GOAT, YouTube Canal GOAT |
-| 13:30 | Saudita | Al-Nassr x Al-Hilal Saudi | Band, BandSports, XSports, Canal GOAT, YouTube Canal GOAT |
-| 14:00 | Galês | Bae Colwyn x Caernarfon | Sgorio |
-| 14:00 | Galês | Colwyn Bay x Caernarfon Town | YouTube Sgorio, Sgorio |
-| 14:30 | Championship | Burnley x Sheffield United | ESPN |
-| 17:00 | Premier League | Leeds x Everton | ESPN, Disney+ |
+| 01:00 | Australiano | Wellington Phoenix x Newcastle Jets | Canal GOL Brasil, YouTube A-Leagues, YouTube Aleagues |
+| 03:00 | Australiano | Canberra United x Melbourne Victory | Canal GOL Brasil |
+| 05:40 | Australiano | Sidney x Brisbane Roar | Canal GOL Brasil |
+| 08:30 | Série A | Cagliari x Genoa | Disney+ |
+| 08:45 | Copinha | América x Athletic/MG | YouTube Paulistão, Paulistão |
+| 09:30 | Premier League | Brighton x Manchester United | ESPN, Disney+ |
+| 09:30 | Escocês | Dundee x Dundee United | Canal GOL Brasil |
+| 09:30 | Campeonato Escocês | Dundee x Dundee Utd | a confirmar |
+| 10:00 | LaLiga2 | Eibar x Real Sociedad B | DAZN |
+| 10:00 | LaLiga | Rayo Vallecano x Atlético de Madrid | CazéTV |
+| 10:30 | Campeonato Saudita | Al-Faisaly x Al Riyadh | a confirmar |
+| 11:00 | Série A | Fiorentina x Lazio | SportyNet, YouTube SportyNet, Disney+ |
+| 11:00 | Série A | Torino x Venezia | ESPN 2, Disney+ |
+| 11:55 | CAMPEONATO SAUDITA | Al Diriyah x Al Shabab | Canal GOAT |
+| 11:55 | Saudita | Al Diriyan x Al Shabab | Canal GOAT |
+| 12:00 | Premier League | Arsenal x Ipswich | CazéTV, Disney+ |
+| 12:00 | Premier League | Brentford x Crystal Palace | ESPN 4, Disney+ |
+| 12:00 | Campeonato Escocês | Falkirk x Hibernian | a confirmar |
+| 12:00 | Campeonato Escocês | Heart Of Midlothian x Kilmarnock | a confirmar |
+| 12:00 | Premier League | Liverpool x Coventry | ESPN, Disney+ |
+| 12:00 | Campeonato Escocês | Motherwell x ST Johnstone | a confirmar |
+| 12:00 | Premier League | Nottingham x Fulham | YouTube Espn Brasil, Disney+ |
+| 12:00 | Premier League | Sunderland x Hull City | Disney+ |
+| 12:15 | LaLiga2 | Girona x Sabadell | DAZN |
+| 12:15 | LaLiga | Levante x Valência | CazéTV |
+| 13:00 | Ligue 1 | Brest x Marseille | XSports, CazéTV |
+| 13:00 | CAMPEONATO FRANCÊS | Brest x Olympique de Marselha | XSports, CazéTV |
+| 13:00 | Ligue 1 | Stade Brestois 29 x Marseille | a confirmar |
+| 13:30 | Campeonato Saudita | Al-Qadisiyah x Al Khaleej Saihat | a confirmar |
+| 13:30 | Saudita | Al Qadsiah x Al Khaleej | Band, BandSports, Canal GOAT, Esporte na Band |
+| 14:00 | Série A | Roma x Frosinone | CazéTV, Disney+ |
+| 14:30 | Premier League | Bournemouth x Aston Villa | ESPN, Disney+ |
+| 14:30 | LaLiga | Real Sociedad x Osasuna | CazéTV |
+| 14:30 | LaLiga2 | Valladolid x Burgos | DAZN |
+| 15:00 | NBA | Charlotte Hornets x Cleveland Cavaliers | NBA Brasil |
+| 15:00 | Copinha | Grêmio x Araucária | YouTube Paulistão, Paulistão |
+| 15:00 | Jamaicano | Springers United x Federal United | DAZN |
+| 16:30 | CAMPEONATO PERNAMBUCANO | Sport-PE x Decisão-PE | Globo, YouTube TV FPF |
+| 16:45 | Série A | Monza x Milan | SportyNet, YouTube SportyNet, Disney+ |
+| 17:00 | LaLiga | Espanyol x Barcelona | CazéTV |
+| 17:00 | CAMPEONATO ESPANHOL | Granada x Almería | DAZN |
+| 17:00 | LaLiga2 | Granada x Ameria | DAZN |
+| 17:00 | Ligue 1 | Lorient x Auxerre | CazéTV |
+| 17:00 | Ligue 1 | Monaco x Nice | XSports, CazéTV |
+| 17:00 | Jamaicano | Real Mobay x Frazsiers Whip | DAZN |
+| 17:00 | Ligue 1 | Toulouse x Angers | CazéTV |
+| 17:00 | Ligue 1 | Troyes x Rennes | CazéTV, CNN Esportes, Itatiaia Esporte |
+| 17:30 | Liga Portugal | Sporting x Santa Clara | ESPN |
+| 19:00 | Copinha | Atlético-MG x Ponte Preta-SP | CazéTV |
+| 19:00 | NBA | Denver Nuggets x New York Knicks | ESPN 2 |
+| 21:00 | NBA | Indiana Pacers x Minnesota Timberwolves | NBA League Pass |
+| 21:00 | NBA | New Orleans Pelicans x Miami Heat | NBA League Pass |
+| 21:15 | Copinha | Francana x União Atlético/TO | YouTube Paulistão, Paulistão |
+| 21:30 | NBA | Atlanta Hawks x Dallas Mavericks | NBA League Pass |
+| 22:00 | NBA | Chicago Bulls x Los Angeles Lakers | ESPN 2 |
+| 22:00 | NBA | Oklahoma City Thunder x Utah Jazz | NBA League Pass |
+| 22:30 | NBA | Golden State Warriors x Brooklyn Nets | NBA League Pass |
+| 23:00 | NBA | Phoenix Suns x Sacramento Kings | NBA League Pass |
 
 Fontes desta coleta: Auvaro Maia, OddsFutebol, OndeAssistir. Programação sujeita a alterações pelas emissoras.
 <!-- JOGOS:FIM -->

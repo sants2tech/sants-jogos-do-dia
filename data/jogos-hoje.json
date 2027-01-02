@@ -1,53 +1,58 @@
 {
   "versao": 1,
-  "gerado_em": "2027-01-01T22:16:37.882331-03:00",
+  "gerado_em": "2027-01-02T04:54:22.737948-03:00",
   "fuso_horario": "America/Sao_Paulo",
-  "hoje": "2027-01-01",
+  "hoje": "2027-01-02",
   "escopo": "futebol",
   "dias": 1,
-  "total": 11,
+  "total": 58,
   "fontes_coletadas": [
     {
       "nome": "OndeAssistir",
-      "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01",
-      "eventos": 28,
+      "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02",
+      "eventos": 70,
       "erro": null
     },
     {
       "nome": "Antenados na TV e Streaming",
       "url": "https://www.antenadosnatvestreaming.com/",
       "eventos": 0,
-      "erro": "PermissionError: robots.txt não permite coletar https://www.antenadosnatvestreaming.com/feeds/posts/default?alt=json&max-results=10&q=agenda%20esportiva"
+      "erro": null
     },
     {
       "nome": "Auvaro Maia",
       "url": "https://auvaromaia.com/",
-      "eventos": 23,
+      "eventos": 70,
       "erro": null
     },
     {
       "nome": "OddsFutebol",
       "url": "https://oddsfutebol.com/jogos-hoje/",
-      "eventos": 16,
+      "eventos": 36,
       "erro": null
     }
   ],
   "aviso": "Horários de Brasília. Status (agendado/ao vivo/encerrado) é estimativa por janela de tempo. Canal sem confirmação nas fontes fica como 'a confirmar'. Programação sujeita a alterações pelas emissoras.",
   "jogos": [
     {
-      "id": "2027-01-01-0100-auckland-fc-x-adelaide-united",
+      "id": "2027-01-02-0100-wellington-phoenix-x-newcastle-jets",
       "esporte": "Futebol",
       "categoria": "Australiano",
-      "titulo": "Auckland FC x Adelaide United",
-      "mandante": "Auckland FC",
-      "visitante": "Adelaide United",
-      "data": "2027-01-01",
+      "titulo": "Wellington Phoenix x Newcastle Jets",
+      "mandante": "Wellington Phoenix",
+      "visitante": "Newcastle Jets",
+      "data": "2027-01-02",
       "hora": "01:00",
-      "inicio_iso": "2027-01-01T01:00:00-03:00",
+      "inicio_iso": "2027-01-02T01:00:00-03:00",
       "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
+        {
+          "nome": "Canal GOL Brasil",
+          "chave": "canal-gol-brasil",
+          "tipo": "youtube"
+        },
         {
           "nome": "YouTube A-Leagues",
           "chave": "youtube-a-leagues",
@@ -63,81 +68,39 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
+          "canal-gol-brasil",
           "youtube-a-leagues",
           "youtube-aleagues"
         ],
-        "canal_principal_chave": "youtube-a-leagues"
+        "canal_principal_chave": "canal-gol-brasil"
       }
     },
     {
-      "id": "2027-01-01-0110-gamba-osaka-x-kashima-antlers-final",
-      "esporte": "Futebol",
-      "categoria": "Copa do Imperador do Japão",
-      "titulo": "Gamba Osaka x Kashima Antlers (final)",
-      "mandante": "Gamba Osaka",
-      "visitante": "Kashima Antlers (final)",
-      "data": "2027-01-01",
-      "hora": "01:10",
-      "inicio_iso": "2027-01-01T01:10:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "NHK",
-          "chave": "nhk",
-          "tipo": "outro"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "nhk"
-        ],
-        "canal_principal_chave": "nhk"
-      }
-    },
-    {
-      "id": "2027-01-01-0500-ws-wanderers-x-macarthur-fc",
+      "id": "2027-01-02-0300-canberra-united-x-melbourne-victory",
       "esporte": "Futebol",
       "categoria": "Australiano",
-      "titulo": "WS Wanderers x Macarthur FC",
-      "mandante": "WS Wanderers",
-      "visitante": "Macarthur FC",
-      "data": "2027-01-01",
-      "hora": "05:00",
-      "inicio_iso": "2027-01-01T05:00:00-03:00",
-      "status": "encerrado",
+      "titulo": "Canberra United x Melbourne Victory",
+      "mandante": "Canberra United",
+      "visitante": "Melbourne Victory",
+      "data": "2027-01-02",
+      "hora": "03:00",
+      "inicio_iso": "2027-01-02T03:00:00-03:00",
+      "status": "ao_vivo",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube A-Leagues",
-          "chave": "youtube-a-leagues",
-          "tipo": "youtube"
-        },
-        {
-          "nome": "YouTube Aleagues",
-          "chave": "youtube-aleagues",
+          "nome": "Canal GOL Brasil",
+          "chave": "canal-gol-brasil",
           "tipo": "youtube"
         }
       ],
@@ -145,32 +108,69 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "youtube-a-leagues",
-          "youtube-aleagues"
+          "canal-gol-brasil"
         ],
-        "canal_principal_chave": "youtube-a-leagues"
+        "canal_principal_chave": "canal-gol-brasil"
       }
     },
     {
-      "id": "2027-01-01-0930-millwall-x-wolverhampton",
+      "id": "2027-01-02-0540-sidney-x-brisbane-roar",
       "esporte": "Futebol",
-      "categoria": "Championship",
-      "titulo": "Millwall x Wolverhampton",
-      "mandante": "Millwall",
-      "visitante": "Wolverhampton",
-      "data": "2027-01-01",
-      "hora": "09:30",
-      "inicio_iso": "2027-01-01T09:30:00-03:00",
-      "status": "encerrado",
+      "categoria": "Australiano",
+      "titulo": "Sidney x Brisbane Roar",
+      "mandante": "Sidney",
+      "visitante": "Brisbane Roar",
+      "data": "2027-01-02",
+      "hora": "05:40",
+      "inicio_iso": "2027-01-02T05:40:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOL Brasil",
+          "chave": "canal-gol-brasil",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-gol-brasil"
+        ],
+        "canal_principal_chave": "canal-gol-brasil"
+      }
+    },
+    {
+      "id": "2027-01-02-0830-cagliari-x-genoa",
+      "esporte": "Futebol",
+      "categoria": "Série A",
+      "titulo": "Cagliari x Genoa",
+      "mandante": "Cagliari",
+      "visitante": "Genoa",
+      "data": "2027-01-02",
+      "hora": "08:30",
+      "inicio_iso": "2027-01-02T08:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -180,11 +180,19 @@
           "tipo": "streaming"
         }
       ],
-      "confianca": "media",
+      "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
@@ -195,16 +203,146 @@
       }
     },
     {
-      "id": "2027-01-01-0950-abha-x-al-fateh",
+      "id": "2027-01-02-0845-america-x-athletic-mg",
       "esporte": "Futebol",
-      "categoria": "Campeonato Saudita",
-      "titulo": "Abha x Al-Fateh",
-      "mandante": "Abha",
-      "visitante": "Al-Fateh",
-      "data": "2027-01-01",
-      "hora": "09:50",
-      "inicio_iso": "2027-01-01T09:50:00-03:00",
-      "status": "encerrado",
+      "categoria": "Copinha",
+      "titulo": "América x Athletic/MG",
+      "mandante": "América",
+      "visitante": "Athletic/MG",
+      "data": "2027-01-02",
+      "hora": "08:45",
+      "inicio_iso": "2027-01-02T08:45:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube Paulistão",
+          "chave": "youtube-paulistao",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Paulistão",
+          "chave": "paulistao",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-paulistao",
+          "paulistao"
+        ],
+        "canal_principal_chave": "youtube-paulistao"
+      }
+    },
+    {
+      "id": "2027-01-02-0930-brighton-x-manchester-united",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Brighton x Manchester United",
+      "mandante": "Brighton",
+      "visitante": "Manchester United",
+      "data": "2027-01-02",
+      "hora": "09:30",
+      "inicio_iso": "2027-01-02T09:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2027-01-02-0930-dundee-x-dundee-united",
+      "esporte": "Futebol",
+      "categoria": "Escocês",
+      "titulo": "Dundee x Dundee United",
+      "mandante": "Dundee",
+      "visitante": "Dundee United",
+      "data": "2027-01-02",
+      "hora": "09:30",
+      "inicio_iso": "2027-01-02T09:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOL Brasil",
+          "chave": "canal-gol-brasil",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-gol-brasil"
+        ],
+        "canal_principal_chave": "canal-gol-brasil"
+      }
+    },
+    {
+      "id": "2027-01-02-0930-dundee-x-dundee-utd",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Escocês",
+      "titulo": "Dundee x Dundee Utd",
+      "mandante": "Dundee",
+      "visitante": "Dundee Utd",
+      "data": "2027-01-02",
+      "hora": "09:30",
+      "inicio_iso": "2027-01-02T09:30:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "a_confirmar",
       "canais": [],
@@ -221,44 +359,150 @@
       }
     },
     {
-      "id": "2027-01-01-1100-neom-x-al-ahli-jeddah",
+      "id": "2027-01-02-1000-eibar-x-real-sociedad-b",
       "esporte": "Futebol",
-      "categoria": "Saudita",
-      "titulo": "NEOM x Al-Ahli Jeddah",
-      "mandante": "NEOM",
-      "visitante": "Al-Ahli Jeddah",
-      "data": "2027-01-01",
+      "categoria": "LaLiga2",
+      "titulo": "Eibar x Real Sociedad B",
+      "mandante": "Eibar",
+      "visitante": "Real Sociedad B",
+      "data": "2027-01-02",
+      "hora": "10:00",
+      "inicio_iso": "2027-01-02T10:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2027-01-02-1000-rayo-vallecano-x-atletico-de-madrid",
+      "esporte": "Futebol",
+      "categoria": "LaLiga",
+      "titulo": "Rayo Vallecano x Atlético de Madrid",
+      "mandante": "Rayo Vallecano",
+      "visitante": "Atlético de Madrid",
+      "data": "2027-01-02",
+      "hora": "10:00",
+      "inicio_iso": "2027-01-02T10:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1030-al-faisaly-x-al-riyadh",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Saudita",
+      "titulo": "Al-Faisaly x Al Riyadh",
+      "mandante": "Al-Faisaly",
+      "visitante": "Al Riyadh",
+      "data": "2027-01-02",
+      "hora": "10:30",
+      "inicio_iso": "2027-01-02T10:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2027-01-02-1100-fiorentina-x-lazio",
+      "esporte": "Futebol",
+      "categoria": "Série A",
+      "titulo": "Fiorentina x Lazio",
+      "mandante": "Fiorentina",
+      "visitante": "Lazio",
+      "data": "2027-01-02",
       "hora": "11:00",
-      "inicio_iso": "2027-01-01T11:00:00-03:00",
-      "status": "encerrado",
+      "inicio_iso": "2027-01-02T11:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "XSports",
-          "chave": "xsports",
+          "nome": "SportyNet",
+          "chave": "sportynet",
           "tipo": "tv_fechada"
         },
         {
-          "nome": "Canal GOAT",
-          "chave": "canal-goat",
+          "nome": "YouTube SportyNet",
+          "chave": "youtube-sportynet",
           "tipo": "youtube"
         },
         {
-          "nome": "YouTube Canal GOAT",
-          "chave": "youtube-canal-goat",
-          "tipo": "youtube"
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
         },
         {
           "nome": "OddsFutebol",
@@ -267,206 +511,292 @@
       ],
       "santstv": {
         "canais_chave": [
-          "xsports",
-          "canal-goat",
-          "youtube-canal-goat"
+          "sportynet",
+          "youtube-sportynet",
+          "disney-plus"
         ],
-        "canal_principal_chave": "xsports"
+        "canal_principal_chave": "sportynet"
       }
     },
     {
-      "id": "2027-01-01-1330-al-nassr-x-al-hilal-saudi",
+      "id": "2027-01-02-1100-torino-x-venezia",
+      "esporte": "Futebol",
+      "categoria": "Série A",
+      "titulo": "Torino x Venezia",
+      "mandante": "Torino",
+      "visitante": "Venezia",
+      "data": "2027-01-02",
+      "hora": "11:00",
+      "inicio_iso": "2027-01-02T11:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN 2",
+          "chave": "espn2",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn2",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn2"
+      }
+    },
+    {
+      "id": "2027-01-02-1155-al-diriyah-x-al-shabab",
+      "esporte": "Futebol",
+      "categoria": "CAMPEONATO SAUDITA",
+      "titulo": "Al Diriyah x Al Shabab",
+      "mandante": "Al Diriyah",
+      "visitante": "Al Shabab",
+      "data": "2027-01-02",
+      "hora": "11:55",
+      "inicio_iso": "2027-01-02T11:55:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Canal GOAT",
+          "chave": "canal-goat",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "canal-goat"
+        ],
+        "canal_principal_chave": "canal-goat"
+      }
+    },
+    {
+      "id": "2027-01-02-1155-al-diriyan-x-al-shabab",
       "esporte": "Futebol",
       "categoria": "Saudita",
-      "titulo": "Al-Nassr x Al-Hilal Saudi",
-      "mandante": "Al-Nassr",
-      "visitante": "Al-Hilal Saudi",
-      "data": "2027-01-01",
-      "hora": "13:30",
-      "inicio_iso": "2027-01-01T13:30:00-03:00",
-      "status": "encerrado",
+      "titulo": "Al Diriyan x Al Shabab",
+      "mandante": "Al Diriyan",
+      "visitante": "Al Shabab",
+      "data": "2027-01-02",
+      "hora": "11:55",
+      "inicio_iso": "2027-01-02T11:55:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
-        {
-          "nome": "Band",
-          "chave": "band",
-          "tipo": "tv_aberta"
-        },
-        {
-          "nome": "BandSports",
-          "chave": "bandsports",
-          "tipo": "tv_fechada"
-        },
-        {
-          "nome": "XSports",
-          "chave": "xsports",
-          "tipo": "tv_fechada"
-        },
         {
           "nome": "Canal GOAT",
           "chave": "canal-goat",
           "tipo": "youtube"
-        },
-        {
-          "nome": "YouTube Canal GOAT",
-          "chave": "youtube-canal-goat",
-          "tipo": "youtube"
-        }
-      ],
-      "confianca": "alta",
-      "fontes": [
-        {
-          "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
-        },
-        {
-          "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
-        },
-        {
-          "nome": "OddsFutebol",
-          "url": "https://oddsfutebol.com/jogos-hoje/"
-        }
-      ],
-      "santstv": {
-        "canais_chave": [
-          "band",
-          "bandsports",
-          "xsports",
-          "canal-goat",
-          "youtube-canal-goat"
-        ],
-        "canal_principal_chave": "band"
-      }
-    },
-    {
-      "id": "2027-01-01-1400-bae-colwyn-x-caernarfon",
-      "esporte": "Futebol",
-      "categoria": "Galês",
-      "titulo": "Bae Colwyn x Caernarfon",
-      "mandante": "Bae Colwyn",
-      "visitante": "Caernarfon",
-      "data": "2027-01-01",
-      "hora": "14:00",
-      "inicio_iso": "2027-01-01T14:00:00-03:00",
-      "status": "encerrado",
-      "status_estimado": true,
-      "transmissao": "confirmada",
-      "canais": [
-        {
-          "nome": "Sgorio",
-          "chave": "sgorio",
-          "tipo": "outro"
         }
       ],
       "confianca": "media",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "sgorio"
+          "canal-goat"
         ],
-        "canal_principal_chave": "sgorio"
+        "canal_principal_chave": "canal-goat"
       }
     },
     {
-      "id": "2027-01-01-1400-colwyn-bay-x-caernarfon-town",
+      "id": "2027-01-02-1200-arsenal-x-ipswich",
       "esporte": "Futebol",
-      "categoria": "Galês",
-      "titulo": "Colwyn Bay x Caernarfon Town",
-      "mandante": "Colwyn Bay",
-      "visitante": "Caernarfon Town",
-      "data": "2027-01-01",
-      "hora": "14:00",
-      "inicio_iso": "2027-01-01T14:00:00-03:00",
-      "status": "encerrado",
+      "categoria": "Premier League",
+      "titulo": "Arsenal x Ipswich",
+      "mandante": "Arsenal",
+      "visitante": "Ipswich",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "YouTube Sgorio",
-          "chave": "youtube-sgorio",
+          "nome": "CazéTV",
+          "chave": "cazetv",
           "tipo": "youtube"
         },
         {
-          "nome": "Sgorio",
-          "chave": "sgorio",
-          "tipo": "outro"
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "youtube-sgorio",
-          "sgorio"
+          "cazetv",
+          "disney-plus"
         ],
-        "canal_principal_chave": "youtube-sgorio"
+        "canal_principal_chave": "cazetv"
       }
     },
     {
-      "id": "2027-01-01-1430-burnley-x-sheffield-united",
+      "id": "2027-01-02-1200-brentford-x-crystal-palace",
       "esporte": "Futebol",
-      "categoria": "Championship",
-      "titulo": "Burnley x Sheffield United",
-      "mandante": "Burnley",
-      "visitante": "Sheffield United",
-      "data": "2027-01-01",
-      "hora": "14:30",
-      "inicio_iso": "2027-01-01T14:30:00-03:00",
-      "status": "encerrado",
+      "categoria": "Premier League",
+      "titulo": "Brentford x Crystal Palace",
+      "mandante": "Brentford",
+      "visitante": "Crystal Palace",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
         {
-          "nome": "ESPN",
-          "chave": "espn",
+          "nome": "ESPN 4",
+          "chave": "espn4",
           "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
         }
       ],
       "confianca": "alta",
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
         }
       ],
       "santstv": {
         "canais_chave": [
-          "espn"
+          "espn4",
+          "disney-plus"
         ],
-        "canal_principal_chave": "espn"
+        "canal_principal_chave": "espn4"
       }
     },
     {
-      "id": "2027-01-01-1700-leeds-x-everton",
+      "id": "2027-01-02-1200-falkirk-x-hibernian",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Escocês",
+      "titulo": "Falkirk x Hibernian",
+      "mandante": "Falkirk",
+      "visitante": "Hibernian",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2027-01-02-1200-heart-of-midlothian-x-kilmarnock",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Escocês",
+      "titulo": "Heart Of Midlothian x Kilmarnock",
+      "mandante": "Heart Of Midlothian",
+      "visitante": "Kilmarnock",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2027-01-02-1200-liverpool-x-coventry",
       "esporte": "Futebol",
       "categoria": "Premier League",
-      "titulo": "Leeds x Everton",
-      "mandante": "Leeds",
-      "visitante": "Everton",
-      "data": "2027-01-01",
-      "hora": "17:00",
-      "inicio_iso": "2027-01-01T17:00:00-03:00",
-      "status": "encerrado",
+      "titulo": "Liverpool x Coventry",
+      "mandante": "Liverpool",
+      "visitante": "Coventry",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -485,11 +815,11 @@
       "fontes": [
         {
           "nome": "OndeAssistir",
-          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-01"
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
         },
         {
           "nome": "Auvaro Maia",
-          "url": "https://auvaromaia.com/2027/01/01/agenda-esportiva-desta-sexta-feira-01-onde-assistir-na-tv-e-streaming-2/"
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
         },
         {
           "nome": "OddsFutebol",
@@ -502,6 +832,1506 @@
           "disney-plus"
         ],
         "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2027-01-02-1200-motherwell-x-st-johnstone",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Escocês",
+      "titulo": "Motherwell x ST Johnstone",
+      "mandante": "Motherwell",
+      "visitante": "ST Johnstone",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2027-01-02-1200-nottingham-x-fulham",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Nottingham x Fulham",
+      "mandante": "Nottingham",
+      "visitante": "Fulham",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube Espn Brasil",
+          "chave": "youtube-espn",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "youtube-espn"
+      }
+    },
+    {
+      "id": "2027-01-02-1200-sunderland-x-hull-city",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Sunderland x Hull City",
+      "mandante": "Sunderland",
+      "visitante": "Hull City",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "inicio_iso": "2027-01-02T12:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "disney-plus"
+        ],
+        "canal_principal_chave": "disney-plus"
+      }
+    },
+    {
+      "id": "2027-01-02-1215-girona-x-sabadell",
+      "esporte": "Futebol",
+      "categoria": "LaLiga2",
+      "titulo": "Girona x Sabadell",
+      "mandante": "Girona",
+      "visitante": "Sabadell",
+      "data": "2027-01-02",
+      "hora": "12:15",
+      "inicio_iso": "2027-01-02T12:15:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2027-01-02-1215-levante-x-valencia",
+      "esporte": "Futebol",
+      "categoria": "LaLiga",
+      "titulo": "Levante x Valência",
+      "mandante": "Levante",
+      "visitante": "Valência",
+      "data": "2027-01-02",
+      "hora": "12:15",
+      "inicio_iso": "2027-01-02T12:15:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1300-brest-x-marseille",
+      "esporte": "Futebol",
+      "categoria": "Ligue 1",
+      "titulo": "Brest x Marseille",
+      "mandante": "Brest",
+      "visitante": "Marseille",
+      "data": "2027-01-02",
+      "hora": "13:00",
+      "inicio_iso": "2027-01-02T13:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "XSports",
+          "chave": "xsports",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "xsports",
+          "cazetv"
+        ],
+        "canal_principal_chave": "xsports"
+      }
+    },
+    {
+      "id": "2027-01-02-1300-brest-x-olympique-de-marselha",
+      "esporte": "Futebol",
+      "categoria": "CAMPEONATO FRANCÊS",
+      "titulo": "Brest x Olympique de Marselha",
+      "mandante": "Brest",
+      "visitante": "Olympique de Marselha",
+      "data": "2027-01-02",
+      "hora": "13:00",
+      "inicio_iso": "2027-01-02T13:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "XSports",
+          "chave": "xsports",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "xsports",
+          "cazetv"
+        ],
+        "canal_principal_chave": "xsports"
+      }
+    },
+    {
+      "id": "2027-01-02-1300-stade-brestois-29-x-marseille",
+      "esporte": "Futebol",
+      "categoria": "Ligue 1",
+      "titulo": "Stade Brestois 29 x Marseille",
+      "mandante": "Stade Brestois 29",
+      "visitante": "Marseille",
+      "data": "2027-01-02",
+      "hora": "13:00",
+      "inicio_iso": "2027-01-02T13:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2027-01-02-1330-al-qadisiyah-x-al-khaleej-saihat",
+      "esporte": "Futebol",
+      "categoria": "Campeonato Saudita",
+      "titulo": "Al-Qadisiyah x Al Khaleej Saihat",
+      "mandante": "Al-Qadisiyah",
+      "visitante": "Al Khaleej Saihat",
+      "data": "2027-01-02",
+      "hora": "13:30",
+      "inicio_iso": "2027-01-02T13:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "a_confirmar",
+      "canais": [],
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [],
+        "canal_principal_chave": null
+      }
+    },
+    {
+      "id": "2027-01-02-1330-al-qadsiah-x-al-khaleej",
+      "esporte": "Futebol",
+      "categoria": "Saudita",
+      "titulo": "Al Qadsiah x Al Khaleej",
+      "mandante": "Al Qadsiah",
+      "visitante": "Al Khaleej",
+      "data": "2027-01-02",
+      "hora": "13:30",
+      "inicio_iso": "2027-01-02T13:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Band",
+          "chave": "band",
+          "tipo": "tv_aberta"
+        },
+        {
+          "nome": "BandSports",
+          "chave": "bandsports",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Canal GOAT",
+          "chave": "canal-goat",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Esporte na Band",
+          "chave": "esporte-na-band",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "band",
+          "bandsports",
+          "canal-goat",
+          "esporte-na-band"
+        ],
+        "canal_principal_chave": "band"
+      }
+    },
+    {
+      "id": "2027-01-02-1400-roma-x-frosinone",
+      "esporte": "Futebol",
+      "categoria": "Série A",
+      "titulo": "Roma x Frosinone",
+      "mandante": "Roma",
+      "visitante": "Frosinone",
+      "data": "2027-01-02",
+      "hora": "14:00",
+      "inicio_iso": "2027-01-02T14:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1430-bournemouth-x-aston-villa",
+      "esporte": "Futebol",
+      "categoria": "Premier League",
+      "titulo": "Bournemouth x Aston Villa",
+      "mandante": "Bournemouth",
+      "visitante": "Aston Villa",
+      "data": "2027-01-02",
+      "hora": "14:30",
+      "inicio_iso": "2027-01-02T14:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2027-01-02-1430-real-sociedad-x-osasuna",
+      "esporte": "Futebol",
+      "categoria": "LaLiga",
+      "titulo": "Real Sociedad x Osasuna",
+      "mandante": "Real Sociedad",
+      "visitante": "Osasuna",
+      "data": "2027-01-02",
+      "hora": "14:30",
+      "inicio_iso": "2027-01-02T14:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1430-valladolid-x-burgos",
+      "esporte": "Futebol",
+      "categoria": "LaLiga2",
+      "titulo": "Valladolid x Burgos",
+      "mandante": "Valladolid",
+      "visitante": "Burgos",
+      "data": "2027-01-02",
+      "hora": "14:30",
+      "inicio_iso": "2027-01-02T14:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2027-01-02-1500-charlotte-hornets-x-cleveland-cavaliers",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Charlotte Hornets x Cleveland Cavaliers",
+      "mandante": "Charlotte Hornets",
+      "visitante": "Cleveland Cavaliers",
+      "data": "2027-01-02",
+      "hora": "15:00",
+      "inicio_iso": "2027-01-02T15:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA Brasil",
+          "chave": "nba-brasil",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-brasil"
+        ],
+        "canal_principal_chave": "nba-brasil"
+      }
+    },
+    {
+      "id": "2027-01-02-1500-gremio-x-araucaria",
+      "esporte": "Futebol",
+      "categoria": "Copinha",
+      "titulo": "Grêmio x Araucária",
+      "mandante": "Grêmio",
+      "visitante": "Araucária",
+      "data": "2027-01-02",
+      "hora": "15:00",
+      "inicio_iso": "2027-01-02T15:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube Paulistão",
+          "chave": "youtube-paulistao",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Paulistão",
+          "chave": "paulistao",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-paulistao",
+          "paulistao"
+        ],
+        "canal_principal_chave": "youtube-paulistao"
+      }
+    },
+    {
+      "id": "2027-01-02-1500-springers-united-x-federal-united",
+      "esporte": "Futebol",
+      "categoria": "Jamaicano",
+      "titulo": "Springers United x Federal United",
+      "mandante": "Springers United",
+      "visitante": "Federal United",
+      "data": "2027-01-02",
+      "hora": "15:00",
+      "inicio_iso": "2027-01-02T15:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2027-01-02-1630-sport-pe-x-decisao-pe",
+      "esporte": "Futebol",
+      "categoria": "CAMPEONATO PERNAMBUCANO",
+      "titulo": "Sport-PE x Decisão-PE",
+      "mandante": "Sport-PE",
+      "visitante": "Decisão-PE",
+      "data": "2027-01-02",
+      "hora": "16:30",
+      "inicio_iso": "2027-01-02T16:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "Globo",
+          "chave": "globo",
+          "tipo": "tv_aberta"
+        },
+        {
+          "nome": "YouTube TV FPF",
+          "chave": "youtube-tv-fpf",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "globo",
+          "youtube-tv-fpf"
+        ],
+        "canal_principal_chave": "globo"
+      }
+    },
+    {
+      "id": "2027-01-02-1645-monza-x-milan",
+      "esporte": "Futebol",
+      "categoria": "Série A",
+      "titulo": "Monza x Milan",
+      "mandante": "Monza",
+      "visitante": "Milan",
+      "data": "2027-01-02",
+      "hora": "16:45",
+      "inicio_iso": "2027-01-02T16:45:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "SportyNet",
+          "chave": "sportynet",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "YouTube SportyNet",
+          "chave": "youtube-sportynet",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Disney+",
+          "chave": "disney-plus",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "sportynet",
+          "youtube-sportynet",
+          "disney-plus"
+        ],
+        "canal_principal_chave": "sportynet"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-espanyol-x-barcelona",
+      "esporte": "Futebol",
+      "categoria": "LaLiga",
+      "titulo": "Espanyol x Barcelona",
+      "mandante": "Espanyol",
+      "visitante": "Barcelona",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-granada-x-almeria",
+      "esporte": "Futebol",
+      "categoria": "CAMPEONATO ESPANHOL",
+      "titulo": "Granada x Almería",
+      "mandante": "Granada",
+      "visitante": "Almería",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-granada-x-ameria",
+      "esporte": "Futebol",
+      "categoria": "LaLiga2",
+      "titulo": "Granada x Ameria",
+      "mandante": "Granada",
+      "visitante": "Ameria",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-lorient-x-auxerre",
+      "esporte": "Futebol",
+      "categoria": "Ligue 1",
+      "titulo": "Lorient x Auxerre",
+      "mandante": "Lorient",
+      "visitante": "Auxerre",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-monaco-x-nice",
+      "esporte": "Futebol",
+      "categoria": "Ligue 1",
+      "titulo": "Monaco x Nice",
+      "mandante": "Monaco",
+      "visitante": "Nice",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "XSports",
+          "chave": "xsports",
+          "tipo": "tv_fechada"
+        },
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "xsports",
+          "cazetv"
+        ],
+        "canal_principal_chave": "xsports"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-real-mobay-x-frazsiers-whip",
+      "esporte": "Futebol",
+      "categoria": "Jamaicano",
+      "titulo": "Real Mobay x Frazsiers Whip",
+      "mandante": "Real Mobay",
+      "visitante": "Frazsiers Whip",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "DAZN",
+          "chave": "dazn",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "dazn"
+        ],
+        "canal_principal_chave": "dazn"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-toulouse-x-angers",
+      "esporte": "Futebol",
+      "categoria": "Ligue 1",
+      "titulo": "Toulouse x Angers",
+      "mandante": "Toulouse",
+      "visitante": "Angers",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1700-troyes-x-rennes",
+      "esporte": "Futebol",
+      "categoria": "Ligue 1",
+      "titulo": "Troyes x Rennes",
+      "mandante": "Troyes",
+      "visitante": "Rennes",
+      "data": "2027-01-02",
+      "hora": "17:00",
+      "inicio_iso": "2027-01-02T17:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "CNN Esportes",
+          "chave": "cnn-esportes",
+          "tipo": "outro"
+        },
+        {
+          "nome": "Itatiaia Esporte",
+          "chave": "itatiaia-esporte",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv",
+          "cnn-esportes",
+          "itatiaia-esporte"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1730-sporting-x-santa-clara",
+      "esporte": "Futebol",
+      "categoria": "Liga Portugal",
+      "titulo": "Sporting x Santa Clara",
+      "mandante": "Sporting",
+      "visitante": "Santa Clara",
+      "data": "2027-01-02",
+      "hora": "17:30",
+      "inicio_iso": "2027-01-02T17:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN",
+          "chave": "espn",
+          "tipo": "tv_fechada"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        },
+        {
+          "nome": "OddsFutebol",
+          "url": "https://oddsfutebol.com/jogos-hoje/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn"
+        ],
+        "canal_principal_chave": "espn"
+      }
+    },
+    {
+      "id": "2027-01-02-1900-atletico-mg-x-ponte-preta-sp",
+      "esporte": "Futebol",
+      "categoria": "Copinha",
+      "titulo": "Atlético-MG x Ponte Preta-SP",
+      "mandante": "Atlético-MG",
+      "visitante": "Ponte Preta-SP",
+      "data": "2027-01-02",
+      "hora": "19:00",
+      "inicio_iso": "2027-01-02T19:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "CazéTV",
+          "chave": "cazetv",
+          "tipo": "youtube"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "cazetv"
+        ],
+        "canal_principal_chave": "cazetv"
+      }
+    },
+    {
+      "id": "2027-01-02-1900-denver-nuggets-x-new-york-knicks",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Denver Nuggets x New York Knicks",
+      "mandante": "Denver Nuggets",
+      "visitante": "New York Knicks",
+      "data": "2027-01-02",
+      "hora": "19:00",
+      "inicio_iso": "2027-01-02T19:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN 2",
+          "chave": "espn2",
+          "tipo": "tv_fechada"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn2"
+        ],
+        "canal_principal_chave": "espn2"
+      }
+    },
+    {
+      "id": "2027-01-02-2100-indiana-pacers-x-minnesota-timberwolves",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Indiana Pacers x Minnesota Timberwolves",
+      "mandante": "Indiana Pacers",
+      "visitante": "Minnesota Timberwolves",
+      "data": "2027-01-02",
+      "hora": "21:00",
+      "inicio_iso": "2027-01-02T21:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2027-01-02-2100-new-orleans-pelicans-x-miami-heat",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "New Orleans Pelicans x Miami Heat",
+      "mandante": "New Orleans Pelicans",
+      "visitante": "Miami Heat",
+      "data": "2027-01-02",
+      "hora": "21:00",
+      "inicio_iso": "2027-01-02T21:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2027-01-02-2115-francana-x-uniao-atletico-to",
+      "esporte": "Futebol",
+      "categoria": "Copinha",
+      "titulo": "Francana x União Atlético/TO",
+      "mandante": "Francana",
+      "visitante": "União Atlético/TO",
+      "data": "2027-01-02",
+      "hora": "21:15",
+      "inicio_iso": "2027-01-02T21:15:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "YouTube Paulistão",
+          "chave": "youtube-paulistao",
+          "tipo": "youtube"
+        },
+        {
+          "nome": "Paulistão",
+          "chave": "paulistao",
+          "tipo": "outro"
+        }
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "nome": "OndeAssistir",
+          "url": "https://ondeassistir.net.br/?oa_dia=2027-01-02"
+        },
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "youtube-paulistao",
+          "paulistao"
+        ],
+        "canal_principal_chave": "youtube-paulistao"
+      }
+    },
+    {
+      "id": "2027-01-02-2130-atlanta-hawks-x-dallas-mavericks",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Atlanta Hawks x Dallas Mavericks",
+      "mandante": "Atlanta Hawks",
+      "visitante": "Dallas Mavericks",
+      "data": "2027-01-02",
+      "hora": "21:30",
+      "inicio_iso": "2027-01-02T21:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2027-01-02-2200-chicago-bulls-x-los-angeles-lakers",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Chicago Bulls x Los Angeles Lakers",
+      "mandante": "Chicago Bulls",
+      "visitante": "Los Angeles Lakers",
+      "data": "2027-01-02",
+      "hora": "22:00",
+      "inicio_iso": "2027-01-02T22:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "ESPN 2",
+          "chave": "espn2",
+          "tipo": "tv_fechada"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "espn2"
+        ],
+        "canal_principal_chave": "espn2"
+      }
+    },
+    {
+      "id": "2027-01-02-2200-oklahoma-city-thunder-x-utah-jazz",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Oklahoma City Thunder x Utah Jazz",
+      "mandante": "Oklahoma City Thunder",
+      "visitante": "Utah Jazz",
+      "data": "2027-01-02",
+      "hora": "22:00",
+      "inicio_iso": "2027-01-02T22:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2027-01-02-2230-golden-state-warriors-x-brooklyn-nets",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Golden State Warriors x Brooklyn Nets",
+      "mandante": "Golden State Warriors",
+      "visitante": "Brooklyn Nets",
+      "data": "2027-01-02",
+      "hora": "22:30",
+      "inicio_iso": "2027-01-02T22:30:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
+      }
+    },
+    {
+      "id": "2027-01-02-2300-phoenix-suns-x-sacramento-kings",
+      "esporte": "Futebol",
+      "categoria": "NBA",
+      "titulo": "Phoenix Suns x Sacramento Kings",
+      "mandante": "Phoenix Suns",
+      "visitante": "Sacramento Kings",
+      "data": "2027-01-02",
+      "hora": "23:00",
+      "inicio_iso": "2027-01-02T23:00:00-03:00",
+      "status": "agendado",
+      "status_estimado": true,
+      "transmissao": "confirmada",
+      "canais": [
+        {
+          "nome": "NBA League Pass",
+          "chave": "nba-league-pass",
+          "tipo": "streaming"
+        }
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "nome": "Auvaro Maia",
+          "url": "https://auvaromaia.com/2027/01/02/agenda-esportiva-deste-sabado-02-onde-assistir-na-tv-e-streaming-2/"
+        }
+      ],
+      "santstv": {
+        "canais_chave": [
+          "nba-league-pass"
+        ],
+        "canal_principal_chave": "nba-league-pass"
       }
     }
   ]
