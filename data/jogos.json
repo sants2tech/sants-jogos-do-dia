@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2027-01-01T16:59:44.083465-03:00",
+  "gerado_em": "2027-01-01T22:16:37.882331-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "hoje": "2027-01-01",
   "escopo": "futebol",
@@ -428,7 +428,7 @@
       "data": "2027-01-01",
       "hora": "14:30",
       "inicio_iso": "2027-01-01T14:30:00-03:00",
-      "status": "ao_vivo",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
@@ -466,7 +466,7 @@
       "data": "2027-01-01",
       "hora": "17:00",
       "inicio_iso": "2027-01-01T17:00:00-03:00",
-      "status": "agendado",
+      "status": "encerrado",
       "status_estimado": true,
       "transmissao": "confirmada",
       "canais": [
